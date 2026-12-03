@@ -1,6 +1,6 @@
 {
   "data_quality": {
-    "built_at": "2026-11-25T05:14:31+00:00",
+    "built_at": "2026-12-03T13:22:50+00:00",
     "window": {
       "start": "2024-07-01T00:00:00",
       "end": "2025-06-30T23:59:59",
@@ -20,21 +20,21 @@
       "schools_with_eni": 1659
     },
     "jobs": {
-      "postings_unique_jobs": 1382,
-      "postings_resolved": 1279,
+      "postings_unique_jobs": 1365,
+      "postings_resolved": 1262,
       "postings_by_method": {
-        "address_text": 877,
-        "queens_hyphen_rule": 163,
-        "pluto_exact": 93,
-        "pluto_largest_building": 80,
-        "street_in_one_borough": 66,
-        "unparseable": 41,
-        "multiple": 26,
-        "no_pluto_match": 19,
-        "street_in_several_boroughs": 10,
-        "outside": 7
+        "address_text": 900,
+        "queens_hyphen_rule": 138,
+        "pluto_exact": 91,
+        "street_in_one_borough": 72,
+        "pluto_largest_building": 61,
+        "unparseable": 46,
+        "multiple": 23,
+        "no_pluto_match": 18,
+        "outside": 9,
+        "street_in_several_boroughs": 7
       },
-      "postings_snapshot_date": "2026-11-24",
+      "postings_snapshot_date": "2026-11-30",
       "payroll_active_annual_headcount": 287900
     }
   },
@@ -296,10 +296,10 @@
       "chronic_absence_ems": 0.3445,
       "share_units_in_top_quartile_distress": 0.7461,
       "postings": 114,
-      "positions": 623,
-      "median_salary": 72945.0,
-      "entry_level_positions": 229,
-      "positions_per_10k_units": 10.4835,
+      "positions": 618,
+      "median_salary": 72484.75,
+      "entry_level_positions": 235,
+      "positions_per_10k_units": 10.3994,
       "postings_per_10k_units": 1.9183,
       "share_of_city_positions": 0.1767,
       "share_of_city_units": 0.159
@@ -312,13 +312,13 @@
       "evictions_per_1k": 3.714,
       "chronic_absence_ems": 0.2923,
       "share_units_in_top_quartile_distress": 0.1534,
-      "postings": 83,
-      "positions": 356,
-      "median_salary": 83033.5,
-      "entry_level_positions": 123,
-      "positions_per_10k_units": 3.189,
-      "postings_per_10k_units": 0.7435,
-      "share_of_city_positions": 0.101,
+      "postings": 80,
+      "positions": 309,
+      "median_salary": 80934.5,
+      "entry_level_positions": 129,
+      "positions_per_10k_units": 2.768,
+      "postings_per_10k_units": 0.7166,
+      "share_of_city_positions": 0.0884,
       "share_of_city_units": 0.2986
     },
     {
@@ -329,13 +329,13 @@
       "evictions_per_1k": 2.7173,
       "chronic_absence_ems": 0.3087,
       "share_units_in_top_quartile_distress": 0.1932,
-      "postings": 616,
-      "positions": 1093,
-      "median_salary": 86582.5,
-      "entry_level_positions": 239,
-      "positions_per_10k_units": 11.4318,
-      "postings_per_10k_units": 6.4428,
-      "share_of_city_positions": 0.3101,
+      "postings": 617,
+      "positions": 1150,
+      "median_salary": 85000.0,
+      "entry_level_positions": 255,
+      "positions_per_10k_units": 12.0279,
+      "postings_per_10k_units": 6.4532,
+      "share_of_city_positions": 0.3289,
       "share_of_city_units": 0.2558
     },
     {
@@ -346,13 +346,13 @@
       "evictions_per_1k": 3.6149,
       "chronic_absence_ems": 0.2718,
       "share_units_in_top_quartile_distress": 0.0,
-      "postings": 444,
-      "positions": 1416,
-      "median_salary": 84645.5,
-      "entry_level_positions": 781,
-      "positions_per_10k_units": 15.8915,
-      "postings_per_10k_units": 4.9829,
-      "share_of_city_positions": 0.4017,
+      "postings": 430,
+      "positions": 1385,
+      "median_salary": 85295.5,
+      "entry_level_positions": 733,
+      "positions_per_10k_units": 15.5436,
+      "postings_per_10k_units": 4.8258,
+      "share_of_city_positions": 0.3961,
       "share_of_city_units": 0.2384
     },
     {
@@ -363,20 +363,20 @@
       "evictions_per_1k": 3.0801,
       "chronic_absence_ems": 0.2779,
       "share_units_in_top_quartile_distress": 0.0,
-      "postings": 22,
-      "positions": 37,
-      "median_salary": 71066.5,
-      "entry_level_positions": 12,
-      "positions_per_10k_units": 2.0497,
-      "postings_per_10k_units": 1.2187,
-      "share_of_city_positions": 0.0105,
+      "postings": 21,
+      "positions": 35,
+      "median_salary": 70000.0,
+      "entry_level_positions": 17,
+      "positions_per_10k_units": 1.9389,
+      "postings_per_10k_units": 1.1633,
+      "share_of_city_positions": 0.01,
       "share_of_city_units": 0.0483
     }
   ],
   "jobs": {
-    "snapshot_date": "2026-11-24",
-    "unique_jobs": 1382,
-    "resolved_jobs": 1279,
+    "snapshot_date": "2026-11-30",
+    "unique_jobs": 1365,
+    "resolved_jobs": 1262,
     "resolved_share": 0.925,
     "largest_postings": [
       {
@@ -389,7 +389,7 @@
         "agency": "NYC HOUSING AUTHORITY",
         "business_title": "Housing Assistant",
         "number_of_positions": 99,
-        "boro_code": 2.0
+        "boro_code": 3.0
       },
       {
         "agency": "NYC HOUSING AUTHORITY",
@@ -401,13 +401,13 @@
         "agency": "NYC HOUSING AUTHORITY",
         "business_title": "Housing Assistant",
         "number_of_positions": 99,
-        "boro_code": 3.0
+        "boro_code": 2.0
       },
       {
         "agency": "NYC HOUSING AUTHORITY",
         "business_title": "MAINTENANCE WORKER",
         "number_of_positions": 99,
-        "boro_code": 1.0
+        "boro_code": 3.0
       }
     ],
     "payroll_fy2025_active_annual": 287900,

@@ -53,9 +53,9 @@
       "used": 168403
     },
     "Water System": {
-      "requests": 75137,
+      "requests": 75136,
       "no_district": 97,
-      "still_open": 425,
+      "still_open": 424,
       "closed_before_created": 0,
       "closed_within_1_min": 15954,
       "used": 58675
@@ -71,10 +71,10 @@
     "Street Light Condition": {
       "requests": 30706,
       "no_district": 2298,
-      "still_open": 1199,
+      "still_open": 1195,
       "closed_before_created": 848,
       "closed_within_1_min": 734,
-      "used": 26116
+      "used": 26120
     },
     "Dirty Condition": {
       "requests": 61513,
@@ -85,7 +85,7 @@
       "used": 60285
     }
   },
-  "requests_used": 1279610,
+  "requests_used": 1279614,
   "per_type": {
     "Water System": {
       "agency": "DEP",
@@ -121,7 +121,7 @@
       "fastest_district_median_h": 73.5,
       "slowest_district_median_h": 232.7,
       "spearman_poverty_vs_median": 0.194,
-      "p": 0.1416
+      "p": 0.1418
     },
     "Blocked Driveway": {
       "agency": "NYPD",
@@ -181,7 +181,7 @@
       -10.8,
       3.5
     ],
-    "with_borough_controls_p": 0.2922
+    "with_borough_controls_p": 0.2923
   },
   "district_wait_index_vs_poverty": {
     "spearman": 0.203,
