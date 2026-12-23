@@ -191,3 +191,12 @@ def test_funnel_limits_widen_with_real_hospital_variation():
     assert 0.10 < tau < 0.20
     assert out["beyond_chance"].mean() > 0.7                 # chance-only limits flag nearly everyone
     assert out["flag"].tolist()[-1] == "above" and (out["flag"] != "within").sum() == 1
+
+
+def test_dashboard_hides_relative_images_and_markers():
+    """Study summaries render inside the app, where README-relative images are broken links."""
+    from streamlit.testing.v1 import AppTest
+    at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=90).run()
+    assert not at.exception
+    text = "\n".join(m.value for m in at.markdown)
+    assert "![" not in text and "<!--live" not in text

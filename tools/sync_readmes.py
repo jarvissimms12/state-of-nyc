@@ -93,6 +93,9 @@ def live_values() -> dict[str, str]:
         "s5_snapshots": str(s5["snapshots_available"]),
         "s5_closed": f"{s5['closed_postings_from_history']:,}",
     }
+    housing = main["data_quality"]["housing"]
+    for key in ("heat_total", "hpd_total", "evictions_total"):
+        v[key] = f"{housing[key]:,}"
     for name, b in boro.items():
         key = name.lower().replace(" ", "_")
         v[f"rate_{key}"] = f"{b['postings_per_10k_units']:.1f}"
