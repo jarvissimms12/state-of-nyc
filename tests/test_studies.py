@@ -127,3 +127,32 @@ def test_job_id_existence_bound():
     bound = mod.created_by_bound(df)
     # job 150 is re-dated Nov 20, but job 200 was posted in March, so 150 existed by end of March
     assert bound.iloc[2] <= pd.Timestamp("2026-03-31")
+
+
+# ---- Study 10: transit access parsing
+transit = importlib.import_module("studies.10_transit_and_absence.run")
+
+
+@pytest.mark.parametrize("text,lines", [
+    ("F to East Broadway; J, M, Z to Delancey St-Essex St", {"F", "J", "M", "Z"}),
+    ("A/C/E to 14th St; 1 train to 18th St", {"A", "C", "E", "1"}),
+    ("SIR to Annadale", {"SIR"}),
+    ("7 to 74 St; E to Roosevelt Ave", {"7", "E"}),       # station numbers are not lines
+    ("R, W, 1, 4, 5", {"R", "W", "1", "4", "5"}),
+    ("N/A", set()), (None, set()),
+])
+def test_parse_subway_lines(text, lines):
+    assert transit.parse_subway(text) == lines
+
+
+def test_parse_bus_routes_merges_select_bus_service():
+    assert transit.parse_bus("M15, M15-SBS, M60 SBS, BxM1, N/A") == {"M15", "M60", "BXM1"}
+
+
+def test_transit_study_reproduces_main_models_before_adding_transit():
+    main = json.loads((STUDIES.parent / "docs" / "results.json").read_text())["school_models"]
+    study = json.loads((STUDIES / "10_transit_and_absence" / "results.json").read_text())["main_models"]
+    assert study["housing_given_poverty"]["without_transit"]["coef"] == pytest.approx(
+        main["housing_plus_eni"]["housing_coef_per_sd"], abs=0.002)
+    assert study["temporary_housing_given_poverty"]["without_transit"]["coef"] == pytest.approx(
+        main["temporary_housing"]["sth_coef_per_10pts"], abs=0.002)

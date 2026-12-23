@@ -1,0 +1,401 @@
+{
+  "n_schools_k8": 1286,
+  "n_schools_middle": 456,
+  "n_schools_high": 412,
+  "main_models": {
+    "housing_alone": {
+      "without_transit": {
+        "coef": 0.0514,
+        "ci95": [
+          0.039,
+          0.0639
+        ],
+        "p": 0.0,
+        "n": 1286,
+        "r2": 0.133
+      },
+      "with_transit": {
+        "coef": 0.0613,
+        "ci95": [
+          0.0369,
+          0.0857
+        ],
+        "p": 0.0,
+        "n": 1286,
+        "r2": 0.137
+      },
+      "with_transit_and_borough": {
+        "coef": 0.0714,
+        "ci95": [
+          0.0409,
+          0.1018
+        ],
+        "p": 0.0,
+        "n": 1286,
+        "r2": 0.153
+      }
+    },
+    "housing_given_poverty": {
+      "without_transit": {
+        "coef": -0.0041,
+        "ci95": [
+          -0.0259,
+          0.0176
+        ],
+        "p": 0.7085,
+        "n": 1286,
+        "r2": 0.306
+      },
+      "with_transit": {
+        "coef": 0.0066,
+        "ci95": [
+          -0.0209,
+          0.0341
+        ],
+        "p": 0.64,
+        "n": 1286,
+        "r2": 0.313
+      },
+      "with_transit_and_borough": {
+        "coef": 0.0088,
+        "ci95": [
+          -0.0218,
+          0.0395
+        ],
+        "p": 0.5723,
+        "n": 1286,
+        "r2": 0.336
+      }
+    },
+    "temporary_housing_given_poverty": {
+      "without_transit": {
+        "coef": 0.0335,
+        "ci95": [
+          0.0035,
+          0.0636
+        ],
+        "p": 0.0289,
+        "n": 1043,
+        "r2": 0.321
+      },
+      "with_transit": {
+        "coef": 0.0404,
+        "ci95": [
+          0.0134,
+          0.0674
+        ],
+        "p": 0.0033,
+        "n": 1043,
+        "r2": 0.334
+      },
+      "with_transit_and_borough": {
+        "coef": 0.0316,
+        "ci95": [
+          0.0093,
+          0.0539
+        ],
+        "p": 0.0054,
+        "n": 1043,
+        "r2": 0.358
+      }
+    }
+  },
+  "transit_given_poverty": {
+    "subway_access_per_10pts": {
+      "coef": 0.0011,
+      "ci95": [
+        -0.0056,
+        0.0079
+      ],
+      "p": 0.7446,
+      "n": 1286,
+      "r2": 0.306
+    },
+    "subway_access_per_10pts_borough": {
+      "coef": -0.0018,
+      "ci95": [
+        -0.0104,
+        0.0067
+      ],
+      "p": 0.6736,
+      "n": 1286,
+      "r2": 0.334
+    },
+    "transit_commute_per_10pts": {
+      "coef": -0.0062,
+      "ci95": [
+        -0.0258,
+        0.0134
+      ],
+      "p": 0.5324,
+      "n": 1286,
+      "r2": 0.308
+    },
+    "transit_commute_per_10pts_borough": {
+      "coef": -0.0062,
+      "ci95": [
+        -0.0324,
+        0.0201
+      ],
+      "p": 0.6459,
+      "n": 1286,
+      "r2": 0.335
+    }
+  },
+  "school_level": {
+    "middle_grades": {
+      "subway_lines_per_doubling": {
+        "coef": -0.0041,
+        "ci95": [
+          -0.0215,
+          0.0133
+        ],
+        "p": 0.6409,
+        "n": 456,
+        "r2": 0.341
+      },
+      "bus_routes_per_doubling": {
+        "coef": 0.0076,
+        "ci95": [
+          -0.0194,
+          0.0347
+        ],
+        "p": 0.5804,
+        "n": 456,
+        "r2": 0.341
+      },
+      "share_with_no_subway": 0.254,
+      "median_lines": 2.0
+    },
+    "middle_grades_borough": {
+      "subway_lines_per_doubling": {
+        "coef": -0.007,
+        "ci95": [
+          -0.025,
+          0.011
+        ],
+        "p": 0.4448,
+        "n": 456,
+        "r2": 0.383
+      },
+      "bus_routes_per_doubling": {
+        "coef": -0.006,
+        "ci95": [
+          -0.0318,
+          0.0198
+        ],
+        "p": 0.6499,
+        "n": 456,
+        "r2": 0.383
+      }
+    },
+    "high_schools": {
+      "subway_lines_per_doubling": {
+        "coef": 0.0043,
+        "ci95": [
+          -0.0094,
+          0.0181
+        ],
+        "p": 0.5385,
+        "n": 412,
+        "r2": 0.423
+      },
+      "bus_routes_per_doubling": {
+        "coef": -0.0001,
+        "ci95": [
+          -0.0187,
+          0.0186
+        ],
+        "p": 0.9951,
+        "n": 412,
+        "r2": 0.423
+      },
+      "share_with_no_subway": 0.184,
+      "median_lines": 2.0
+    },
+    "high_schools_borough": {
+      "subway_lines_per_doubling": {
+        "coef": 0.0029,
+        "ci95": [
+          -0.0162,
+          0.0221
+        ],
+        "p": 0.7642,
+        "n": 412,
+        "r2": 0.443
+      },
+      "bus_routes_per_doubling": {
+        "coef": -0.0071,
+        "ci95": [
+          -0.0274,
+          0.0131
+        ],
+        "p": 0.4903,
+        "n": 412,
+        "r2": 0.443
+      }
+    }
+  },
+  "district_spearman": {
+    "subway_access_vs_gap_poverty": [
+      0.076,
+      0.567
+    ],
+    "subway_access_vs_eni_2122": [
+      0.141,
+      0.287
+    ],
+    "transit_commute_vs_gap_poverty": [
+      -0.056,
+      0.673
+    ],
+    "transit_commute_vs_eni_2122": [
+      0.697,
+      0.0
+    ]
+  },
+  "district_r2": {
+    "poverty": 0.425,
+    "poverty_and_transit": 0.429
+  },
+  "mean_gap_top5": {
+    "poverty": 0.0957,
+    "poverty_and_transit": 0.0963
+  },
+  "district_gaps_top8": [
+    {
+      "cd": 414,
+      "district": "Queens CD 14",
+      "cd_name": "The Rockaways, Broad Channel",
+      "borough": "Queens",
+      "eni_2122": 0.75,
+      "chronic_absence_ems": 0.4371,
+      "subway_access": 39.0,
+      "transit_commute": 31.79,
+      "gap_poverty": 0.121,
+      "gap_poverty_transit": 0.1195
+    },
+    {
+      "cd": 303,
+      "district": "Brooklyn CD 3",
+      "cd_name": "Bedford Stuyvesant",
+      "borough": "Brooklyn",
+      "eni_2122": 0.7857,
+      "chronic_absence_ems": 0.4337,
+      "subway_access": 67.1964,
+      "transit_commute": 51.99,
+      "gap_poverty": 0.1057,
+      "gap_poverty_transit": 0.1023
+    },
+    {
+      "cd": 412,
+      "district": "Queens CD 12",
+      "cd_name": "Jamaica, St. Albans, Hollis",
+      "borough": "Queens",
+      "eni_2122": 0.6887,
+      "chronic_absence_ems": 0.3832,
+      "subway_access": 21.8703,
+      "transit_commute": 43.48,
+      "gap_poverty": 0.0875,
+      "gap_poverty_transit": 0.094
+    },
+    {
+      "cd": 111,
+      "district": "Manhattan CD 11",
+      "cd_name": "East Harlem",
+      "borough": "Manhattan",
+      "eni_2122": 0.8384,
+      "chronic_absence_ems": 0.4308,
+      "subway_access": 60.5142,
+      "transit_commute": 60.64,
+      "gap_poverty": 0.0852,
+      "gap_poverty_transit": 0.0854
+    },
+    {
+      "cd": 316,
+      "district": "Brooklyn CD 16",
+      "cd_name": "Brownsville, Ocean Hill",
+      "borough": "Brooklyn",
+      "eni_2122": 0.8476,
+      "chronic_absence_ems": 0.4276,
+      "subway_access": 61.6995,
+      "transit_commute": 65.36,
+      "gap_poverty": 0.0789,
+      "gap_poverty_transit": 0.08
+    },
+    {
+      "cd": 501,
+      "district": "Staten Island CD 1",
+      "cd_name": "Stapleton, Port Richmond",
+      "borough": "Staten Island",
+      "eni_2122": 0.7461,
+      "chronic_absence_ems": 0.3796,
+      "subway_access": 4.5204,
+      "transit_commute": 29.72,
+      "gap_poverty": 0.0648,
+      "gap_poverty_transit": 0.0716
+    },
+    {
+      "cd": 107,
+      "district": "Manhattan CD 7",
+      "cd_name": "West Side, Upper West Side",
+      "borough": "Manhattan",
+      "eni_2122": 0.4394,
+      "chronic_absence_ems": 0.2775,
+      "subway_access": 94.0,
+      "transit_commute": 45.94,
+      "gap_poverty": 0.0647,
+      "gap_poverty_transit": 0.0555
+    },
+    {
+      "cd": 104,
+      "district": "Manhattan CD 4",
+      "cd_name": "Chelsea, Clinton",
+      "borough": "Manhattan",
+      "eni_2122": 0.6274,
+      "chronic_absence_ems": 0.3398,
+      "subway_access": 80.0,
+      "transit_commute": 39.13,
+      "gap_poverty": 0.0644,
+      "gap_poverty_transit": 0.0554
+    }
+  ],
+  "rockaways": {
+    "subway_access": 39.0,
+    "transit_commute": 31.8,
+    "city_median_subway_access": 51.7,
+    "city_median_transit_commute": 46.3,
+    "gap_models": {
+      "poverty_and_disability": {
+        "coef": 0.1066,
+        "ci95": [
+          0.0909,
+          0.1223
+        ],
+        "p": 0.0,
+        "n": 1286,
+        "r2": 0.387
+      },
+      "plus_school_bus": {
+        "coef": 0.1038,
+        "ci95": [
+          0.0884,
+          0.1191
+        ],
+        "p": 0.0,
+        "n": 1286,
+        "r2": 0.409
+      },
+      "plus_school_bus_and_transit": {
+        "coef": 0.1033,
+        "ci95": [
+          0.0606,
+          0.146
+        ],
+        "p": 0.0,
+        "n": 1286,
+        "r2": 0.409
+      }
+    }
+  }
+}

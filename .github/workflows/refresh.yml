@@ -32,6 +32,7 @@ jobs:
       - run: python studies/06_311_response_equity/run.py
       - run: python studies/07_asthma_and_housing/run.py
       - run: python studies/09_child_seizures_environment/run.py
+      - run: python studies/10_transit_and_absence/run.py
       - run: python tools/sync_readmes.py      # fill live numbers in the READMEs
       - run: pytest -q
       - name: Commit if changed
