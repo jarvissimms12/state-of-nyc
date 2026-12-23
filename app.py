@@ -6,6 +6,7 @@ Reads only the committed files in data/processed/ and docs/results.json,
 so it runs anywhere (including Streamlit Community Cloud) without API calls.
 """
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -169,7 +170,7 @@ with tab_studies:
     for folder, title, images in STUDIES:
         d = ROOT / "studies" / folder
         with st.expander(title, expanded=folder.startswith("01")):
-            readme = (d / "README.md").read_text()
+            readme = re.sub(r"<!--.*?-->", "", (d / "README.md").read_text(encoding="utf-8"))  # live-number markers
             summary = readme.split("## Summary", 1)[-1].split("\n## ", 1)[0]
             st.markdown(summary)
             for img in images:
