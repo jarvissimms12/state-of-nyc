@@ -1,0 +1,524 @@
+{
+  "data_quality": {
+    "rows_in_file": 2196737,
+    "rows_nyc": 996124,
+    "rows_nyc_excl_newborn": 898983,
+    "rows_modeled": 898983,
+    "los_capped_at_120": 1323
+  },
+  "test_stays": 179797,
+  "los": {
+    "mean": 6.27,
+    "median": 3.0,
+    "p90": 14.0
+  },
+  "prediction": {
+    "mae_days_benchmark_drg_x_severity_median": 3.431,
+    "mae_days_gradient_boosting": 3.223,
+    "extended_stay_rate": 0.208,
+    "extended_stay_auc": 0.716,
+    "extended_stay_pr_auc": 0.407
+  },
+  "hospitals": {
+    "scored": 58,
+    "general_hospitals": 48,
+    "specialty_hospitals": 10,
+    "excluded_from_benchmark": 0,
+    "typical_between_hospital_sd": 0.147,
+    "general_beyond_chance_alone": 43,
+    "general_longer_than_expected": 0,
+    "general_shorter_than_expected": 0,
+    "general_oe_quartiles": [
+      0.899,
+      0.998,
+      1.081
+    ],
+    "longest_general": [
+      {
+        "facility": "KINGS COUNTY HOSPITAL CENTER",
+        "stays": 17538,
+        "observed_mean": 9.632,
+        "expected_mean": 7.311,
+        "oe_ratio": 1.317,
+        "flag": "as expected"
+      },
+      {
+        "facility": "UNIVERSITY HOSPITAL OF BROOKLYN",
+        "stays": 6714,
+        "observed_mean": 6.94,
+        "expected_mean": 5.316,
+        "oe_ratio": 1.305,
+        "flag": "as expected"
+      },
+      {
+        "facility": "SOUTH BROOKLYN HEALTH",
+        "stays": 12696,
+        "observed_mean": 8.379,
+        "expected_mean": 6.425,
+        "oe_ratio": 1.304,
+        "flag": "as expected"
+      },
+      {
+        "facility": "BELLEVUE HOSPITAL CENTER",
+        "stays": 26925,
+        "observed_mean": 8.875,
+        "expected_mean": 6.864,
+        "oe_ratio": 1.293,
+        "flag": "as expected"
+      },
+      {
+        "facility": "ELMHURST HOSPITAL CENTER",
+        "stays": 18531,
+        "observed_mean": 7.348,
+        "expected_mean": 5.907,
+        "oe_ratio": 1.244,
+        "flag": "as expected"
+      },
+      {
+        "facility": "BROOKLYN HOSPITAL CENTER - DOWNTOWN CAMPUS",
+        "stays": 10144,
+        "observed_mean": 5.578,
+        "expected_mean": 4.705,
+        "oe_ratio": 1.186,
+        "flag": "as expected"
+      }
+    ],
+    "shortest_general": [
+      {
+        "facility": "COHEN'S CHILDREN MEDICAL CENTER W/ LIJ",
+        "stays": 11975,
+        "observed_mean": 3.714,
+        "expected_mean": 4.428,
+        "oe_ratio": 0.839,
+        "flag": "as expected"
+      },
+      {
+        "facility": "MOUNT SINAI BETH ISRAEL",
+        "stays": 4737,
+        "observed_mean": 4.906,
+        "expected_mean": 5.879,
+        "oe_ratio": 0.834,
+        "flag": "as expected"
+      },
+      {
+        "facility": "LENOX HILL HOSPITAL",
+        "stays": 27799,
+        "observed_mean": 4.053,
+        "expected_mean": 5.206,
+        "oe_ratio": 0.779,
+        "flag": "as expected"
+      },
+      {
+        "facility": "NYU LANGONE HOSPITALS",
+        "stays": 45287,
+        "observed_mean": 4.988,
+        "expected_mean": 6.568,
+        "oe_ratio": 0.76,
+        "flag": "as expected"
+      },
+      {
+        "facility": "NYU LANGONE HOSPITAL-BROOKLYN",
+        "stays": 25792,
+        "observed_mean": 4.737,
+        "expected_mean": 6.277,
+        "oe_ratio": 0.755,
+        "flag": "as expected"
+      }
+    ],
+    "specialty": [
+      {
+        "facility": "CALVARY HOSPITAL INC",
+        "stays": 2385,
+        "observed_mean": 24.894,
+        "expected_mean": 6.754,
+        "oe_ratio": 3.686,
+        "flag": "longer than expected"
+      },
+      {
+        "facility": "CALVARY HOSPITAL",
+        "stays": 358,
+        "observed_mean": 22.869,
+        "expected_mean": 7.033,
+        "oe_ratio": 3.251,
+        "flag": "longer than expected"
+      },
+      {
+        "facility": "HENRY J. CARTER SPECIALTY HOSPITAL",
+        "stays": 403,
+        "observed_mean": 53.648,
+        "expected_mean": 17.977,
+        "oe_ratio": 2.984,
+        "flag": "longer than expected"
+      },
+      {
+        "facility": "NYU LANGONE ORTHOPEDIC HOSPITAL",
+        "stays": 4685,
+        "observed_mean": 6.156,
+        "expected_mean": 6.034,
+        "oe_ratio": 1.02,
+        "flag": "as expected"
+      },
+      {
+        "facility": "NEW YORK-PRESBYTERIAN DAVID H. KOCH CENTER",
+        "stays": 9197,
+        "observed_mean": 3.074,
+        "expected_mean": 3.053,
+        "oe_ratio": 1.007,
+        "flag": "as expected"
+      },
+      {
+        "facility": "MOUNT SINAI -  BEHAVIORAL HEALTH CENTER",
+        "stays": 1626,
+        "observed_mean": 12.815,
+        "expected_mean": 12.883,
+        "oe_ratio": 0.995,
+        "flag": "as expected"
+      },
+      {
+        "facility": "BRONXCARE HOSPITAL CENTER",
+        "stays": 3557,
+        "observed_mean": 11.541,
+        "expected_mean": 11.681,
+        "oe_ratio": 0.988,
+        "flag": "as expected"
+      },
+      {
+        "facility": "NEW YORK EYE AND EAR INFIRMARY OF MOUNT SINAI",
+        "stays": 235,
+        "observed_mean": 2.221,
+        "expected_mean": 2.756,
+        "oe_ratio": 0.806,
+        "flag": "as expected"
+      },
+      {
+        "facility": "DAVID H. KOCH CENTER FOR CANCER CARE",
+        "stays": 1237,
+        "observed_mean": 3.175,
+        "expected_mean": 4.725,
+        "oe_ratio": 0.672,
+        "flag": "as expected"
+      },
+      {
+        "facility": "HOSPITAL FOR SPECIAL SURGERY",
+        "stays": 8888,
+        "observed_mean": 2.935,
+        "expected_mean": 4.655,
+        "oe_ratio": 0.63,
+        "flag": "as expected"
+      }
+    ]
+  },
+  "public_vs_other": {
+    "public_hospitals": 11,
+    "public_oe": 1.149,
+    "other_general_oe": 0.966
+  },
+  "equity": {
+    "race": {
+      "risk_adjusted_oe": [
+        {
+          "race": "Black/African American",
+          "stays": 237187,
+          "observed_mean": 7.102,
+          "expected_mean": 6.684,
+          "oe_ratio": 1.062,
+          "ci_low": 1.057,
+          "ci_high": 1.068,
+          "flag": "longer than expected",
+          "oe_within_hospital": 1.028
+        },
+        {
+          "race": "Multi-racial",
+          "stays": 14629,
+          "observed_mean": 6.309,
+          "expected_mean": 6.483,
+          "oe_ratio": 0.973,
+          "ci_low": 0.953,
+          "ci_high": 0.993,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 0.984
+        },
+        {
+          "race": "Other Race",
+          "stays": 364663,
+          "observed_mean": 5.935,
+          "expected_mean": 5.994,
+          "oe_ratio": 0.99,
+          "ci_low": 0.986,
+          "ci_high": 0.994,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 0.986
+        },
+        {
+          "race": "White",
+          "stays": 282504,
+          "observed_mean": 6.015,
+          "expected_mean": 6.228,
+          "oe_ratio": 0.966,
+          "ci_low": 0.961,
+          "ci_high": 0.97,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 0.991
+        }
+      ],
+      "model_error_by_group": [
+        {
+          "race": "Black/African American",
+          "stays": 47276,
+          "model_mae": 3.748,
+          "mean_pred": 5.54,
+          "mean_obs": 7.082
+        },
+        {
+          "race": "Multi-racial",
+          "stays": 2983,
+          "model_mae": 3.147,
+          "mean_pred": 4.925,
+          "mean_obs": 6.179
+        },
+        {
+          "race": "Other Race",
+          "stays": 73076,
+          "model_mae": 3.027,
+          "mean_pred": 4.741,
+          "mean_obs": 5.928
+        },
+        {
+          "race": "White",
+          "stays": 56462,
+          "model_mae": 3.041,
+          "mean_pred": 4.83,
+          "mean_obs": 6.033
+        }
+      ]
+    },
+    "ethnicity": {
+      "risk_adjusted_oe": [
+        {
+          "ethnicity": "Multi-ethnic",
+          "stays": 1176,
+          "observed_mean": 5.938,
+          "expected_mean": 6.277,
+          "oe_ratio": 0.946,
+          "ci_low": 0.887,
+          "ci_high": 1.005,
+          "flag": "as expected",
+          "oe_within_hospital": 0.94
+        },
+        {
+          "ethnicity": "Not Span/Hispanic",
+          "stays": 510005,
+          "observed_mean": 6.245,
+          "expected_mean": 6.311,
+          "oe_ratio": 0.99,
+          "ci_low": 0.986,
+          "ci_high": 0.993,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 1.003
+        },
+        {
+          "ethnicity": "Spanish/Hispanic",
+          "stays": 224399,
+          "observed_mean": 5.581,
+          "expected_mean": 5.72,
+          "oe_ratio": 0.976,
+          "ci_low": 0.971,
+          "ci_high": 0.981,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 0.98
+        },
+        {
+          "ethnicity": "Unknown",
+          "stays": 163403,
+          "observed_mean": 7.319,
+          "expected_mean": 6.828,
+          "oe_ratio": 1.072,
+          "ci_low": 1.065,
+          "ci_high": 1.079,
+          "flag": "longer than expected",
+          "oe_within_hospital": 1.015
+        }
+      ],
+      "model_error_by_group": [
+        {
+          "ethnicity": "Multi-ethnic",
+          "stays": 228,
+          "model_mae": 2.698,
+          "mean_pred": 4.845,
+          "mean_obs": 5.5
+        },
+        {
+          "ethnicity": "Not Span/Hispanic",
+          "stays": 101985,
+          "model_mae": 3.169,
+          "mean_pred": 5.007,
+          "mean_obs": 6.25
+        },
+        {
+          "ethnicity": "Spanish/Hispanic",
+          "stays": 44857,
+          "model_mae": 2.873,
+          "mean_pred": 4.49,
+          "mean_obs": 5.632
+        },
+        {
+          "ethnicity": "Unknown",
+          "stays": 32727,
+          "model_mae": 3.875,
+          "mean_pred": 5.578,
+          "mean_obs": 7.206
+        }
+      ]
+    },
+    "payer": {
+      "risk_adjusted_oe": [
+        {
+          "payer": "Blue Cross/Blue Shield",
+          "stays": 51483,
+          "observed_mean": 4.603,
+          "expected_mean": 5.187,
+          "oe_ratio": 0.888,
+          "ci_low": 0.878,
+          "ci_high": 0.897,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 0.943
+        },
+        {
+          "payer": "Federal/State/Local/VA",
+          "stays": 1513,
+          "observed_mean": 6.886,
+          "expected_mean": 6.586,
+          "oe_ratio": 1.046,
+          "ci_low": 0.978,
+          "ci_high": 1.113,
+          "flag": "as expected",
+          "oe_within_hospital": 1.026
+        },
+        {
+          "payer": "Managed Care, Unspecified",
+          "stays": 1840,
+          "observed_mean": 5.622,
+          "expected_mean": 5.29,
+          "oe_ratio": 1.063,
+          "ci_low": 1.013,
+          "ci_high": 1.113,
+          "flag": "longer than expected",
+          "oe_within_hospital": 1.012
+        },
+        {
+          "payer": "Medicaid",
+          "stays": 300975,
+          "observed_mean": 6.155,
+          "expected_mean": 5.945,
+          "oe_ratio": 1.035,
+          "ci_low": 1.03,
+          "ci_high": 1.04,
+          "flag": "longer than expected",
+          "oe_within_hospital": 1.019
+        },
+        {
+          "payer": "Medicare",
+          "stays": 370876,
+          "observed_mean": 7.282,
+          "expected_mean": 7.124,
+          "oe_ratio": 1.022,
+          "ci_low": 1.018,
+          "ci_high": 1.026,
+          "flag": "longer than expected",
+          "oe_within_hospital": 1.018
+        },
+        {
+          "payer": "Miscellaneous/Other",
+          "stays": 7154,
+          "observed_mean": 6.215,
+          "expected_mean": 6.226,
+          "oe_ratio": 0.998,
+          "ci_low": 0.969,
+          "ci_high": 1.027,
+          "flag": "as expected",
+          "oe_within_hospital": 0.97
+        },
+        {
+          "payer": "Private Health Insurance",
+          "stays": 150688,
+          "observed_mean": 4.705,
+          "expected_mean": 5.18,
+          "oe_ratio": 0.908,
+          "ci_low": 0.902,
+          "ci_high": 0.914,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 0.924
+        },
+        {
+          "payer": "Self-Pay",
+          "stays": 14413,
+          "observed_mean": 5.266,
+          "expected_mean": 5.685,
+          "oe_ratio": 0.926,
+          "ci_low": 0.904,
+          "ci_high": 0.949,
+          "flag": "shorter than expected",
+          "oe_within_hospital": 0.901
+        }
+      ],
+      "model_error_by_group": [
+        {
+          "payer": "Blue Cross/Blue Shield",
+          "stays": 10317,
+          "model_mae": 2.218,
+          "mean_pred": 3.792,
+          "mean_obs": 4.635
+        },
+        {
+          "payer": "Federal/State/Local/VA",
+          "stays": 302,
+          "model_mae": 3.291,
+          "mean_pred": 4.823,
+          "mean_obs": 6.265
+        },
+        {
+          "payer": "Managed Care, Unspecified",
+          "stays": 344,
+          "model_mae": 2.585,
+          "mean_pred": 4.507,
+          "mean_obs": 5.506
+        },
+        {
+          "payer": "Medicaid",
+          "stays": 60262,
+          "model_mae": 3.218,
+          "mean_pred": 4.768,
+          "mean_obs": 6.124
+        },
+        {
+          "payer": "Medicare",
+          "stays": 74209,
+          "model_mae": 3.772,
+          "mean_pred": 5.811,
+          "mean_obs": 7.288
+        },
+        {
+          "payer": "Miscellaneous/Other",
+          "stays": 1386,
+          "model_mae": 3.217,
+          "mean_pred": 5.194,
+          "mean_obs": 6.391
+        },
+        {
+          "payer": "Private Health Insurance",
+          "stays": 30049,
+          "model_mae": 2.276,
+          "mean_pred": 3.87,
+          "mean_obs": 4.721
+        },
+        {
+          "payer": "Self-Pay",
+          "stays": 2914,
+          "model_mae": 2.744,
+          "mean_pred": 3.946,
+          "mean_obs": 5.049
+        }
+      ]
+    }
+  }
+}

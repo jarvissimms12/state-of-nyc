@@ -1,0 +1,172 @@
+{
+  "data_quality": {
+    "rows_in_file": 2196737,
+    "pediatric_stays_statewide_excl_newborn": 103759,
+    "pediatric_stays_nyc_residents": 48904,
+    "seizure_dx_groups_matched": [
+      "EPILEPSY; CONVULSIONS"
+    ]
+  },
+  "nyc_pediatric_seizure_stays": 3168,
+  "nyc_seizure_share_of_pediatric_stays": 0.0648,
+  "seizure_los": {
+    "mean": 2.25,
+    "median": 1.0
+  },
+  "by_borough": [
+    {
+      "borough": "Bronx",
+      "pediatric_stays": 13231,
+      "seizure_stays": 730,
+      "seizure_share_of_pediatric_stays": 0.0552,
+      "share_lo": 0.0513,
+      "share_hi": 0.0591,
+      "seizure_mean_los": 2.5849,
+      "seizure_medicaid_share": 0.7877,
+      "seizure_via_ed_share": 0.4274,
+      "child_bll5_per_1k": 10.0
+    },
+    {
+      "borough": "Brooklyn",
+      "pediatric_stays": 13720,
+      "seizure_stays": 925,
+      "seizure_share_of_pediatric_stays": 0.0674,
+      "share_lo": 0.0632,
+      "share_hi": 0.0716,
+      "seizure_mean_los": 2.2454,
+      "seizure_medicaid_share": 0.6908,
+      "seizure_via_ed_share": 0.4876,
+      "child_bll5_per_1k": 12.0
+    },
+    {
+      "borough": "Manhattan",
+      "pediatric_stays": 6926,
+      "seizure_stays": 502,
+      "seizure_share_of_pediatric_stays": 0.0725,
+      "share_lo": 0.0664,
+      "share_hi": 0.0786,
+      "seizure_mean_los": 2.0418,
+      "seizure_medicaid_share": 0.492,
+      "seizure_via_ed_share": 0.4143,
+      "child_bll5_per_1k": 5.9
+    },
+    {
+      "borough": "Queens",
+      "pediatric_stays": 12311,
+      "seizure_stays": 783,
+      "seizure_share_of_pediatric_stays": 0.0636,
+      "share_lo": 0.0593,
+      "share_hi": 0.0679,
+      "seizure_mean_los": 2.1111,
+      "seizure_medicaid_share": 0.6897,
+      "seizure_via_ed_share": 0.3857,
+      "child_bll5_per_1k": 10.0
+    },
+    {
+      "borough": "Staten Island",
+      "pediatric_stays": 2716,
+      "seizure_stays": 228,
+      "seizure_share_of_pediatric_stays": 0.0839,
+      "share_lo": 0.0735,
+      "share_hi": 0.0944,
+      "seizure_mean_los": 2.0746,
+      "seizure_medicaid_share": 0.4211,
+      "seizure_via_ed_share": 0.5833,
+      "child_bll5_per_1k": 9.2
+    }
+  ],
+  "by_race": [
+    {
+      "race": "Multi-racial",
+      "pediatric_stays": 849,
+      "seizure_stays": 68,
+      "seizure_share": 0.0801
+    },
+    {
+      "race": "White",
+      "pediatric_stays": 9601,
+      "seizure_stays": 671,
+      "seizure_share": 0.0699
+    },
+    {
+      "race": "Other Race",
+      "pediatric_stays": 25343,
+      "seizure_stays": 1658,
+      "seizure_share": 0.0654
+    },
+    {
+      "race": "Black/African American",
+      "pediatric_stays": 13111,
+      "seizure_stays": 771,
+      "seizure_share": 0.0588
+    }
+  ],
+  "by_ethnicity": [
+    {
+      "ethnicity": "Not Span/Hispanic",
+      "pediatric_stays": 22189,
+      "seizure_stays": 1552,
+      "seizure_share": 0.0699
+    },
+    {
+      "ethnicity": "Spanish/Hispanic",
+      "pediatric_stays": 17199,
+      "seizure_stays": 1072,
+      "seizure_share": 0.0623
+    },
+    {
+      "ethnicity": "Unknown",
+      "pediatric_stays": 9475,
+      "seizure_stays": 544,
+      "seizure_share": 0.0574
+    }
+  ],
+  "by_payer": [
+    {
+      "payer": "Medicare",
+      "pediatric_stays": 1583,
+      "seizure_stays": 130,
+      "seizure_share": 0.0821
+    },
+    {
+      "payer": "Private Health Insurance",
+      "pediatric_stays": 9498,
+      "seizure_stays": 657,
+      "seizure_share": 0.0692
+    },
+    {
+      "payer": "Blue Cross/Blue Shield",
+      "pediatric_stays": 3322,
+      "seizure_stays": 224,
+      "seizure_share": 0.0674
+    },
+    {
+      "payer": "Medicaid",
+      "pediatric_stays": 33273,
+      "seizure_stays": 2097,
+      "seizure_share": 0.063
+    },
+    {
+      "payer": "Self-Pay",
+      "pediatric_stays": 811,
+      "seizure_stays": 43,
+      "seizure_share": 0.053
+    }
+  ],
+  "seizure_admission_type": {
+    "Emergency": 0.48,
+    "Elective": 0.414,
+    "Urgent": 0.105,
+    "Trauma": 0.001
+  },
+  "via_ed_share": {
+    "seizure_stays": 0.444,
+    "other_pediatric_stays": 0.739
+  },
+  "severity_mix": {
+    "Minor": 0.388,
+    "Moderate": 0.371,
+    "Major": 0.221,
+    "Extreme": 0.02
+  }
+}

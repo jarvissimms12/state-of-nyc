@@ -39,7 +39,7 @@ ZIP3_BOROUGH = {"100": "Manhattan", "101": "Manhattan", "102": "Manhattan", "103
                 "104": "Bronx", "112": "Brooklyn", "111": "Queens", "113": "Queens", "114": "Queens",
                 "116": "Queens"}
 COLUMNS = {
-    "age_group": ["age_group"], "zip3": ["zip_code_3_digits", "zip_code_3_digit"],
+    "age_group": ["age_group"], "zip3": ["zip_code_3_digits", "zip_code_3_digit", "zip_code"],
     "dx_desc": ["ccsr_diagnosis_description", "ccs_diagnosis_description"],
     "los": ["length_of_stay"], "severity": ["apr_severity_of_illness_description", "apr_severity_of_illness_code"],
     "payer": ["payment_typology_1"], "race": ["race"], "ethnicity": ["ethnicity"],
@@ -74,7 +74,10 @@ def main(data: str, out: str | None = None) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     df = load(data)
     q = {"rows_in_file": int(len(df))}
-    kids = df[df["age_group"].str.strip().str.startswith("0 to 17")].copy()
+    # "0 to 17" through the 2023 file, "0-17" from 2024
+    kids = df[df["age_group"].str.strip().str.match(r"0\s*(?:to|-)\s*17")].copy()
+    if kids.empty:
+        raise SystemExit(f"No pediatric age group found. Age groups: {sorted(df['age_group'].dropna().unique())}")
     kids = kids[~kids["admission_type"].str.contains("newborn", case=False, na=False)]
     q["pediatric_stays_statewide_excl_newborn"] = int(len(kids))
     kids["borough"] = kids["zip3"].str.strip().str[:3].map(ZIP3_BOROUGH)
@@ -86,6 +89,9 @@ def main(data: str, out: str | None = None) -> dict:
     s = nyc[nyc["seizure"]]
     by_boro = nyc.groupby("borough").agg(pediatric_stays=("seizure", "size"), seizure_stays=("seizure", "sum"))
     by_boro["seizure_share_of_pediatric_stays"] = by_boro["seizure_stays"] / by_boro["pediatric_stays"]
+    share, n = by_boro["seizure_share_of_pediatric_stays"], by_boro["pediatric_stays"]
+    half = 1.96 * np.sqrt(share * (1 - share) / n)
+    by_boro["share_lo"], by_boro["share_hi"] = share - half, share + half
     by_boro["seizure_mean_los"] = s.groupby("borough")["los"].mean()
     by_boro["seizure_medicaid_share"] = s.groupby("borough")["payer"].apply(
         lambda p: p.str.contains("medicaid", case=False, na=False).mean())
@@ -104,7 +110,8 @@ def main(data: str, out: str | None = None) -> dict:
     def share_table(col):
         t = nyc.groupby(col).agg(pediatric_stays=("seizure", "size"), seizure_stays=("seizure", "sum"))
         t["seizure_share"] = t["seizure_stays"] / t["pediatric_stays"]
-        return t[t["pediatric_stays"] >= 200].sort_values("seizure_share", ascending=False)
+        # drop small groups, and any with under 11 seizure stays (standard health-data suppression)
+        return t[(t["pediatric_stays"] >= 200) & (t["seizure_stays"] >= 11)].sort_values("seizure_share", ascending=False)
 
     results = {
         "data_quality": q,
@@ -115,6 +122,9 @@ def main(data: str, out: str | None = None) -> dict:
         "by_race": share_table("race").round(4).reset_index().to_dict(orient="records"),
         "by_ethnicity": share_table("ethnicity").round(4).reset_index().to_dict(orient="records"),
         "by_payer": share_table("payer").round(4).reset_index().to_dict(orient="records"),
+        "seizure_admission_type": s["admission_type"].value_counts(normalize=True).round(3).to_dict(),
+        "via_ed_share": {"seizure_stays": round(float((s["ed"].str.upper() == "Y").mean()), 3),
+                         "other_pediatric_stays": round(float((nyc.loc[~nyc["seizure"], "ed"].str.upper() == "Y").mean()), 3)},
         "severity_mix": s["severity"].value_counts(normalize=True).round(3).to_dict(),
     }
     (out_dir / "results.json").write_text(json.dumps(results, indent=2, default=float))

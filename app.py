@@ -165,8 +165,8 @@ with tab_studies:
         ("07_asthma_and_housing", "7. Children's asthma and the homes they live in", ["asthma_vs_triggers_and_air.png"]),
         ("09_child_seizures_environment", "9. Children's seizures and their environment (lead)", ["lead_exposure.png"]),
         ("10_transit_and_absence", "10. Does transit access change the results?", ["transit_and_absence.png"]),
-        ("03_hospital_length_of_stay", "3. Hospital length of stay (real-data run pending)", []),
-        ("08_hospital_charges_costs", "8. Hospital charges vs costs (real-data run pending)", []),
+        ("03_hospital_length_of_stay", "3. Hospital length of stay", ["results/hospital_funnel.png"]),
+        ("08_hospital_charges_costs", "8. Hospital charges vs costs", ["results/charges_vs_costs.png"]),
     ]
     for folder, title, images in STUDIES:
         d = ROOT / "studies" / folder

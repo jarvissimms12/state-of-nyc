@@ -1,0 +1,324 @@
+{
+  "data_quality": {
+    "rows_in_file": 2196737,
+    "nyc_stays_with_charges_and_costs": 898983,
+    "stays_in_cells_with_20plus": 897662,
+    "cost_benchmark": {
+      "general_hospitals": 48,
+      "specialty_hospitals": 10,
+      "excluded_from_benchmark": 2,
+      "typical_between_hospital_sd": 0.267
+    },
+    "charge_benchmark": {
+      "general_hospitals": 48,
+      "specialty_hospitals": 10,
+      "excluded_from_benchmark": 0,
+      "typical_between_hospital_sd": 0.386
+    }
+  },
+  "public_vs_other": {
+    "public": {
+      "hospitals": 11,
+      "markup": 1.94,
+      "cost_index": 1.159
+    },
+    "other_general": {
+      "hospitals": 37,
+      "markup": 3.62,
+      "cost_index": 1.008
+    },
+    "other_general_without_flagged": {
+      "hospitals": 35,
+      "markup": 3.82,
+      "cost_index": 0.97
+    }
+  },
+  "hospitals": 58,
+  "citywide_markup": 3.31,
+  "markup_range": [
+    0.6,
+    5.82
+  ],
+  "markup_quartiles": [
+    1.93,
+    3.3,
+    4.16
+  ],
+  "general_cost_flags": {
+    "within": 46,
+    "above": 2
+  },
+  "general_cost_beyond_chance_alone": 41,
+  "cost_index_quartiles": [
+    0.795,
+    0.98,
+    1.128
+  ],
+  "charges_below_costs": [
+    "BRONXCARE HOSPITAL CENTER"
+  ],
+  "highest_markup": [
+    {
+      "facility_id": "001324",
+      "facility": "MOUNT SINAI BROOKLYN",
+      "stays": 9457,
+      "markup": 5.82,
+      "cost_index": 0.709,
+      "charge_index": 1.192
+    },
+    {
+      "facility_id": "001638",
+      "facility": "LONG ISLAND JEWISH FOREST HILLS",
+      "stays": 13266,
+      "markup": 5.607,
+      "cost_index": 0.626,
+      "charge_index": 1.02
+    },
+    {
+      "facility_id": "001630",
+      "facility": "LONG ISLAND JEWISH MEDICAL CENTER",
+      "stays": 39900,
+      "markup": 5.262,
+      "cost_index": 0.795,
+      "charge_index": 1.234
+    },
+    {
+      "facility_id": "001288",
+      "facility": "BROOKLYN HOSPITAL CENTER - DOWNTOWN CAMPUS",
+      "stays": 10134,
+      "markup": 5.048,
+      "cost_index": 0.804,
+      "charge_index": 1.196
+    },
+    {
+      "facility_id": "001169",
+      "facility": "MONTEFIORE MEDICAL CENTER - HENRY & LUCY MOSES DIV",
+      "stays": 37708,
+      "markup": 4.77,
+      "cost_index": 1.012,
+      "charge_index": 1.36
+    },
+    {
+      "facility_id": "003376",
+      "facility": "COHEN'S CHILDREN MEDICAL CENTER W/ LIJ",
+      "stays": 11886,
+      "markup": 4.685,
+      "cost_index": 0.819,
+      "charge_index": 1.085
+    },
+    {
+      "facility_id": "001450",
+      "facility": "LENOX HILL HOSPITAL",
+      "stays": 27767,
+      "markup": 4.651,
+      "cost_index": 0.793,
+      "charge_index": 1.033
+    },
+    {
+      "facility_id": "003058",
+      "facility": "MONTEFIORE MED CENTER - JACK D WEILER HOSP OF A EINSTEIN COLLEGE DIV",
+      "stays": 21654,
+      "markup": 4.629,
+      "cost_index": 1.062,
+      "charge_index": 1.426
+    }
+  ],
+  "lowest_markup": [
+    {
+      "facility_id": "001445",
+      "facility": "HARLEM HOSPITAL CENTER",
+      "stays": 9567,
+      "markup": 1.661,
+      "cost_index": 1.251,
+      "charge_index": 0.638
+    },
+    {
+      "facility_id": "001286",
+      "facility": "BROOKDALE HOSPITAL MEDICAL CENTER",
+      "stays": 14433,
+      "markup": 1.638,
+      "cost_index": 0.992,
+      "charge_index": 0.495
+    },
+    {
+      "facility_id": "001692",
+      "facility": "WOODHULL MEDICAL & MENTAL HEALTH CENTER",
+      "stays": 8100,
+      "markup": 1.598,
+      "cost_index": 1.369,
+      "charge_index": 0.687
+    },
+    {
+      "facility_id": "001628",
+      "facility": "FLUSHING HOSPITAL MEDICAL CENTER",
+      "stays": 10400,
+      "markup": 1.263,
+      "cost_index": 0.781,
+      "charge_index": 0.306
+    },
+    {
+      "facility_id": "001320",
+      "facility": "UNIVERSITY HOSPITAL OF BROOKLYN",
+      "stays": 6704,
+      "markup": 1.175,
+      "cost_index": 2.494,
+      "charge_index": 0.856
+    },
+    {
+      "facility_id": "001178",
+      "facility": "BRONXCARE HOSPITAL CENTER",
+      "stays": 20561,
+      "markup": 0.599,
+      "cost_index": 2.197,
+      "charge_index": 0.391
+    }
+  ],
+  "costliest_for_case_mix": [
+    {
+      "facility_id": "001320",
+      "facility": "UNIVERSITY HOSPITAL OF BROOKLYN",
+      "stays": 6704,
+      "cost_index": 2.494,
+      "cost_lo": 2.386,
+      "cost_hi": 2.603,
+      "cost_flag": "above",
+      "markup": 1.175
+    },
+    {
+      "facility_id": "001178",
+      "facility": "BRONXCARE HOSPITAL CENTER",
+      "stays": 20561,
+      "cost_index": 2.197,
+      "cost_lo": 2.162,
+      "cost_hi": 2.232,
+      "cost_flag": "above",
+      "markup": 0.599
+    },
+    {
+      "facility_id": "001301",
+      "facility": "KINGS COUNTY HOSPITAL CENTER",
+      "stays": 17513,
+      "cost_index": 1.438,
+      "cost_lo": 1.387,
+      "cost_hi": 1.49,
+      "cost_flag": "within",
+      "markup": 1.83
+    },
+    {
+      "facility_id": "001692",
+      "facility": "WOODHULL MEDICAL & MENTAL HEALTH CENTER",
+      "stays": 8100,
+      "cost_index": 1.369,
+      "cost_lo": 1.313,
+      "cost_hi": 1.425,
+      "cost_flag": "within",
+      "markup": 1.598
+    },
+    {
+      "facility_id": "001294",
+      "facility": "SOUTH BROOKLYN HEALTH",
+      "stays": 12678,
+      "cost_index": 1.304,
+      "cost_lo": 1.248,
+      "cost_hi": 1.36,
+      "cost_flag": "within",
+      "markup": 1.947
+    },
+    {
+      "facility_id": "001626",
+      "facility": "ELMHURST HOSPITAL CENTER",
+      "stays": 18510,
+      "cost_index": 1.251,
+      "cost_lo": 1.208,
+      "cost_hi": 1.294,
+      "cost_flag": "within",
+      "markup": 1.873
+    },
+    {
+      "facility_id": "001445",
+      "facility": "HARLEM HOSPITAL CENTER",
+      "stays": 9567,
+      "cost_index": 1.251,
+      "cost_lo": 1.192,
+      "cost_hi": 1.31,
+      "cost_flag": "within",
+      "markup": 1.661
+    },
+    {
+      "facility_id": "001304",
+      "facility": "NYU LANGONE HOSPITAL-BROOKLYN",
+      "stays": 25769,
+      "cost_index": 1.232,
+      "cost_lo": 1.202,
+      "cost_hi": 1.261,
+      "cost_flag": "within",
+      "markup": 3.45
+    }
+  ],
+  "by_payer": [
+    {
+      "payer": "Blue Cross/Blue Shield",
+      "stays": 51419,
+      "charges": 5973106081.92,
+      "costs": 1654189908.95,
+      "markup": 3.611,
+      "cost_index": 1.009
+    },
+    {
+      "payer": "Federal/State/Local/VA",
+      "stays": 1511,
+      "charges": 137952130.54,
+      "costs": 58741645.48,
+      "markup": 2.348,
+      "cost_index": 1.118
+    },
+    {
+      "payer": "Managed Care, Unspecified",
+      "stays": 1838,
+      "charges": 119090183.62,
+      "costs": 41270833.91,
+      "markup": 2.886,
+      "cost_index": 0.896
+    },
+    {
+      "payer": "Medicaid",
+      "stays": 300446,
+      "charges": 27986184285.57,
+      "costs": 9464477080.9,
+      "markup": 2.957,
+      "cost_index": 1.097
+    },
+    {
+      "payer": "Medicare",
+      "stays": 370432,
+      "charges": 50649019212.46,
+      "costs": 14603422459.08,
+      "markup": 3.468,
+      "cost_index": 1.023
+    },
+    {
+      "payer": "Miscellaneous/Other",
+      "stays": 7136,
+      "charges": 745817732.81,
+      "costs": 261418040.32,
+      "markup": 2.853,
+      "cost_index": 0.963
+    },
+    {
+      "payer": "Private Health Insurance",
+      "stays": 150460,
+      "charges": 15925967511.78,
+      "costs": 4542500723.15,
+      "markup": 3.506,
+      "cost_index": 0.996
+    },
+    {
+      "payer": "Self-Pay",
+      "stays": 14379,
+      "charges": 1174487410.15,
+      "costs": 401340119.91,
+      "markup": 2.926,
+      "cost_index": 1.001
+    }
+  ]
+}
