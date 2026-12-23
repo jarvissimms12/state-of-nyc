@@ -209,3 +209,560 @@ job_id,agency,business_title,job_category,career_level,number_of_positions,posti
 812334,HOUSING PRESERVATION & DVLPMNT,"Deputy Director – Field Staff, CPM L-3 - Emergency Operations and Enhanced Enforcement Division (EOEED) Emergency Repair Program (ERP)",Building Operations & Maintenance,Experienced (non-manager),1,2026-11-20,2026-11-24,2026-11-24,2026-11-30,4
 812342,HOUSING PRESERVATION & DVLPMNT,Issuer for the Emergency Operations and Enhanced Enforcement Division (EOD),"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-20,2026-11-24,2026-11-24,2026-11-30,4
 812160,POLICE DEPARTMENT,Computer Systems Manager NM,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-23,2026-11-24,2026-11-24,2026-11-30,1
+611327,DEPT OF YOUTH & COMM DEV SRVS,Program Manager,Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+696241,DEPT OF HEALTH/MENTAL HYGIENE,Special Officer,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+711112,DEPT OF HEALTH/MENTAL HYGIENE,Special Officer,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+715687,ADMIN FOR CHILDREN'S SVCS,"Director, CJC Administration",Social Services,Experienced (non-manager),1,2026-11-09,2026-11-30,2026-11-30,2026-12-22,21
+720647,DEPARTMENT FOR THE AGING,HIICAP Program Supervisor,Constituent Services & Community Programs Social Services,Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+722365,ADMIN FOR CHILDREN'S SVCS,Cook Helper,Social Services,Experienced (non-manager),2,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+722367,ADMIN FOR CHILDREN'S SVCS,Cook Helper,Social Services,Experienced (non-manager),2,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+744629,DEPT OF HEALTH/MENTAL HYGIENE,Special Officer,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),9,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+752954,DEPT OF HEALTH/MENTAL HYGIENE,"Pharmacy Technician, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+753900,ADMIN FOR CHILDREN'S SVCS,"Director, PASSport Data","Finance, Accounting, & Procurement Social Services",Experienced (non-manager),1,2026-11-12,2026-11-30,2026-11-30,2026-12-22,18
+756300,DEPT OF HEALTH/MENTAL HYGIENE,".NET Developer, Bureau of IT Application and Platform Engineering",Health,Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+758976,HRA/DEPT OF SOCIAL SERVICES,OPERATIONS ASSOCIATE,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+761874,DEPARTMENT FOR THE AGING,Aging Connect Generalist,Constituent Services & Community Programs Social Services,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+764813,DEPT OF HEALTH/MENTAL HYGIENE,Special Officer,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+764837,DEPT OF HEALTH/MENTAL HYGIENE,"NFP Home Nurse Visitor, Bureau of Maternal Infant and Reproductive Health",Health,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+765570,DEPARTMENT OF FINANCE,LPR Coordinator,"Constituent Services & Community Programs Communications & Intergovernmental Affairs Public Safety, Inspections, & Enforcement",Experienced (non-manager),2,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+765884,DEPT OF HEALTH/MENTAL HYGIENE,"NFP Home Nurse Visitor, Bureau of Maternal Infant and Reproductive Health",Health,Experienced (non-manager),2,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+767981,DEPT OF HEALTH/MENTAL HYGIENE,"Child Care Inspector, Bureau of Childcare","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+768010,DEPT OF HEALTH/MENTAL HYGIENE,"NFP Home Nurse Visitor, Bureau of Maternal Infant and Reproductive Health",Health,Experienced (non-manager),4,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+768386,DEPT OF ENVIRONMENT PROTECTION,ASSISTANT DESIGN ENGINEER 1,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+768594,ADMIN FOR CHILDREN'S SVCS,Investigative Consultant I,"Communications & Intergovernmental Affairs Legal Affairs Public Safety, Inspections, & Enforcement Social Services",Experienced (non-manager),14,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+768724,DEPT OF HEALTH/MENTAL HYGIENE,Senior Policy Analyst,"Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+768991,DEPT OF HEALTH/MENTAL HYGIENE,"Nurse Practitioner, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+769632,ADMIN FOR CHILDREN'S SVCS,Investigative Consultant II,"Communications & Intergovernmental Affairs Legal Affairs Public Safety, Inspections, & Enforcement Social Services",Experienced (non-manager),10,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+769904,DEPT OF HEALTH/MENTAL HYGIENE,"Scanning Operator Coordinator, Bureau of Vital Statistics",Administration & Human Resources Health,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+772598,HRA/DEPT OF SOCIAL SERVICES,PEOPLE DATA & STRATEGY ANALYST,Administration & Human Resources,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+772667,BRONX DISTRICT ATTORNEY,Cold Case Investigator,"Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+772793,BRONX DISTRICT ATTORNEY,Programmer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+773729,POLICE DEPARTMENT,Agency Attorney Level 3,Legal Affairs,Experienced (non-manager),3,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+774127,DEPT OF HEALTH/MENTAL HYGIENE,"Physician, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+775006,OFFICE OF THE MAYOR,"Program Manager, Buildings","Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+775623,DEPT. OF HOMELESS SERVICES,HOUSING COORDINATOR,Social Services,Experienced (non-manager),4,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+777357,OFFICE OF CRIMINAL JUSTICE,Director of IT Enterprise Applications,"Technology, Data & Innovation",Manager,1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+777386,OFFICE OF THE MAYOR,Deputy Commissioner for Community Engagement,Constituent Services & Community Programs,Executive,1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+777429,OFFICE OF THE MAYOR,"Deputy Commissioner for Policy, Programs, and Research","Constituent Services & Community Programs Policy, Research & Analysis",Executive,1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+777685,DEPT OF ENVIRONMENT PROTECTION,Assistant EHS Management System (MS) Data Coordinator,"Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+778593,DEPT. OF HOMELESS SERVICES,COMMUNITY ASSISTANT,Administration & Human Resources Social Services,Entry-Level,3,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+778617,DEPT. OF HOMELESS SERVICES,SUPERINTENDENT,Social Services,Experienced (non-manager),4,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+778729,DEPT. OF HOMELESS SERVICES,INTAKE WORKER,Administration & Human Resources Social Services,Experienced (non-manager),3,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+779340,POLICE DEPARTMENT,"Associate Investigator (Part-Time), Level I",Administration & Human Resources,Experienced (non-manager),25,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+780494,DEPT OF DESIGN & CONSTRUCTION,EEO Investigator,"Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+781012,DEPARTMENT FOR THE AGING,Employer Engagement Specialist,Constituent Services & Community Programs Social Services,Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+781575,DEPT OF HEALTH/MENTAL HYGIENE,"Physician, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+782246,BRONX DISTRICT ATTORNEY,Legal Recruitment and Retention Coordinator,"Administration & Human Resources Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+782535,DEPT OF HEALTH/MENTAL HYGIENE,"Assistant Director, Bureau of Early Intervention",Health,Manager,1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+782543,DEPT OF HEALTH/MENTAL HYGIENE,"Health Insurance Biller, Bureau of Revenue","Finance, Accounting, & Procurement Health",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+782591,DEPT OF HEALTH/MENTAL HYGIENE,"Public Health Nurse, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-03,2026-11-30,2026-11-30,2026-12-22,58
+782593,DEPT OF HEALTH/MENTAL HYGIENE,"Assistant General Counsel - ELU, Bureau of Office of General Counsel",Legal Affairs,Entry-Level,1,2026-11-14,2026-11-30,2026-11-30,2026-12-22,16
+782656,OFFICE OF CRIMINAL JUSTICE,"Legal Systems Program Manager, Assigned Counsel Plan","Technology, Data & Innovation Legal Affairs",Manager,1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+782784,DEPT OF DESIGN & CONSTRUCTION,Senior Project Manager,"Engineering, Architecture, & Planning",Experienced (non-manager),3,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+782838,DEPT OF DESIGN & CONSTRUCTION,Safety Auditor,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+782988,NYC HOUSING AUTHORITY,CARETAKER X (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+783019,CAMPAIGN FINANCE BOARD,Senior Contract Manager,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+783059,DEPT OF DESIGN & CONSTRUCTION,College Aide,Administration & Human Resources,Student,1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+783067,FINANCIAL INFO SVCS AGENCY,Job Administration/Production Control Technician,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+783200,DEPT OF DESIGN & CONSTRUCTION,Junior CADD Technician,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-04,2026-11-30,2026-11-30,2026-12-22,26
+783297,DEPARTMENT FOR THE AGING,Program Officer (Per-Diem),Constituent Services & Community Programs Social Services,Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+783356,DEPARTMENT OF CITY PLANNING,Borough Certification Manager/Senior Planner,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+783446,HRA/DEPT OF SOCIAL SERVICES,CASE MANAGEMENT SUPERVISOR,Social Services,Experienced (non-manager),2,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+783454,DEPT OF DESIGN & CONSTRUCTION,Junior Engineer (Design),"Engineering, Architecture, & Planning",Entry-Level,1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+783476,DEPARTMENT OF TRANSPORTATION,SUPERVISOR OF MECHANICS,"Public Safety, Inspections, & Enforcement",Entry-Level,2,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+783843,DEPT OF HEALTH/MENTAL HYGIENE,"Exterminator, Bureau of Veterinary and Pest Control Services","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+783849,FIRE DEPARTMENT,Field Inspector,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),4,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+783854,FIRE DEPARTMENT,Supervising Inspector,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),2,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+783899,DEPT OF DESIGN & CONSTRUCTION,Senior Design Reviewer (Electrical),"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+783907,HRA/DEPT OF SOCIAL SERVICES,SCHEDULING UNIT SUPERVISOR,Social Services,Experienced (non-manager),1,2026-07-29,2026-11-30,2026-11-30,2026-12-22,124
+784204,BRONX DISTRICT ATTORNEY,Application Developer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+784392,HRA/DEPT OF SOCIAL SERVICES,SOLUTION ARCHITECT,"Technology, Data & Innovation Social Services",Experienced (non-manager),1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+784400,DISTRICT ATTORNEY-MANHATTAN,Records Clerk,Legal Affairs,Entry-Level,1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+784552,DEPT OF HEALTH/MENTAL HYGIENE,"TB Hotline Coordinator, Bureau of Tuberculosis Control",Health,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+784683,TECHNOLOGY & INNOVATION,CCEWiN Engineer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+785182,DEPT OF HEALTH/MENTAL HYGIENE,"Outreach Assistant Director, Bureau of Early Intervention",Health,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+785335,DEPT OF CITYWIDE ADMIN SVCS,Procurement Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+785424,DEPT OF DESIGN & CONSTRUCTION,Project Manager,"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+785483,TECHNOLOGY & INNOVATION,CCEWiN Engineer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+785573,DEPARTMENT OF TRANSPORTATION,Junior Project Analyst,"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-11-10,2026-11-30,2026-11-30,2026-12-22,20
+785661,DEPT OF PARKS & RECREATION,Supervisor of Mechanics,Building Operations & Maintenance,Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+785791,DEPT OF DESIGN & CONSTRUCTION,Digital Content Creator,Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+786138,DEPT OF DESIGN & CONSTRUCTION,Senior Design Reviewer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+786335,DEPT OF HEALTH/MENTAL HYGIENE,"Public Health Nurse, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+786357,OFFICE OF THE MAYOR,Deputy Chief of Staff,"Administration & Human Resources Communications & Intergovernmental Affairs Policy, Research & Analysis",Manager,1,2026-11-14,2026-11-30,2026-11-30,2026-12-22,16
+786540,DEPARTMENT FOR THE AGING,Strategic Performance Analyst,"Finance, Accounting, & Procurement Policy, Research & Analysis",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+786606,DEPARTMENT OF SANITATION,Procurement Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+787057,DISTRICT ATTORNEY-MANHATTAN,Engagement Specialist,Legal Affairs,Entry-Level,1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+787176,NYC HOUSING AUTHORITY,Director of Accounts Payable Department,"Administration & Human Resources Finance, Accounting, & Procurement Policy, Research & Analysis",Manager,1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+787278,DEPT OF DESIGN & CONSTRUCTION,Director (Technical),"Engineering, Architecture, & Planning",Manager,1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+787392,DEPARTMENT OF TRANSPORTATION,Director of Strategy & Operations,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-11,2026-11-30,2026-11-30,2026-12-22,50
+787589,DEPT OF CITYWIDE ADMIN SVCS,Application Developer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+787618,COMMISSION ON RACIAL EQUITY,Procurement Associate,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+787797,OFFICE OF CRIMINAL JUSTICE,Service Desk Technician,"Technology, Data & Innovation",Experienced (non-manager),2,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+787815,DEPT OF PARKS & RECREATION,Project Development Coordinator for Brooklyn Capital Projects,"Administration & Human Resources Finance, Accounting, & Procurement Building Operations & Maintenance",Experienced (non-manager),3,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+787843,DEPT OF HEALTH/MENTAL HYGIENE,"Director of Strategic Communications and Partnerships, Bureau of Communicable Diseases","Policy, Research & Analysis",Manager,1,2026-10-12,2026-11-30,2026-11-30,2026-12-22,49
+788322,NYC EMPLOYEES RETIREMENT SYS,Deputy Agency Chief Contracting Officer,"Finance, Accounting, & Procurement Legal Affairs Policy, Research & Analysis",Manager,1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+788329,FINANCIAL INFO SVCS AGENCY,Lead IT Project Counsel,"Technology, Data & Innovation",Manager,1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+788483,NYC HOUSING AUTHORITY,"COMMUNITY COACH, CONEY ISLAND JOBS PLUS",Constituent Services & Community Programs,Entry-Level,1,2026-11-12,2026-11-30,2026-11-30,2026-12-22,18
+789035,DEPT OF ENVIRONMENT PROTECTION,Engineer in Charge,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+789191,OFFICE OF THE MAYOR,Events Lead,Constituent Services & Community Programs Communications & Intergovernmental Affairs Building Operations & Maintenance,Entry-Level,2,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+789321,DEPT OF HEALTH/MENTAL HYGIENE,"Senior Inspector, Bureau of Veterinary and Pest Control Services","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+789326,DEPT OF HEALTH/MENTAL HYGIENE,"Child Care Inspection Supervisor, Bureau of Childcare","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+789327,DEPT OF HEALTH/MENTAL HYGIENE,"Customer Service Liaison, Bureau of Food Safety and Community Sanitation",Administration & Human Resources,Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+789377,DEPT OF HEALTH/MENTAL HYGIENE,"Trainer, Race to Justice, Office of Deputy Commissioner",Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+789418,BRONX DISTRICT ATTORNEY,Data Content Analyst II,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-04,2026-11-30,2026-11-30,2026-12-22,57
+789426,OFFICE OF CRIMINAL JUSTICE,"Director of Enrollment and Recertification, Assigned Counsel Plan",Legal Affairs,Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+789466,DEPT OF ENVIRONMENT PROTECTION,"Policy Advisor, Multifamily Climate Solutions","Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+789815,DEPT OF HEALTH/MENTAL HYGIENE,"Early Intervention Official Designee, Bureau of Early Intervention",Health,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+789848,BRONX DISTRICT ATTORNEY,"Investigation Division - Trial Preparation Assistant, Level II","Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-10-04,2026-11-30,2026-11-30,2026-12-22,57
+789865,BRONX DISTRICT ATTORNEY,"Investigation Division (Special Investigations) - Trial Preparation Assistant, Level II","Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-10-04,2026-11-30,2026-11-30,2026-12-22,57
+790204,CONSUMER AND WORKER PROTECTION,Customer Service Representative,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+790301,DEPT OF HEALTH/MENTAL HYGIENE,"Special Assistant, First Deputy Commissioner",Administration & Human Resources,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+790335,OFFICE OF THE MAYOR,Senior Director for Municipal Partnerships,"Policy, Research & Analysis",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+790389,DEPARTMENT OF INVESTIGATION,Deputy Commissioner/Chief Compliance and Equal Employment Opportunity Officer,"Legal Affairs Policy, Research & Analysis Public Safety, Inspections, & Enforcement",Executive,1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+790432,CONSUMER AND WORKER PROTECTION,Customer Service Representative,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+790732,FINANCIAL INFO SVCS AGENCY,Fleet Coordinator,Building Operations & Maintenance,Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+791250,DEPT OF HEALTH/MENTAL HYGIENE,"Child Care Inspector, Bureau of Childcare","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+791450,BRONX DISTRICT ATTORNEY,Spring 2027-Assistant District Attorney,Legal Affairs,Entry-Level,20,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+791485,DEPT OF HEALTH/MENTAL HYGIENE,"Antimicrobial Resistance Epidemiologist, Bureau of Communicable Diseases","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+791563,BRONX DISTRICT ATTORNEY,Fall 2027-Assistant District Attorney,Legal Affairs,Entry-Level,80,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+791639,DEPT OF HEALTH/MENTAL HYGIENE,"Child Care Inspection Supervisor, Bureau of Childcare","Public Safety, Inspections, & Enforcement",Manager,1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+791828,DEPT OF HEALTH/MENTAL HYGIENE,"Public Health Inspector, Bureau of Food Safety and Community Sanitation","Public Safety, Inspections, & Enforcement",Experienced (non-manager),9,2026-10-11,2026-11-30,2026-11-30,2026-12-22,50
+792014,DEPARTMENT OF CORRECTION,Correction Officer,"Public Safety, Inspections, & Enforcement",Entry-Level,600,2026-10-12,2026-11-30,2026-11-30,2026-12-22,49
+792084,DEPARTMENT OF FINANCE,Associate Fraud Investigator,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),3,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+792089,DEPARTMENT OF FINANCE,Booting Records Specialist,Administration & Human Resources,Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+792450,HRA/DEPT OF SOCIAL SERVICES,Customer Care Representative,Administration & Human Resources Social Services,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+792527,CONSUMER AND WORKER PROTECTION,Associate General Counsel,Legal Affairs,Manager,1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+792856,HRA/DEPT OF SOCIAL SERVICES,OUTREACH DATA MANAGER,Administration & Human Resources Social Services,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+792925,CAMPAIGN FINANCE BOARD,Associate Director of Policy Implementation,"Policy, Research & Analysis",Manager,1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+793103,DEPARTMENT OF TRANSPORTATION,Contract Specialist,"Administration & Human Resources Finance, Accounting, & Procurement Public Safety, Inspections, & Enforcement",Experienced (non-manager),3,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+793174,POLICE DEPARTMENT,Bookkeeper II,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+793476,CONSUMER AND WORKER PROTECTION,Customer Service Representative,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+793725,DEPARTMENT OF TRANSPORTATION,Maintenance Supervisor,"Engineering, Architecture, & Planning Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+793728,CAMPAIGN FINANCE BOARD,Graphic Designer,Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+793738,DEPT OF HEALTH/MENTAL HYGIENE,"Public Health Advisor, Bureau of Hepatitis, HIV, and STI",Health,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+793778,DEPT OF HEALTH/MENTAL HYGIENE,"Child Care Inspection Supervisor, Bureau of Childcare","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+793859,DEPARTMENT OF TRANSPORTATION,Electrical Inspector,"Engineering, Architecture, & Planning Public Safety, Inspections, & Enforcement",Experienced (non-manager),2,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+793875,DEPARTMENT OF TRANSPORTATION,Electrical Inspector,"Engineering, Architecture, & Planning Public Safety, Inspections, & Enforcement",Experienced (non-manager),4,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+793919,DEPARTMENT OF CITY PLANNING,Hazardous Materials Specialist,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+793944,CAMPAIGN FINANCE BOARD,Volunteer Coordinator,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+794085,NYC HOUSING AUTHORITY,Portfolio Oversight Project Manager,"Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+794436,BRONX DISTRICT ATTORNEY,"Investigation Division (RIkers Island Prosecutions) - Trial Preparation Assistant, Level II","Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+794551,DEPT OF HEALTH/MENTAL HYGIENE,"Congregate Residential Settings Investigator, Bureau of Communicable Diseases",Health,Experienced (non-manager),2,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+794580,DEPT OF HEALTH/MENTAL HYGIENE,"Data Analyst & Program Evaluation Specialist, Bureau of Communicable Diseases","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+794592,DEPT OF HEALTH/MENTAL HYGIENE,"Referral Intake Specialist, Bureau of Early Intervention",Health,Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+794617,DISTRICT ATTORNEY RICHMOND COU,General Counsel,"Communications & Intergovernmental Affairs Legal Affairs Policy, Research & Analysis",Executive,1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+794621,OFFICE OF THE MAYOR,Manager for Language Services,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+794791,DEPARTMENT OF TRANSPORTATION,BOB-Project Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+795026,DEPARTMENT OF FINANCE,Timekeeper Representative,Administration & Human Resources,Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+795304,DISTRICT ATTORNEY-MANHATTAN,Investigative Analyst,"Policy, Research & Analysis",Entry-Level,1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+795310,DEPT OF HEALTH/MENTAL HYGIENE,"Director of the Enforcement Unit, Office of General Counsel",Legal Affairs,Manager,1,2026-10-24,2026-11-30,2026-11-30,2026-12-22,37
+795902,DEPT OF YOUTH & COMM DEV SRVS,Assistant Director of Community Activation,Constituent Services & Community Programs,Manager,1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+795927,BRONX DISTRICT ATTORNEY,Property Clerk (Operations / Property Release Unit),"Building Operations & Maintenance Public Safety, Inspections, & Enforcement",Experienced (non-manager),3,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+795949,POLICE DEPARTMENT,"P/T College Aide, Level II","Technology, Data & Innovation",Entry-Level,2,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+796030,DEPARTMENT OF CITY PLANNING,City Map Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+796664,DEPARTMENT OF TRANSPORTATION,EV Program Manager,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+797465,FIRE DEPARTMENT,Disability Rights Coordinator,Legal Affairs,Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+800286,OFFICE OF THE MAYOR,"Legislative Representative, SLA",Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-11-14,2026-11-30,2026-11-30,2026-12-22,16
+800320,DEPT OF DESIGN & CONSTRUCTION,Deputy Director,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+800391,DEPARTMENT OF TRANSPORTATION,Junior Network Engineer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-03,2026-11-30,2026-11-30,2026-12-22,58
+800565,OFF OF PAYROLL ADMINISTRATION,Director of Payroll Customer Service,"Finance, Accounting, & Procurement",Manager,1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+800579,DEPARTMENT OF TRANSPORTATION,Borough Planner,"Constituent Services & Community Programs Communications & Intergovernmental Affairs Engineering, Architecture, & Planning Technology, Data & Innovation Legal Affairs Building Operations & Maintenance Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-04,2026-11-30,2026-11-30,2026-12-22,57
+801313,DISTRICT ATTORNEY RICHMOND COU,Economic Crimes Analyst,Legal Affairs,Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+801411,DEPT OF HEALTH/MENTAL HYGIENE,"Deputy Privacy Officer, Office of General Counsel",Legal Affairs,Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+801505,DEPT OF CITYWIDE ADMIN SVCS,Accounts Payable Auditor,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-04,2026-11-30,2026-11-30,2026-12-22,26
+801641,DEPT OF HEALTH/MENTAL HYGIENE,"Associate General Counsel - Enforcement, Office of General Counsel",Legal Affairs,Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+801736,BOROUGH PRESIDENT-QUEENS,Constituent Services Liaison,Constituent Services & Community Programs,Entry-Level,1,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+801774,NYC HOUSING AUTHORITY,COMMUNITY COORDINATOR,Administration & Human Resources Building Operations & Maintenance,Experienced (non-manager),1,2026-11-12,2026-11-30,2026-11-30,2026-12-22,18
+801844,DEPT OF DESIGN & CONSTRUCTION,Deputy Director (Technical),"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+801846,DEPT OF DESIGN & CONSTRUCTION,Deputy Director,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+801858,DEPT OF DESIGN & CONSTRUCTION,Deputy Director,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+801873,DEPT OF DESIGN & CONSTRUCTION,CADD Technician,"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+801876,DEPT OF DESIGN & CONSTRUCTION,Design Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+802007,NYC HOUSING AUTHORITY,Contract & Procurement Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+802040,DEPT OF DESIGN & CONSTRUCTION,CADD Technician,"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+802125,DEPT OF DESIGN & CONSTRUCTION,Inspector,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+802156,DEPARTMENT OF TRANSPORTATION,Revocable Consent Specialist,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+802234,TAXI & LIMOUSINE COMMISSION,"Executive Director, Industry Accountability","Policy, Research & Analysis",Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+802311,DEPT OF DESIGN & CONSTRUCTION,Environmental Project Manager,"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+802321,DEPT OF DESIGN & CONSTRUCTION,Project Manager (Environmental),"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+802326,DEPT OF DESIGN & CONSTRUCTION,Safety Auditor,"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+802337,DEPARTMENT OF TRANSPORTATION,"Program Operations Coordinator, Cycling & Micromobility",Administration & Human Resources Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+802338,DEPT OF DESIGN & CONSTRUCTION,Safety Auditor,"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+802342,NYC DEPT OF VETERANS' SERVICES,Deputy Director of External Affairs,"Policy, Research & Analysis Social Services",Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+802350,DEPT OF DESIGN & CONSTRUCTION,Safety Auditor,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+802363,DEPARTMENT OF TRANSPORTATION,"Deputy Director, Neighborhood Planning & Engagement, Cycling & Micromobility Unit","Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+802457,MAYORS OFFICE OF CONTRACT SVCS,Senior Associate Director,"Constituent Services & Community Programs Communications & Intergovernmental Affairs Finance, Accounting, & Procurement Policy, Research & Analysis",Manager,1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+802476,DEPT OF ENVIRONMENT PROTECTION,DESIGN ENGINEER 2,"Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+802574,DEPT OF DESIGN & CONSTRUCTION,Senior Project Administrator,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+802696,DEPARTMENT OF TRANSPORTATION,Grants Specialist,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+802981,DEPT OF DESIGN & CONSTRUCTION,Deputy Director (Non-Technical),"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+802992,DEPT OF DESIGN & CONSTRUCTION,Health and Safety Officer,Health,Experienced (non-manager),1,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+803120,DEPT OF DESIGN & CONSTRUCTION,Senior Auditor,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+803125,NYC HOUSING AUTHORITY,"PROJECT COORDINATOR, JOB GENERATION",Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+803231,DEPT OF HEALTH/MENTAL HYGIENE,"Scientist (Water Ecology), Bureau of Environmental Sciences and Engineering","Policy, Research & Analysis",Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+803301,NYC HOUSING AUTHORITY,ASSOCIATE INSPECTOR,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+803514,DEPARTMENT OF TRANSPORTATION,Supervisor Electrician,"Engineering, Architecture, & Planning Technology, Data & Innovation Building Operations & Maintenance Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+803551,CONSUMER AND WORKER PROTECTION,Inspector,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+803741,OFFICE OF LABOR RELATIONS,EAP Counselor,Mental Health Health,Experienced (non-manager),3,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+803773,DEPT OF DESIGN & CONSTRUCTION,Finance & Administration Intern,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+803785,DEPT OF DESIGN & CONSTRUCTION,Director (Technical),"Engineering, Architecture, & Planning",Manager,1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+803794,DEPT OF HEALTH/MENTAL HYGIENE,"Senior Program Planner, Bureau of Public Health Clinics","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+803804,DEPT OF DESIGN & CONSTRUCTION,Senior Estimator,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+803859,DEPARTMENT OF TRANSPORTATION,BOB- Manager of Design,"Engineering, Architecture, & Planning",Manager,1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+803862,DEPT OF CITYWIDE ADMIN SVCS,City Custodial Assistant,Building Operations & Maintenance,Entry-Level,8,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+803911,DEPT OF ENVIRONMENT PROTECTION,Asbestos Enforcement Inspector,"Public Safety, Inspections, & Enforcement",Entry-Level,4,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+803948,DEPT OF DESIGN & CONSTRUCTION,Senior Auditor,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+803980,FINANCIAL INFO SVCS AGENCY,Mainframe Programmer Analyst,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+803998,HRA/DEPT OF SOCIAL SERVICES,SNAP DEPUTY DIRECTOR,Administration & Human Resources Social Services,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+804015,OFFICE OF THE MAYOR,Administrative Coordinator,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+804024,HRA/DEPT OF SOCIAL SERVICES,SNAP DEPUTY DIRECTOR,Administration & Human Resources Social Services,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+804064,OFFICE OF THE MAYOR,Staff Writer,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-02,2026-11-30,2026-11-30,2026-12-22,59
+804184,OFFICE OF THE MAYOR,Project Manager,"Policy, Research & Analysis",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804196,DEPT OF DESIGN & CONSTRUCTION,Inter-Agency Coordinator,"Engineering, Architecture, & Planning",Experienced (non-manager),3,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+804197,OFFICE OF THE MAYOR,Youth Liaison,"Administration & Human Resources Constituent Services & Community Programs Communications & Intergovernmental Affairs Policy, Research & Analysis",Entry-Level,1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804254,DEPT OF ENVIRONMENT PROTECTION,Director of Project and Business Operations Management (PBOM),"Policy, Research & Analysis",Executive,1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804276,DEPT OF DESIGN & CONSTRUCTION,Engineer (Specification),"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+804286,DISTRICT ATTORNEY-MANHATTAN,Reporter/Stenographer,"Administration & Human Resources Public Safety, Inspections, & Enforcement",Entry-Level,7,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804293,DISTRICT ATTORNEY-MANHATTAN,Counselor,Legal Affairs Social Services,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804296,BRONX DISTRICT ATTORNEY,Purchasing Assistant,Building Operations & Maintenance,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804297,OFFICE OF THE MAYOR,Research Advisor,"Policy, Research & Analysis",Manager,1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804308,DISTRICT ATTORNEY-MANHATTAN,Investigative Analyst,Legal Affairs,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804319,HRA/DEPT OF SOCIAL SERVICES,CASE MANAGEMENT SUPERVISOR,Social Services,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804320,BRONX DISTRICT ATTORNEY,Human Resources Recruitment Coordinator,Administration & Human Resources Constituent Services & Community Programs,Experienced (non-manager),3,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804326,HRA/DEPT OF SOCIAL SERVICES,CENTER DIRECTOR,Social Services,Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804403,DEPT OF HEALTH/MENTAL HYGIENE,"Physician, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804406,DEPT OF HEALTH/MENTAL HYGIENE,"Physician, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804407,HRA/DEPT OF SOCIAL SERVICES,EXECUTIVE DIRECTOR OF SPECIAL INITIATIVES,Administration & Human Resources Social Services,Manager,1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804425,DEPT OF HEALTH/MENTAL HYGIENE,"Special Officer, Bureau of Operations","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804432,DISTRICT ATTORNEY-MANHATTAN,Supervisor,Constituent Services & Community Programs Mental Health Social Services,Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804433,DEPT OF HEALTH/MENTAL HYGIENE,"Assistant General Counsel - Employment Law Unit, Office of General Counsel",Legal Affairs,Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804435,OFF OF PAYROLL ADMINISTRATION,Executive Assistant,Administration & Human Resources,Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804471,DEPT OF DESIGN & CONSTRUCTION,Design Engineer (GI),"Engineering, Architecture, & Planning",Entry-Level,1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+804488,DEPT OF DESIGN & CONSTRUCTION,Engineer-In-Charge,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+804511,DEPT OF DESIGN & CONSTRUCTION,Senior Analyst (Project Controls),"Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+804514,HRA/DEPT OF SOCIAL SERVICES,SCANNING ASSOCIATE,Administration & Human Resources,Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804533,DEPARTMENT OF TRANSPORTATION,BOB-Assistant Team Leader,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+804538,HUMAN RIGHTS COMMISSION,Intake Counsel,"Legal Affairs Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804540,FINANCIAL INFO SVCS AGENCY,Business Analyst,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804553,DEPT OF ENVIRONMENT PROTECTION,Senior Advisor Multifamily Climate Solutions,"Green Jobs Policy, Research & Analysis",Manager,1,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+804556,DEPT OF HEALTH/MENTAL HYGIENE,"Health Product Development & Engineering Lead, Bureau of Data and Technology & Strategy","Policy, Research & Analysis",Experienced (non-manager),1,2026-10-06,2026-11-30,2026-11-30,2026-12-22,55
+804571,DEPT OF HEALTH/MENTAL HYGIENE,"Program Manager, Bureau of Chronic Disease Prevention","Policy, Research & Analysis",Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804572,DEPARTMENT OF TRANSPORTATION,BOB- Manager of Design,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+804669,DEPT OF HEALTH/MENTAL HYGIENE,"Data Governance & Special Projects Coordinator, Bureau of Vital Statistics","Policy, Research & Analysis",Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804671,DEPT OF HEALTH/MENTAL HYGIENE,"Fieldwork intern, Bureau of Public Health Clinics",Health,Student,1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804672,DEPT OF DESIGN & CONSTRUCTION,Engineer-In-Charge,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+804684,DEPT OF HEALTH/MENTAL HYGIENE,"Child Care Special Assistant, Bureau of Childcare","Policy, Research & Analysis",Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804685,DEPT OF DESIGN & CONSTRUCTION,Engineer-In-Charge,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+804701,DEPT OF HEALTH/MENTAL HYGIENE,"Senior Early Childhood Education Consultant, Bureau of Childcare",Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804769,MANHATTAN COMMUNITY BOARD #10,Program Manager,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804771,HRA/DEPT OF SOCIAL SERVICES,CASE MANAGEMENT SUPERVISOR,Social Services,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804786,BRONX DISTRICT ATTORNEY,"Trial Preparation Assistant II, Domestic Violence Bureau","Legal Affairs Policy, Research & Analysis Public Safety, Inspections, & Enforcement",Experienced (non-manager),5,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+804789,HRA/DEPT OF SOCIAL SERVICES,CASE MANAGEMENT SUPERVISOR,Social Services,Experienced (non-manager),2,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804800,MUNICIPAL WATER FIN AUTHORITY,Attorney  COUNSEL’S OFFICE,"Legal Affairs Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804813,DEPT. OF HOMELESS SERVICES,DIRECTOR OF DESIGN AND CONSTRUCTION,Administration & Human Resources Social Services,Manager,1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804834,DEPT OF ENVIRONMENT PROTECTION,"Director, Flood Risk & Mapping","Engineering, Architecture, & Planning",Manager,1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804837,DEPARTMENT OF TRANSPORTATION,PS Budget Analyst,"Finance, Accounting, & Procurement Policy, Research & Analysis",Experienced (non-manager),1,2026-10-11,2026-11-30,2026-11-30,2026-12-22,50
+804847,DEPARTMENT OF TRANSPORTATION,PS Budget Analyst,"Finance, Accounting, & Procurement Policy, Research & Analysis",Experienced (non-manager),1,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+804849,FIRE DEPARTMENT,TELEMETRY PHYSICIAN PER DIEM,Health,Experienced (non-manager),5,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804856,BRONX DISTRICT ATTORNEY,Travel Coordinator,Administration & Human Resources,Experienced (non-manager),1,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+804971,DEPT OF HEALTH/MENTAL HYGIENE,"Procurement Coordinator, Office of the Agency Chief Contracting Officer","Finance, Accounting, & Procurement Health",Experienced (non-manager),1,2026-10-08,2026-11-30,2026-11-30,2026-12-22,53
+804973,NYC HOUSING AUTHORITY,PLASTERER,Building Operations & Maintenance,Entry-Level,1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+805017,TAXI & LIMOUSINE COMMISSION,Industry & Market Senior Analyst,"Policy, Research & Analysis",Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+805043,DEPT OF DESIGN & CONSTRUCTION,College Aide,"Engineering, Architecture, & Planning Technology, Data & Innovation",Student,1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805060,DEPT OF DESIGN & CONSTRUCTION,College Aide (Executive),"Engineering, Architecture, & Planning",Student,1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+805212,DEPARTMENT OF TRANSPORTATION,AEU Program Planner,"Engineering, Architecture, & Planning Policy, Research & Analysis Public Safety, Inspections, & Enforcement",Experienced (non-manager),2,2026-10-17,2026-11-30,2026-11-30,2026-12-22,44
+805217,DEPT OF HEALTH/MENTAL HYGIENE,"Director of Health Justice Network (HJN), Bureau of Health Promotion for Justice- Impacted Populations",Health,Manager,1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+805229,DEPARTMENT OF TRANSPORTATION,Assistant Transportation Specialist,"Policy, Research & Analysis Public Safety, Inspections, & Enforcement",Entry-Level,3,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+805241,DEPT OF CITYWIDE ADMIN SVCS,Engineering Auditor,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+805247,DEPT OF HEALTH/MENTAL HYGIENE,"Dual Recovery Coordinator, Bureau of Mental Health",Health,Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+805261,DEPT OF DESIGN & CONSTRUCTION,College Aide (CS),"Engineering, Architecture, & Planning",Student,2,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+805283,DEPT OF ENVIRONMENT PROTECTION,"Director, Personnel Services",Administration & Human Resources Communications & Intergovernmental Affairs,Manager,1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805304,DEPARTMENT OF TRANSPORTATION,MOU Agreement Planner,"Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805305,DEPARTMENT OF TRANSPORTATION,MOU Agreement Planner,"Engineering, Architecture, & Planning Policy, Research & Analysis",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805307,DEPT OF ENVIRONMENT PROTECTION,Chief Marine Engineer Diesel,Building Operations & Maintenance,Experienced (non-manager),4,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+805320,DEPT OF ENVIRONMENT PROTECTION,"Deputy Commissioner, Bureau of Water & Sewer Operations - Administrative Engineer M7","Engineering, Architecture, & Planning",Manager,1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805339,DEPARTMENT OF TRANSPORTATION,Community Coordinator,"Finance, Accounting, & Procurement Policy, Research & Analysis",Entry-Level,2,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+805340,DEPT OF ENVIRONMENT PROTECTION,"Deputy Commissioner, Bureau of Water & Sewer Operations - Administrative Project Manager M7","Engineering, Architecture, & Planning",Manager,1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805398,DEPT OF HEALTH/MENTAL HYGIENE,"Program Quality Manager, Bureau of Hepatitis, HIV, and STI","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-09,2026-11-30,2026-11-30,2026-12-22,52
+805400,DEPT OF HEALTH/MENTAL HYGIENE,"Program Coordinator, Bureau of Division Management & Systems Coordination","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805412,HRA/DEPT OF SOCIAL SERVICES,PROJECT MANAGER/SR. TECHNICAL ANALYST,"Technology, Data & Innovation Social Services",Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+805422,HRA/DEPT OF SOCIAL SERVICES,INCIDENT AND PROBLEM MANAGEMENT LEAD,"Technology, Data & Innovation Social Services",Experienced (non-manager),1,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+805449,HRA/DEPT OF SOCIAL SERVICES,INFOLINE AGENT,Constituent Services & Community Programs Social Services,Entry-Level,3,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+805604,NYC HOUSING AUTHORITY,UKG Techno - Functional Lead,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+805613,OFFICE OF THE MAYOR,"Special Assistant, People & Operations","Administration & Human Resources Technology, Data & Innovation Building Operations & Maintenance",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805616,DEPT OF HEALTH/MENTAL HYGIENE,"Senior Recruitment Specialist, Bureau of Food Safety and Community Sanitation",Administration & Human Resources,Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805687,DEPT OF ENVIRONMENT PROTECTION,Senior Inspector,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+805690,DEPARTMENT OF PROBATION,Agency Attorney,Legal Affairs,Experienced (non-manager),2,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805695,DEPT OF HEALTH/MENTAL HYGIENE,"Energy Engineer, Bureau of Facilities Planning and Administrative Services","Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805710,DEPT OF HEALTH/MENTAL HYGIENE,"Administrative Support, Bureau of Mental Health",Health,Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805711,DEPT OF DESIGN & CONSTRUCTION,Deputy Commissioner,"Engineering, Architecture, & Planning",Manager,1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+805712,DEPT OF HEALTH/MENTAL HYGIENE,"AOT Team Lead Support, Bureau of Mental Health",Health,Experienced (non-manager),1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805725,DEPT OF HEALTH/MENTAL HYGIENE,Institutional Aide,Building Operations & Maintenance,Entry-Level,1,2026-10-13,2026-11-30,2026-11-30,2026-12-22,48
+805823,DEPT OF HEALTH/MENTAL HYGIENE,"Senior Manager of Capacity Building, Office of Deputy Commissioner","Policy, Research & Analysis",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805825,DEPT OF HEALTH/MENTAL HYGIENE,"Supervising Inspector, Bureau of Environmental Disease Prevention","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805838,DEPT OF HEALTH/MENTAL HYGIENE,"GIS Analyst, Bureau of Environmental Surveillance and Policy","Policy, Research & Analysis",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805842,DEPT OF HEALTH/MENTAL HYGIENE,"Exterminator, Bureau of Veterinary and Pest Control Services",Building Operations & Maintenance,Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805898,DEPT OF DESIGN & CONSTRUCTION,Division Administrative Officer,Administration & Human Resources,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+805919,NYC HOUSING AUTHORITY,Senior Manager,"Policy, Research & Analysis",Manager,1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+805923,DEPT OF HEALTH/MENTAL HYGIENE,"Program Quality Manager, Bureau of Hepatitis, HIV, and STI","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805925,OFFICE OF THE COMPTROLLER,Multimedia Designer,Communications & Intergovernmental Affairs,Manager,1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+805953,HOUSING PRESERVATION & DVLPMNT,Analytics & Reporting Engineer for the Division of Strategic Operations & Analytics,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+805966,DEPARTMENT OF SANITATION,Data Engineer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+805973,DEPT OF DESIGN & CONSTRUCTION,Project Manager (Environmental),"Engineering, Architecture, & Planning",Experienced (non-manager),2,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+805974,HOUSING PRESERVATION & DVLPMNT,IT Project Manager for the Division of HPD TECH,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+805985,OFFICE OF CRIMINAL JUSTICE,General Counsel,Legal Affairs,Executive,1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+806004,CONSUMER AND WORKER PROTECTION,Senior Staff Counsel,Legal Affairs,Experienced (non-manager),1,2026-10-14,2026-11-30,2026-11-30,2026-12-22,47
+806023,DEPARTMENT OF TRANSPORTATION,"Assistant Commissioner, Automated Enforcement Unit","Administration & Human Resources Policy, Research & Analysis",Manager,1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806025,DEPT OF ENVIRONMENT PROTECTION,Air Permitting Engineering Intern,"Green Jobs Engineering, Architecture, & Planning Public Safety, Inspections, & Enforcement",Entry-Level,1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806112,DEPT OF HEALTH/MENTAL HYGIENE,"Harm Reduction Contracts Coordinator, Bureau of Alcohol and Drug Use",Health,Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806123,DEPT OF HEALTH/MENTAL HYGIENE,"Qualitative Research Analyst, Bureau of Alcohol and Drug Use","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806161,DEPT OF HEALTH/MENTAL HYGIENE,"Public Health Adviser, Bureau of Public Health Clinics",Health,Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806165,DEPT OF HEALTH/MENTAL HYGIENE,"Program Manager, Bureau of Tuberculosis Control","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806170,DEPT OF HEALTH/MENTAL HYGIENE,"Investigator- Complex Investigations, Bureau of Tuberculosis Control","Health Policy, Research & Analysis",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806200,DEPARTMENT OF CORRECTION,Investigator (Discipline),"Public Safety, Inspections, & Enforcement",Experienced (non-manager),2,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+806201,FINANCIAL INFO SVCS AGENCY,NYCAPS Systems Analyst,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806267,DEPARTMENT OF PROBATION,Chief Information Security Officer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806282,DEPARTMENT OF TRANSPORTATION,Deputy Director,"Policy, Research & Analysis",Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+806307,DEPT OF ENVIRONMENT PROTECTION,Assistant Environmental Engineer/Technical Review,"Engineering, Architecture, & Planning Public Safety, Inspections, & Enforcement",Entry-Level,1,2026-10-15,2026-11-30,2026-11-30,2026-12-22,46
+806372,OFF OF PAYROLL ADMINISTRATION,"Supervisor of the Payroll Funding, Certification and ACH Unit (PFCAU)","Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+806397,HRA/DEPT OF SOCIAL SERVICES,COORDINATED ENTRY RESEARCH ANALYST,"Administration & Human Resources Technology, Data & Innovation Policy, Research & Analysis Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+806478,DEPARTMENT OF BUSINESS SERV.,Chief Administrative Officer,"Constituent Services & Community Programs Policy, Research & Analysis",Manager,1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806502,DEPT OF DESIGN & CONSTRUCTION,Director of Recruitment and Retention,Administration & Human Resources,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+806503,DEPT OF CITYWIDE ADMIN SVCS,Senior Program Manager,Green Jobs Building Operations & Maintenance,Manager,1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+806563,DEPT OF DESIGN & CONSTRUCTION,Associate Commissioner,"Engineering, Architecture, & Planning",Manager,1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+806567,OFFICE OF THE COMPTROLLER,Unit Chief - Judgment and Claims,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806570,OFFICE OF THE MAYOR,Division Chief of Neighborhood Safety,"Mental Health Health Policy, Research & Analysis Social Services",Executive,1,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+806600,DEPT OF HEALTH/MENTAL HYGIENE,"Supervising Medical Doctor, Bureau of School Health",Health,Experienced (non-manager),1,2026-10-16,2026-11-30,2026-11-30,2026-12-22,45
+806604,DEPT OF CITYWIDE ADMIN SVCS,Deputy Director,"Green Jobs Engineering, Architecture, & Planning",Manager,1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+806610,CONSUMER AND WORKER PROTECTION,Inspector,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-17,2026-11-30,2026-11-30,2026-12-22,44
+806611,DEPT OF CITYWIDE ADMIN SVCS,Deputy Director,"Green Jobs Engineering, Architecture, & Planning",Manager,1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+806743,OFFICE OF THE COMPTROLLER,Litigation Attorney,Legal Affairs,Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806754,DEPARTMENT OF PROBATION,IT Community Technician,"Technology, Data & Innovation",Entry-Level,3,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806765,HUMAN RIGHTS COMMISSION,Agency Attorney Interne,Legal Affairs,Entry-Level,1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806786,DEPT OF HEALTH/MENTAL HYGIENE,"College Aide, Bureau of Immunization",Administration & Human Resources,Student,1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806797,NYC HOUSING AUTHORITY,Senior Manager of Cyber Security Operations,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+806800,PRESIDENT BOROUGH OF MANHATTAN,Digital Communications Associate,Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806815,DEPT OF ENVIRONMENT PROTECTION,SCADA Support Specialist,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806837,DEPT OF HEALTH/MENTAL HYGIENE,"Junior Public Health Nurse, Bureau of School Health",Health,Experienced (non-manager),75,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806846,DEPT OF HEALTH/MENTAL HYGIENE,"School Mental Health Coordinator, Bureau of School Health",Health,Experienced (non-manager),1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806865,DEPARTMENT OF CORRECTION,Staff Nurse (AIU),Health,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+806866,DISTRICT ATTORNEY-MANHATTAN,Spanish Interpreter/Translator Intern,Legal Affairs,Student,1,2026-10-19,2026-11-30,2026-11-30,2026-12-22,42
+806977,OFFICE OF LABOR RELATIONS,EAP Counselor,Mental Health,Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+806982,CAMPAIGN FINANCE BOARD,Youth Engagement Specialist,Constituent Services & Community Programs,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+806990,HRA/DEPT OF SOCIAL SERVICES,FAIR FARES AGENT,Social Services,Entry-Level,4,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807003,HRA/DEPT OF SOCIAL SERVICES,MEDICAID UNIT SUPERVISOR,Administration & Human Resources Social Services,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807070,HRA/DEPT OF SOCIAL SERVICES,CASE MANAGEMENT TEAM LEADER,Social Services,Experienced (non-manager),2,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807082,DEPARTMENT OF INVESTIGATION,Inspector General,"Public Safety, Inspections, & Enforcement",Manager,1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807101,OFFICE OF MANAGEMENT & BUDGET,"Analyst  Law, Elected Officials, Administration, and Finance (LEAF)","Finance, Accounting, & Procurement Policy, Research & Analysis",Entry-Level,1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807106,BRONX DISTRICT ATTORNEY,Program Specialist,Constituent Services & Community Programs Legal Affairs,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807133,HRA/DEPT OF SOCIAL SERVICES,CASE MANAGEMENT SUPERVISOR,Social Services,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807141,HRA/DEPT OF SOCIAL SERVICES,CASE MANAGEMENT SUPERVISOR,Social Services,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807150,OFFICE OF MANAGEMENT & BUDGET,"Unit Head  Law, Elected Officials, Administration, and Finance (LEAF)","Finance, Accounting, & Procurement Policy, Research & Analysis",Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807165,OFFICE OF MANAGEMENT & BUDGET,Unit Head  TRANSPORTATION,"Finance, Accounting, & Procurement Policy, Research & Analysis",Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807176,CONSUMER AND WORKER PROTECTION,Staff Counsel,Legal Affairs,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807262,DEPT OF HEALTH/MENTAL HYGIENE,"Supervisor Electrician, Bureau of Operations",Building Operations & Maintenance,Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807277,DEPT OF ENVIRONMENT PROTECTION,Network Support Specialist,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807309,PRESIDENT BOROUGH OF MANHATTAN,Capital Projects and Budget Associate,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807402,HRA/DEPT OF SOCIAL SERVICES,SECURITY ANALYST,"Technology, Data & Innovation Social Services",Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807416,OFFICE OF THE COMPTROLLER,Senior Digital Producer,Communications & Intergovernmental Affairs,Manager,1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807442,HRA/DEPT OF SOCIAL SERVICES,ASSISTANT MANAGER,Administration & Human Resources Social Services,Experienced (non-manager),1,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40
+807482,DEPT OF HEALTH/MENTAL HYGIENE,"EEO Director, Office of the Deputy Commissioner",Administration & Human Resources,Manager,1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+807504,DEPARTMENT OF INVESTIGATION,Confidential Investigator,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807626,DISTRICT ATTORNEY RICHMOND COU,Human Capital Coordinator,Administration & Human Resources,Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+807663,OFFICE OF LABOR RELATIONS,Assistant General Counsel,Legal Affairs,Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+807676,BRONX DISTRICT ATTORNEY,Specialized TPA - Grand Jury Unit,"Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-10-22,2026-11-30,2026-11-30,2026-12-22,39
+807766,DEPARTMENT OF TRANSPORTATION,BOB - Project Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+807779,DEPARTMENT OF TRANSPORTATION,Deputy Director - Customer Service,Administration & Human Resources,Experienced (non-manager),1,2026-11-22,2026-11-30,2026-11-30,2026-12-22,8
+807791,DEPT OF ENVIRONMENT PROTECTION,Microbiology Quality Assurance Officer,"Policy, Research & Analysis Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807794,HRA/DEPT OF SOCIAL SERVICES,OFFICE MANAGER,Social Services,Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807796,HRA/DEPT OF SOCIAL SERVICES,TIMEKEEPER,Social Services,Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807861,ADMIN TRIALS AND HEARINGS,Financial Analyst,"Finance, Accounting, & Procurement",Entry-Level,1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807874,DEPT OF ENVIRONMENT PROTECTION,Instrumentation Specialist,"Engineering, Architecture, & Planning Building Operations & Maintenance Public Safety, Inspections, & Enforcement",Entry-Level,3,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807875,POLICE DEPARTMENT,Media Services Technician,"Technology, Data & Innovation Legal Affairs",Experienced (non-manager),5,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807877,HRA/DEPT OF SOCIAL SERVICES,ELIGIBILITY WORKER,Mental Health Social Services,Experienced (non-manager),13,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807878,OFF OF PAYROLL ADMINISTRATION,Payroll Funding Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807881,DEPT OF ENVIRONMENT PROTECTION,SCADA Support Specialist,"Technology, Data & Innovation",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807887,DEPT OF ENVIRONMENT PROTECTION,Associate Chemist,"Policy, Research & Analysis",Entry-Level,2,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807897,BRONX DISTRICT ATTORNEY,Rackets Investigator,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),6,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807899,DISTRICT ATTORNEY KINGS COUNTY,Senior Virtual Currency Analyst,"Technology, Data & Innovation Legal Affairs",Experienced (non-manager),1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+807953,CAMPAIGN FINANCE BOARD,Budget Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-10-23,2026-11-30,2026-11-30,2026-12-22,38
+807957,DEPARTMENT OF TRANSPORTATION,BOB- Project Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+807961,DEPARTMENT OF TRANSPORTATION,BOB- Associate Project Manager III,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+808117,FIRE DEPARTMENT,COMMUNITY COORDINATOR,Administration & Human Resources,Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+808143,FIRE DEPARTMENT,DCAS COMPLIANCE ASSOCIATE,"Building Operations & Maintenance Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+808228,DISTRICT ATTORNEY-MANHATTAN,HTRU Investigative Analyst,"Legal Affairs Policy, Research & Analysis",Entry-Level,1,2026-10-28,2026-11-30,2026-11-30,2026-12-22,33
+808364,DEPARTMENT OF TRANSPORTATION,Clerical Associate,"Administration & Human Resources Building Operations & Maintenance Policy, Research & Analysis Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+808719,NYC HOUSING AUTHORITY,Supervising Special Officer Level I,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+808877,DEPARTMENT OF FINANCE,Exemptions Processor,Constituent Services & Community Programs Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-11-10,2026-11-30,2026-11-30,2026-12-22,20
+808914,DEPARTMENT OF FINANCE,Payment Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-09,2026-11-30,2026-11-30,2026-12-22,21
+808957,DEPARTMENT OF TRANSPORTATION,RRM - Climber & Pruner,Building Operations & Maintenance,Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+808958,CONSUMER AND WORKER PROTECTION,Associate General Counsel,Legal Affairs,Experienced (non-manager),1,2026-10-29,2026-11-30,2026-11-30,2026-12-22,32
+808961,DEPT OF DESIGN & CONSTRUCTION,Resident Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+808967,DEPT OF DESIGN & CONSTRUCTION,Resident Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-10-30,2026-11-30,2026-11-30,2026-12-22,31
+809081,FIRE DEPARTMENT,AUTO MECHANIC,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),2,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+809121,DEPT OF CITYWIDE ADMIN SVCS,Stationary Engineer,Building Operations & Maintenance,Experienced (non-manager),2,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+809170,HOUSING PRESERVATION & DVLPMNT,MEP Reviewer (Mechanical) for the Division of Building Land Development Services,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+809244,NYC HOUSING AUTHORITY,CARETAKER P (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+809299,POLICE DEPARTMENT,COLLEGE AIDES,Legal Affairs,Student,4,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+809341,DEPT OF YOUTH & COMM DEV SRVS,Systems Analyst,"Technology, Data & Innovation",Manager,1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+809342,DEPARTMENT OF TRANSPORTATION,Capital Budget Analyst,"Finance, Accounting, & Procurement Policy, Research & Analysis",Experienced (non-manager),2,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+809415,NYC HOUSING AUTHORITY,CARETAKER P (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-12,2026-11-30,2026-11-30,2026-12-22,18
+809424,NYC EMPLOYEES RETIREMENT SYS,Organizational Change Management Business Specialist,"Technology, Data & Innovation Policy, Research & Analysis",Experienced (non-manager),1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+809443,BRONX DISTRICT ATTORNEY,Trial Preparation Assistant II - Public Integrity Bureau (Investigations Division),Legal Affairs,Experienced (non-manager),1,2026-11-02,2026-11-30,2026-11-30,2026-12-22,28
+809460,HOUSING PRESERVATION & DVLPMNT,"Assistant Commissioner of Diversity, Equity and Inclusion/Equal Employment Opportunity",Legal Affairs,Manager,1,2026-11-04,2026-11-30,2026-11-30,2026-12-22,26
+809705,NYC HOUSING AUTHORITY,ESTIMATOR (GENERAL CONSTRUCTION),Building Operations & Maintenance,Entry-Level,1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+809715,NYC HOUSING AUTHORITY,CARETAKER P (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-12,2026-11-30,2026-11-30,2026-12-22,18
+809741,DISTRICT ATTORNEY KINGS COUNTY,Youth Initiatives Program Administrator,Legal Affairs Social Services,Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+809929,DEPT OF PARKS & RECREATION,Construction Project Manager for Trees and Sidewalks,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+809953,DISTRICT ATTORNEY RICHMOND COU,Community Liaison,Constituent Services & Community Programs Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+809961,HOUSING PRESERVATION & DVLPMNT,Inspector for the Division of Property Management,Building Operations & Maintenance,Experienced (non-manager),1,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+810000,DEPARTMENT OF TRANSPORTATION,Fiscal Coordinator,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-21,2026-11-30,2026-11-30,2026-12-22,9
+810003,HOUSING PRESERVATION & DVLPMNT,Director of Housing Retention and Stabilization for the Division of Housing Stability,Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+810012,DEPARTMENT OF CORRECTION,COOK,Health,Entry-Level,2,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+810019,DEPARTMENT OF CORRECTION,Procurement Analyst,"Finance, Accounting, & Procurement Health",Experienced (non-manager),1,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+810024,HOUSING PRESERVATION & DVLPMNT,Digital Support Specialist for the  Division of Budget & Program Operations (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+810028,HOUSING PRESERVATION & DVLPMNT,Executive Agency Counsel,Legal Affairs,Manager,2,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+810029,HOUSING PRESERVATION & DVLPMNT,Digital Support Supervisor for the  Division of Budget & Program Operations (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+810043,HOUSING PRESERVATION & DVLPMNT,Senior Business Analyst for the Division of Budget and Program Operations (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+810050,HOUSING PRESERVATION & DVLPMNT,Court Liaison for the  Division of Tenant & Owner Resources (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-05,2026-11-30,2026-11-30,2026-12-22,25
+810092,LAW DEPARTMENT,OFFICE CLERK - OPERATIONS,Legal Affairs,Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+810093,DEPT OF ENVIRONMENT PROTECTION,Project Manager,"Green Jobs Engineering, Architecture, & Planning Technology, Data & Innovation Policy, Research & Analysis",Experienced (non-manager),2,2026-11-29,2026-11-30,2026-11-30,2026-12-22,1
+810134,NYC HOUSING AUTHORITY,Housing Assistant,Administration & Human Resources,Experienced (non-manager),1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+810144,DEPARTMENT OF TRANSPORTATION,Civil Engineer Intern - SIF,"Engineering, Architecture, & Planning",Entry-Level,1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+810198,NYC HOUSING AUTHORITY,Caretaker (HA) X,Building Operations & Maintenance,Entry-Level,1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+810210,DEPARTMENT OF TRANSPORTATION,SW - Community Associate,"Constituent Services & Community Programs Public Safety, Inspections, & Enforcement",Entry-Level,1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+810211,HOUSING PRESERVATION & DVLPMNT,"Project Manager, Construction & Completions for the Division of Portfolio Management & Conversions","Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+810213,NYC FIRE PENSION FUND,PENSION PAYROLL PROCESSOR,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+810236,DEPARTMENT OF SANITATION,Civil Auditor,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+810284,NYC HOUSING AUTHORITY,Project Manager,"Engineering, Architecture, & Planning Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+810320,HOUSING PRESERVATION & DVLPMNT,Client Services Specialist for the  Division of Tenant & Owner Resources (City HAP Program),Constituent Services & Community Programs,Entry-Level,1,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+810321,HOUSING PRESERVATION & DVLPMNT,Coordinator for the Division of Tenant & Owner Resources (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),2,2026-11-06,2026-11-30,2026-11-30,2026-12-22,24
+810333,HOUSING PRESERVATION & DVLPMNT,Director of Operations for the  Division of Tenant & Owner Resources (CityHAP Program),Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-07,2026-11-30,2026-11-30,2026-12-22,23
+810335,NYC HOUSING AUTHORITY,RESIDENT BUILDING SUPERINTENDENT (HA),Building Operations & Maintenance,Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+810337,NYC HOUSING AUTHORITY,CARETAKER X (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+810396,NYC HOUSING AUTHORITY,External Affairs Associate,Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+810420,NYC HOUSING AUTHORITY,Salvage Officer,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+810423,DEPARTMENT OF CORRECTION,"Assistant Commissioner, Investigation Division - Intel","Public Safety, Inspections, & Enforcement",Manager,1,2026-11-10,2026-11-30,2026-11-30,2026-12-22,20
+810446,DEPARTMENT OF CORRECTION,Visit Operations Coordinator P/T,Constituent Services & Community Programs,Experienced (non-manager),6,2026-11-09,2026-11-30,2026-11-30,2026-12-22,21
+810466,DEPARTMENT OF CORRECTION,Assistant Commissioner- Training and Development,"Administration & Human Resources Policy, Research & Analysis",Experienced (non-manager),1,2026-11-09,2026-11-30,2026-11-30,2026-12-22,21
+810474,NYC HOUSING AUTHORITY,Project Manager Modernization Program,"Engineering, Architecture, & Planning",Manager,1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+810485,NYC HOUSING AUTHORITY,Housing Assistant,Administration & Human Resources,Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+810526,DEPARTMENT OF TRANSPORTATION,Procurement Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+810566,POLICE DEPARTMENT,"Agency Attorney, III, Liaison to the Hate Crimes Unit",Legal Affairs,Experienced (non-manager),1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+810669,HOUSING PRESERVATION & DVLPMNT,Director of Conversions for the Division of Portfolio Management & Conversions,"Engineering, Architecture, & Planning",Manager,1,2026-11-10,2026-11-30,2026-11-30,2026-12-22,20
+810684,POLICE DEPARTMENT,Staff Analyst,Administration & Human Resources,Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+810717,POLICE DEPARTMENT,Community Assistant (Part-Time),Administration & Human Resources,Experienced (non-manager),2,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+810744,DEPT OF HEALTH/MENTAL HYGIENE,Criminalist III (Forensic Biology),Health,Experienced (non-manager),1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+810745,HOUSING PRESERVATION & DVLPMNT,Personnel Liaison for the Division of Budget & Program Operations (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-10,2026-11-30,2026-11-30,2026-12-22,20
+810749,HOUSING PRESERVATION & DVLPMNT,Team Leader for the Division of Tenant & Owner Resources (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),2,2026-11-10,2026-11-30,2026-11-30,2026-12-22,20
+810773,HOUSING PRESERVATION & DVLPMNT,Case Manager for the  Division of Tenant & Owner Resources (City HAP Program),Constituent Services & Community Programs,Entry-Level,4,2026-11-10,2026-11-30,2026-11-30,2026-12-22,20
+810795,DEPARTMENT OF FINANCE,Business Analyst,"Technology, Data & Innovation",Experienced (non-manager),3,2026-11-21,2026-11-30,2026-11-30,2026-12-22,9
+810806,DEPARTMENT OF FINANCE,"Director, Fiscal Services","Administration & Human Resources Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+810807,POLICE DEPARTMENT,Auto Body Worker,Building Operations & Maintenance,Entry-Level,6,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+810924,NYC HOUSING AUTHORITY,Deputy Director,"Constituent Services & Community Programs Communications & Intergovernmental Affairs Public Safety, Inspections, & Enforcement",Executive,1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+810938,DEPARTMENT OF FINANCE,Sheriff Counsel,Legal Affairs,Experienced (non-manager),1,2026-11-14,2026-11-30,2026-11-30,2026-12-22,16
+810944,FIRE DEPARTMENT,Associate Fire Protection Inspector L-2,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+810962,DEPT OF PARKS & RECREATION,Project Development Coordinator for In-House Tree Planting,Constituent Services & Community Programs Green Jobs,Experienced (non-manager),1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+810971,DEPT OF PARKS & RECREATION,Program Manager for Stormwater Permitting,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+810987,BRONX DISTRICT ATTORNEY,"Trial Division (GCB) - Trial Preparation Assistant, Level II","Legal Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-11-12,2026-11-30,2026-11-30,2026-12-22,18
+811014,DEPARTMENT OF TRANSPORTATION,"Deputy Director, Rapid Bus Network Development","Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+811039,DEPARTMENT OF TRANSPORTATION,"Deputy Director, Rapid Bus Network Development","Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+811045,POLICE DEPARTMENT,Computer Aide (Part-Time),"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+811046,DEPT OF PARKS & RECREATION,Exterminator,Building Operations & Maintenance,Entry-Level,2,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+811061,DEPT OF PARKS & RECREATION,Wetlands Project Coordinator,"Administration & Human Resources Green Jobs Policy, Research & Analysis",Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811063,DEPARTMENT OF TRANSPORTATION,"Assistant Director, Rapid Bus Network Development","Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+811084,DEPARTMENT OF TRANSPORTATION,Contract Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-22,2026-11-30,2026-11-30,2026-12-22,8
+811155,DEPARTMENT OF CORRECTION,"Deputy Director, Investigations","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+811176,POLICE DEPARTMENT,Project Policy Advisor,"Administration & Human Resources Communications & Intergovernmental Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811241,DEPARTMENT OF TRANSPORTATION,"Assistant Director, Transit Data & Policy","Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+811248,DISTRICT ATTORNEY KINGS COUNTY,Receptionist / Secretary (Office-Wide),Legal Affairs,Entry-Level,1,2026-11-13,2026-11-30,2026-11-30,2026-12-22,17
+811259,DEPARTMENT OF TRANSPORTATION,"Assistant Director, Bus Stop Planning and Accessibility","Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+811295,POLICE DEPARTMENT,Policy Analyst,"Policy, Research & Analysis",Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+811308,NYC HOUSING AUTHORITY,ASSISTANT RESIDENT BUILDING SUPT (HA),Building Operations & Maintenance,Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+811309,DEPARTMENT OF CORRECTION,Special Projects Technician,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+811360,LAW DEPARTMENT,Attorney,Legal Affairs,Experienced (non-manager),1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+811363,NYC HOUSING AUTHORITY,CARETAKER X (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811376,NYC HOUSING AUTHORITY,CARETAKER X (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+811396,HOUSING PRESERVATION & DVLPMNT,Director Interagency Coordinator,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+811446,HOUSING PRESERVATION & DVLPMNT,"Community Coordinator, Fix the City Initiative for Office of Enforcement and Neighborhood Services (OENS","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+811455,DEPARTMENT OF PROBATION,Timekeeper,Administration & Human Resources,Entry-Level,1,2026-11-16,2026-11-30,2026-11-30,2026-12-22,14
+811482,POLICE DEPARTMENT,Administrative Electrical & Fire Alarms Engineer,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+811647,LAW DEPARTMENT,Bookkeeper,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811653,BRONX DISTRICT ATTORNEY,Senior Rackets Investigator,"Legal Affairs Public Safety, Inspections, & Enforcement",Experienced (non-manager),8,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811673,DEPT OF HEALTH/MENTAL HYGIENE,"Assistant General Counsel - AOT, Office of General Counsel",Legal Affairs,Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811686,POLICE DEPARTMENT,Accountant (Part-Time),"Finance, Accounting, & Procurement",Experienced (non-manager),4,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+811692,DEPT OF HEALTH/MENTAL HYGIENE,"Public Health Nurse, Bureau of School Health",Health,Experienced (non-manager),75,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811694,DISTRICT ATTORNEY KINGS COUNTY,Network Administrator,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811698,DISTRICT ATTORNEY KINGS COUNTY,Senior Help Desk Technician,"Technology, Data & Innovation",Experienced (non-manager),2,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811726,NYC HOUSING AUTHORITY,SECRETARY,Administration & Human Resources Building Operations & Maintenance,Entry-Level,1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+811761,DISTRICT ATTORNEY-MANHATTAN,Senior Rackets Investigator,"Legal Affairs Policy, Research & Analysis",Entry-Level,1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811763,OFFICE OF RACIAL EQUITY,Senior Operations Advisor,"Constituent Services & Community Programs Communications & Intergovernmental Affairs Policy, Research & Analysis",Executive,1,2026-11-17,2026-11-30,2026-11-30,2026-12-22,13
+811788,HOUSING PRESERVATION & DVLPMNT,Senior Data Analyst for the Division of Budget & Program Operations (City HAP Program),Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811849,NYC HOUSING AUTHORITY,CARETAKER X (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+811856,POLICE DEPARTMENT,"Bookkeeper, III","Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+811868,NYC HOUSING AUTHORITY,CARETAKER X (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+811882,NYC EMPLOYEES RETIREMENT SYS,CERTIFIED IT ADMINISTRATOR (LAN/WAN),"Technology, Data & Innovation",Entry-Level,1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811886,LAW DEPARTMENT,Cashier,"Administration & Human Resources Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811914,POLICE DEPARTMENT,College Aide,Administration & Human Resources,Student,1,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+811931,NYC HOUSING AUTHORITY,Assistant Resident Buildings Superintendent,Building Operations & Maintenance,Manager,1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+811947,HOUSING PRESERVATION & DVLPMNT,HLD Agency Attorney L2 for the Housing Litigation Division (HLD),Legal Affairs,Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811977,DEPT OF ENVIRONMENT PROTECTION,"Chief, Project and Field Compliance","Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811987,DEPT OF YOUTH & COMM DEV SRVS,Sr Systems Analyst,"Technology, Data & Innovation",Manager,1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+811996,NYC HOUSING AUTHORITY,CARETAKER X (HA),Building Operations & Maintenance,Entry-Level,1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+812008,DEPT OF CITYWIDE ADMIN SVCS,Investigations and Compliance College Aide,"Policy, Research & Analysis",Student,1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+812039,DISTRICT ATTORNEY KINGS COUNTY,Youth Initiatives Assistant Administrator,Legal Affairs Social Services,Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+812044,DEPARTMENT OF FINANCE,Time & Leave Coordinator,Administration & Human Resources,Experienced (non-manager),1,2026-11-18,2026-11-30,2026-11-30,2026-12-22,12
+812048,NYC HOUSING AUTHORITY,HOUSING ASSISTANT,Administration & Human Resources Constituent Services & Community Programs,Entry-Level,1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812094,HOUSING PRESERVATION & DVLPMNT,Owner Services Specialist for the  Division of Tenant & Owner Resources (City HAP Program),Constituent Services & Community Programs,Entry-Level,3,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+812107,DEPT OF PARKS & RECREATION,Nursery Associate,Green Jobs Building Operations & Maintenance,Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812118,LAW DEPARTMENT,Deputy Chief of Tax and Bankruptcy Litigation,Legal Affairs,Manager,1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812121,NYC EMPLOYEES RETIREMENT SYS,IT AUTOMATION AND MONITORING ENGINEER,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-19,2026-11-30,2026-11-30,2026-12-22,11
+812127,DEPT OF PARKS & RECREATION,Senior Liaison for Forestry Administration,Administration & Human Resources Green Jobs,Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812132,DEPT OF PARKS & RECREATION,Senior Arborist for Capital Projects,"Green Jobs Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812134,DEPARTMENT OF FINANCE,Payroll Supervisor,"Administration & Human Resources Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-21,2026-11-30,2026-11-30,2026-12-22,9
+812139,DEPARTMENT OF TRANSPORTATION,Auto Mechanic,"Public Safety, Inspections, & Enforcement",Entry-Level,3,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812156,DEPT OF PARKS & RECREATION,Natural Areas Crew Member,Green Jobs Building Operations & Maintenance,Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812174,DEPARTMENT OF BUILDINGS,Senior Electrical Code Revision Engineer,"Engineering, Architecture, & Planning",Manager,1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812177,DEPT OF PARKS & RECREATION,Supervisor of Mechanics (Mechanical Equipment),Building Operations & Maintenance,Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812181,DEPARTMENT OF BUILDINGS,Financial Analyst,"Finance, Accounting, & Procurement",Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812189,DEPT OF PARKS & RECREATION,Maintenance Worker,Building Operations & Maintenance,Entry-Level,1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812200,DEPT OF PARKS & RECREATION,Associate Site Administrator,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812280,DEPT OF HEALTH/MENTAL HYGIENE,"Public Health Assistant, Data Entry",Constituent Services & Community Programs Health,Entry-Level,1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812299,HOUSING PRESERVATION & DVLPMNT,HLD Agency Attorney L2 for the Housing Litigation Division (HLD),Legal Affairs,Experienced (non-manager),1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812315,DEPARTMENT OF FINANCE,Hearing Claims Processor,Constituent Services & Community Programs Communications & Intergovernmental Affairs,Experienced (non-manager),2,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812331,DISTRICT ATTORNEY KINGS COUNTY,Intelligence Analyst,Legal Affairs,Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812352,BRONX DISTRICT ATTORNEY,Research and Analysis of Digital Evidence (RADE),Legal Affairs,Student,5,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+812382,DEPARTMENT OF FINANCE,Court Assets Customer Service Representative,Constituent Services & Community Programs,Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+812388,DISTRICT ATTORNEY KINGS COUNTY,D.A.T. Clerk,Legal Affairs,Entry-Level,2,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812413,DEPARTMENT OF BUSINESS SERV.,"Managing Director, Industry Engagement",Constituent Services & Community Programs,Manager,1,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812419,DEPT OF CITYWIDE ADMIN SVCS,City Custodial Assistant,Building Operations & Maintenance,Entry-Level,13,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812420,DEPT OF CITYWIDE ADMIN SVCS,City Custodial Assistant,Building Operations & Maintenance,Entry-Level,4,2026-11-20,2026-11-30,2026-11-30,2026-12-22,10
+812484,DEPARTMENT OF FINANCE,Camera Unit Processor,Constituent Services & Community Programs Communications & Intergovernmental Affairs,Experienced (non-manager),2,2026-11-28,2026-11-30,2026-11-30,2026-12-22,2
+812576,DEPARTMENT OF PROBATION,Community Associate,Constituent Services & Community Programs,Entry-Level,6,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+812620,FIRE DEPARTMENT,COMPUTER ASSOCIATE (TECHNICAL SUPPORT),"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-23,2026-11-30,2026-11-30,2026-12-22,7
+812625,DEPT OF HEALTH/MENTAL HYGIENE,HR Records College Aide,Administration & Human Resources Health,Student,1,2026-11-26,2026-11-30,2026-11-30,2026-12-22,4
+812643,POLICE DEPARTMENT,"Computer Associate Operations, II","Technology, Data & Innovation",Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+812740,FIRE DEPARTMENT,FIRE DEPARTMENT BHS EMBEDDED SUPPORT ENGINEER,"Health Technology, Data & Innovation",Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812768,DEPARTMENT OF FINANCE,Administrative Coordinator,"Communications & Intergovernmental Affairs Policy, Research & Analysis",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+812772,DEPT OF HEALTH/MENTAL HYGIENE,Graduate Medical Education Program Specialist,Administration & Human Resources Health,Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812800,LAW DEPARTMENT,Practice Management Assistant,"Policy, Research & Analysis",Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+812830,DEPT OF HEALTH/MENTAL HYGIENE,"Human Resources Associate, Workforce Operations",Administration & Human Resources,Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812864,POLICE DEPARTMENT,Research Assistant (Part-Time),"Technology, Data & Innovation Policy, Research & Analysis",Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+812873,FIRE DEPARTMENT,DIRECTOR OF OSHA,"Engineering, Architecture, & Planning Building Operations & Maintenance Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-24,2026-11-30,2026-11-30,2026-12-22,6
+812893,DEPARTMENT OF BUILDINGS,Concrete Enforcement Engineering Intern,"Engineering, Architecture, & Planning",Student,1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+812894,DEPARTMENT OF BUILDINGS,Construction Safety Intern,"Public Safety, Inspections, & Enforcement",Student,1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+812930,DEPARTMENT OF TRANSPORTATION,Director of Strategy & Operations,"Engineering, Architecture, & Planning",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+812994,DEPARTMENT OF CORRECTION,Agency Attorney Level 3,Legal Affairs,Experienced (non-manager),1,2026-11-25,2026-11-30,2026-11-30,2026-12-22,5
+812996,POLICE DEPARTMENT,IT Automation and Monitoring Engineer,"Technology, Data & Innovation",Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+813054,NYC HOUSING AUTHORITY,Deputy Director of Business Operations,Administration & Human Resources,Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+813078,DEPARTMENT OF FINANCE,Customer Service Representative,Constituent Services & Community Programs Communications & Intergovernmental Affairs,Experienced (non-manager),3,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+813079,DEPARTMENT OF FINANCE,Customer Service Representative,Constituent Services & Community Programs Communications & Intergovernmental Affairs,Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+813154,HOUSING PRESERVATION & DVLPMNT,Field Tech,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+813156,POLICE DEPARTMENT,Executive Director,Legal Affairs,Manager,1,2026-11-27,2026-11-30,2026-11-30,2026-12-22,3
+813216,MAYORS OFFICE OF CONTRACT SVCS,"Analyst, Service Desk Operations","Administration & Human Resources Technology, Data & Innovation",Experienced (non-manager),1,2026-11-30,2026-11-30,2026-11-30,2026-12-22,0
+785788,DEPARTMENT OF TRANSPORTATION,Electrical Inspector,"Engineering, Architecture, & Planning Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+804141,DEPT OF ENVIRONMENT PROTECTION,Associate Water Use Inspector I,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),1,2026-10-05,2026-11-30,2026-11-30,2026-12-22,56
+804390,DEPT OF ENVIRONMENT PROTECTION,Associate Water Use Inspector 2,"Public Safety, Inspections, & Enforcement",Experienced (non-manager),5,2026-10-07,2026-11-30,2026-11-30,2026-12-22,54
+807118,HUMAN RIGHTS COMMISSION,Agency Attorney 2,Legal Affairs,Experienced (non-manager),1,2026-10-20,2026-11-30,2026-11-30,2026-12-22,41
+807294,DEPT OF HEALTH/MENTAL HYGIENE,Help Desk Technician (College Aide II),"Technology, Data & Innovation",Student,2,2026-10-21,2026-11-30,2026-11-30,2026-12-22,40

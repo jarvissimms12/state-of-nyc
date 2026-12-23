@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **Question** | How long do City of New York job openings stay unfilled, and which agencies and roles struggle most to hire? |
-| **Data** | Jobs NYC Postings (NYC Open Data `kpav-sd4t`): <!--live:s5_open-->1,365<!--/live--> open jobs, <!--live:s5_positions-->3,881<!--/live--> positions, snapshot of <!--live:s5_date-->Nov 30, 2026<!--/live--> |
+| **Data** | Jobs NYC Postings (NYC Open Data `kpav-sd4t`): <!--live:s5_open-->1,484<!--/live--> open jobs, <!--live:s5_positions-->3,358<!--/live--> positions, snapshot of <!--live:s5_date-->Dec 22, 2026<!--/live--> |
 | **Method** | Age of each open posting; a **lower bound on how long each job has really been open**, recovered from the order of job IDs; and a monthly snapshot history (`data/snapshots/`) that will measure true time-to-fill as postings close |
-| **Result** | Posting dates make hiring look fast: the median open posting is **<!--live:s5_posted-->24<!--/live--> days** old, and nearly all are under 60. But **<!--live:s5_reposted-->29%<!--/live--> are re-posts** of jobs created at least a month earlier. By job ID, the median job has been open **at least <!--live:s5_pipeline-->35<!--/live--> days**, and **<!--live:s5_90plus-->26%<!--/live--> at least 90 days**. The longest-running agency is **<!--live:s5_top_agency-->Admin. for Children's Services<!--/live-->**: <!--live:s5_top_reposted-->88%<!--/live--> of its postings are re-posts, open a median of **<!--live:s5_top_days-->244<!--/live-->+ days**. Pay makes little difference: <!--live:s5_low_pay-->35<!--/live-->+ days for roles under $60k, <!--live:s5_high_pay-->34.5<!--/live-->+ for $130k+. |
+| **Result** | Posting dates make hiring look fast: the median open posting is **<!--live:s5_posted-->22<!--/live--> days** old, and nearly all are under 60. But **<!--live:s5_reposted-->28%<!--/live--> are re-posts** of jobs created at least a month earlier. By job ID, the median job has been open **at least <!--live:s5_pipeline-->43<!--/live--> days**, and **<!--live:s5_90plus-->18%<!--/live--> at least 90 days**. The longest-running agency is **<!--live:s5_top_agency-->Department for the Aging<!--/live-->**: <!--live:s5_top_reposted-->56%<!--/live--> of its postings are re-posts, open a median of **<!--live:s5_top_days-->84.5<!--/live-->+ days**. Pay makes little difference: <!--live:s5_low_pay-->46<!--/live-->+ days for roles under $60k, <!--live:s5_high_pay-->42<!--/live-->+ for $130k+. |
 | **Takeaway** | Re-posting resets the visible date, so posting age understates how hard roles are to fill. Tracking job IDs across monthly snapshots gives real time-to-fill on actual city postings, replacing the simulated hiring data in the talent-acquisition project. |
 
 ![Posting age vs time in pipeline by agency](postings_age_by_agency.png)
@@ -32,20 +32,20 @@ when that date is more than a month before its current posting date.
 <!--live:s5_agency_table-->
 | Agency | Open postings | Median days since posted | Median days in pipeline (at least) | Re-posted |
 |---|---|---|---|---|
-| Admin. for Children's Services | 16 | 12 | **244** | 88% |
-| Department for the Aging | 22 | 15.5 | **122** | 64% |
-| Homeless Services | 16 | 12.5 | **122** | 81% |
-| Office of the Mayor | 66 | 28 | **61** | 48% |
-| Manhattan District Attorney | 23 | 33 | **56** | 26% |
-| HRA / Social Services | 74 | 38 | **55** | 34% |
-| Health & Mental Hygiene | 251 | 26 | **48** | 38% |
+| Department for the Aging | 18 | 33 | **84.5** | 56% |
+| Admin. for Children's Services | 39 | 12 | **83** | 64% |
+| Homeless Services | 18 | 32.5 | **83** | 56% |
+| Office of the Mayor | 61 | 36 | **56** | 54% |
+| Bronx District Attorney | 73 | 27 | **53** | 41% |
+| Police | 19 | 28 | **52** | 42% |
+| Dept Of Design & Construction | 156 | 39 | **52** | 17% |
 <!--/live-->
 
-Fastest, in median days: <!--live:s5_fastest-->Finance (10.5), Parks (13), Management & Budget (13), Police (13.5), Correction (21)<!--/live-->.
+Fastest, in median days: <!--live:s5_fastest-->Department Of Buildings (9), Correction (12), Parks (20), Office Of The Comptroller (20), Management & Budget (21)<!--/live-->.
 
-**By job category** (median days in pipeline, at least): social services <!--live:s5_cat_social-->58.5<!--/live-->,
-health <!--live:s5_cat_health-->52.5<!--/live-->, technology <!--live:s5_cat_tech-->30.5<!--/live-->, finance <!--live:s5_cat_finance-->30<!--/live-->. In social services,
-<!--live:s5_social_180-->21%<!--/live--> of postings have been open 180+ days.
+**By job category** (median days in pipeline, at least): social services <!--live:s5_cat_social-->52<!--/live-->,
+health <!--live:s5_cat_health-->52<!--/live-->, technology <!--live:s5_cat_tech-->42.5<!--/live-->, finance <!--live:s5_cat_finance-->27<!--/live-->. In social services,
+<!--live:s5_social_180-->15%<!--/live--> of postings have been open 180+ days.
 
 **Correction (Dec 2026).** The first version of this study said lower-paid roles stay
 open longest (47+ days under $60k vs 39+ for $130k+, Nov 24 snapshot). In the next
@@ -62,7 +62,7 @@ counted as closed, and its time open (last seen − posting date, plus the job-I
 bound) goes into `closed_postings.csv`. After a few months that's real time-to-fill
 by agency and title, built entirely from public data.
 
-So far: <!--live:s5_snapshots-->2<!--/live--> snapshots and <!--live:s5_closed-->210<!--/live--> closed postings. That's too short a window to
+So far: <!--live:s5_snapshots-->3<!--/live--> snapshots and <!--live:s5_closed-->767<!--/live--> closed postings. That's too short a window to
 report time-to-fill, because it only catches postings that happened to close between snapshots.
 
 **Caveats.** A closed posting may have been filled or cancelled; the feed doesn't say

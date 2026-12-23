@@ -18,9 +18,9 @@ which is also the 2024-25 school year.**
 | | |
 |---|---|
 | **Question** | Do NYC's worst housing conditions line up with school chronic absence and with where the city is hiring? |
-| **Data** | FY2025 NYC Open Data for all 59 community districts: 294,478 heat/hot-water complaints, 898,766 HPD violations, 17,141 evictions, PLUTO housing units; 2024-25 School Quality Reports for 1,680 schools; <!--live:jobs_open-->1,365<!--/live--> live Jobs NYC postings; FY2025 citywide payroll; 2.2M New York State hospital discharges (SPARCS 2024) for the hospital studies |
+| **Data** | FY2025 NYC Open Data for all 59 community districts: 294,478 heat/hot-water complaints, 898,766 HPD violations, 17,141 evictions, PLUTO housing units; 2024-25 School Quality Reports for 1,680 schools; <!--live:jobs_open-->1,484<!--/live--> live Jobs NYC postings; FY2025 citywide payroll; 2.2M New York State hospital discharges (SPARCS 2024) for the hospital studies |
 | **Method** | Server-side SoQL aggregation → SQLite → housing distress index (z-scored log rates) → school-level weighted regressions with district-clustered errors → Streamlit dashboard; 10 follow-up studies; 64 tests; monthly auto-refresh |
-| **Result** | The 10 most-distressed districts hold 14% of homes but **43%** of Class C violations. District housing distress tracks K-8 chronic absence (ρ = 0.65), but once school poverty is controlled it adds nothing (p = 0.71). A school's share of students in temporary housing does: **+3.4 pts** of chronic absence per 10 pts (p = 0.03). City job postings run **<!--live:rate_manhattan-->6.5<!--/live--> per 10k homes** in Manhattan vs **<!--live:rate_bronx-->1.9<!--/live-->** in the Bronx. |
+| **Result** | The 10 most-distressed districts hold 14% of homes but **43%** of Class C violations. District housing distress tracks K-8 chronic absence (ρ = 0.65), but once school poverty is controlled it adds nothing (p = 0.71). A school's share of students in temporary housing does: **+3.4 pts** of chronic absence per 10 pts (p = 0.03). City job postings run **<!--live:rate_manhattan-->6.8<!--/live--> per 10k homes** in Manhattan vs **<!--live:rate_bronx-->2.5<!--/live-->** in the Bronx. |
 | **Takeaway** | The housing–school link runs through students' own housing instability, not neighborhood building conditions, and city hiring is concentrated away from the districts under the most strain. |
 
 | | |
@@ -68,11 +68,11 @@ none explains the pattern: [school buses](studies/01_bus_delays_absence/),
 [shelter placements](studies/04_shelter_and_schools/) and
 [transit access](studies/10_transit_and_absence/).
 
-**5. City hiring isn't where the housing strain is.** Of <!--live:jobs_open-->1,365<!--/live--> open Jobs NYC
-postings (snapshot <!--live:jobs_date-->Nov 30, 2026<!--/live-->; **<!--live:jobs_resolved-->92.5%<!--/live-->** resolved to a work borough), Manhattan
-has **<!--live:rate_manhattan-->6.5<!--/live--> postings per 10,000 homes** and Queens <!--live:rate_queens-->4.8<!--/live-->, against **<!--live:rate_bronx-->1.9<!--/live--> in the Bronx**
-and <!--live:rate_brooklyn-->0.7<!--/live--> in Brooklyn. The median posted salary is **<!--live:salary_bronx-->$72,485<!--/live-->** in the Bronx
-and **<!--live:salary_manhattan-->$85,000<!--/live-->** in Manhattan.
+**5. City hiring isn't where the housing strain is.** Of <!--live:jobs_open-->1,484<!--/live--> open Jobs NYC
+postings (snapshot <!--live:jobs_date-->Dec 22, 2026<!--/live-->; **<!--live:jobs_resolved-->90.8%<!--/live-->** resolved to a work borough), Manhattan
+has **<!--live:rate_manhattan-->6.8<!--/live--> postings per 10,000 homes** and Queens <!--live:rate_queens-->5.0<!--/live-->, against **<!--live:rate_bronx-->2.5<!--/live--> in the Bronx**
+and <!--live:rate_brooklyn-->0.7<!--/live--> in Brooklyn. The median posted salary is **<!--live:salary_bronx-->$85,000<!--/live-->** in the Bronx
+and **<!--live:salary_manhattan-->$84,868<!--/live-->** in Manhattan.
 
 ![Boroughs: housing distress and city job postings](docs/boroughs_housing_jobs.png)
 
@@ -90,8 +90,8 @@ Each study picks up a question the main analysis left open. Every one has its ow
 | [1. School bus disruptions](studies/01_bus_delays_absence/) | Do bus breakdowns and delays explain the Rockaways' unexplained absence? | Bus disruption is linked to absence citywide (25th→75th percentile ≈ **+4 pts**, p < 0.001), and the Rockaways get **75% more** morning incidents per student with **66-minute** average delays (vs 44). But buses explain only **0.3 of the Rockaways' 10.7-point** gap. |
 | [2. Absence early warning](studies/02_absence_early_warning/) | Can we flag schools whose chronic absence will rise next year? | Levels are very persistent (model error 3.83 pts vs 3.93 for "same as last year"), but the top 10% riskiest schools rose 5+ pts at **17.2%, 2.2× the base rate** on a held-out year. K-8 chronic absence: 18.5% (2015-16) → **35.2%** peak (2021-22) → 30.0% (2024-25). |
 | [3. Hospital length of stay](studies/03_hospital_length_of_stay/) | Which NYC hospitals run long or short for their case mix, and do stays differ by race or payer? | **899k NYC stays, 2024.** For the same case mix, stays run from **24% shorter** (NYU Langone) to **32% longer** (Kings County) than expected; public hospitals **+15%** as a group. Black patients' stays run 6.2% longer, but 2.8% within the same hospital, so over half the gap is about where they're treated. |
-| [4. Shelter and schools](studies/04_shelter_and_schools/) | How has the shelter population changed, and do districts hosting families show more unexplained absence? | DHS census **~58k (2019) → 89,558 peak (Dec 2023) → <!--live:shelter_now-->83,065<!--/live--> now**; families-with-children shelter population **+57%** since FY2019. Jamaica and Brownsville host the most families **and** have absence well above prediction, but across all districts the link is weak (ρ = 0.15). |
-| [5. City job postings](studies/05_city_job_postings/) | How long do city government jobs stay open? | Posting dates say a median of **<!--live:s5_posted-->24<!--/live--> days**, but **<!--live:s5_reposted-->29%<!--/live--> of postings are re-posts**. Using job-ID order, the median job has been open **<!--live:s5_pipeline-->35<!--/live-->+ days** and <!--live:s5_90plus-->26%<!--/live--> **90+ days**; <!--live:s5_top_agency-->Admin. for Children's Services<!--/live--> **<!--live:s5_top_days-->244<!--/live-->+**. Monthly snapshots now build real time-to-fill. |
+| [4. Shelter and schools](studies/04_shelter_and_schools/) | How has the shelter population changed, and do districts hosting families show more unexplained absence? | DHS census **~58k (2019) → 89,558 peak (Dec 2023) → <!--live:shelter_now-->82,262<!--/live--> now**; families-with-children shelter population **+57%** since FY2019. Jamaica and Brownsville host the most families **and** have absence well above prediction, but across all districts the link is weak (ρ = 0.15). |
+| [5. City job postings](studies/05_city_job_postings/) | How long do city government jobs stay open? | Posting dates say a median of **<!--live:s5_posted-->22<!--/live--> days**, but **<!--live:s5_reposted-->28%<!--/live--> of postings are re-posts**. Using job-ID order, the median job has been open **<!--live:s5_pipeline-->43<!--/live-->+ days** and <!--live:s5_90plus-->18%<!--/live--> **90+ days**; <!--live:s5_top_agency-->Department for the Aging<!--/live--> **<!--live:s5_top_days-->84.5<!--/live-->+**. Monthly snapshots now build real time-to-fill. |
 | [6. 311 response equity](studies/06_311_response_equity/) | Do poorer neighborhoods wait longer for the same fix? | Citywide **+7.6% longer per 10 pts of poverty** (p = 0.006), but it's a **borough** gap (Manhattan fast, Bronx slow) that vanishes within boroughs. Clearest for DEP water complaints and DOT street conditions; none for HPD housing complaints. 1.28M requests. |
 | [7. Asthma and housing](studies/07_asthma_and_housing/) | Why do some neighborhoods send far more children to the ER for asthma? | Child asthma ER rates vary **21-fold** (20 → 438 per 10k). HPD **mold, roach and rodent violations** track them closely (ρ = 0.74): **+86% per SD** in a joint model, where poverty adds nothing and PM2.5 adds +25%. Asthma also tracks chronic absence. |
 | [8. Hospital charges vs costs](studies/08_hospital_charges_costs/) | How much do NYC hospitals mark up, and who spends more for the same patients? | Hospitals billed **$3.31 per $1 of cost** in 2024, from 0.6 to 5.8 by hospital. Public hospitals mark up less (**1.9 vs 3.6**) but report costs 16% above benchmark. Two extreme cost figures look like reporting differences, not inefficiency. |
@@ -160,7 +160,7 @@ month, reruns the analysis and tests, updates the live numbers in these READMEs
   then an exact PLUTO tax-lot match (ties broken by building size), then a street name
   that exists in only one borough, then the Queens hyphenated-address rule.
   "100 Gold Street" exists in Brooklyn (8,000 sq ft) and Manhattan (656,000 sq ft,
-  the city-owned office building HPD works from), so the Manhattan lot wins. The <!--live:jobs_unplaced-->103<!--/live--> postings these rules can't place are reported, not guessed.
+  the city-owned office building HPD works from), so the Manhattan lot wins. The <!--live:jobs_unplaced-->137<!--/live--> postings these rules can't place are reported, not guessed.
 
 Full sources, definitions and limitations: [docs/METHODS.md](docs/METHODS.md).
 All counts dropped or unmatched at each step: [`data/processed/data_quality.json`](data/processed/data_quality.json).

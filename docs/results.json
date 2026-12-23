@@ -1,6 +1,6 @@
 {
   "data_quality": {
-    "built_at": "2026-12-03T13:22:50+00:00",
+    "built_at": "2026-12-23T02:25:17+00:00",
     "window": {
       "start": "2024-07-01T00:00:00",
       "end": "2025-06-30T23:59:59",
@@ -9,10 +9,10 @@
     "housing": {
       "heat_total": 294478,
       "heat_unassigned": 34,
-      "hpd_total": 898766,
+      "hpd_total": 898620,
       "hpd_unassigned": 124,
-      "evictions_total": 17141,
-      "evictions_unassigned": 943
+      "evictions_total": 17132,
+      "evictions_unassigned": 942
     },
     "schools": {
       "schools_in_sqr": 1680,
@@ -20,21 +20,21 @@
       "schools_with_eni": 1659
     },
     "jobs": {
-      "postings_unique_jobs": 1365,
-      "postings_resolved": 1262,
+      "postings_unique_jobs": 1484,
+      "postings_resolved": 1347,
       "postings_by_method": {
-        "address_text": 900,
-        "queens_hyphen_rule": 138,
-        "pluto_exact": 91,
-        "street_in_one_borough": 72,
-        "pluto_largest_building": 61,
-        "unparseable": 46,
-        "multiple": 23,
-        "no_pluto_match": 18,
+        "address_text": 949,
+        "pluto_exact": 126,
+        "queens_hyphen_rule": 126,
+        "street_in_one_borough": 77,
+        "unparseable": 73,
+        "pluto_largest_building": 69,
+        "no_pluto_match": 25,
+        "multiple": 24,
         "outside": 9,
-        "street_in_several_boroughs": 7
+        "street_in_several_boroughs": 6
       },
-      "postings_snapshot_date": "2026-11-30",
+      "postings_snapshot_date": "2026-12-22",
       "payroll_active_annual_headcount": 287900
     }
   },
@@ -52,7 +52,7 @@
         "cd_name": "Highbridge, Concourse Village",
         "housing_distress_index": 1.653,
         "heat_hw_per_1k": 255.873,
-        "class_c_per_1k": 322.402,
+        "class_c_per_1k": 322.385,
         "evictions_per_1k": 13.484,
         "chronic_absence_ems": 0.349
       },
@@ -79,7 +79,7 @@
         "cd_name": "University Hts., Fordham, Mt. Hope",
         "housing_distress_index": 1.573,
         "heat_hw_per_1k": 228.622,
-        "class_c_per_1k": 314.203,
+        "class_c_per_1k": 314.185,
         "evictions_per_1k": 12.528,
         "chronic_absence_ems": 0.341
       },
@@ -104,16 +104,16 @@
       {
         "district": "Manhattan CD 12",
         "cd_name": "Washington Heights, Inwood",
-        "housing_distress_index": 1.247,
+        "housing_distress_index": 1.246,
         "heat_hw_per_1k": 248.211,
         "class_c_per_1k": 189.097,
-        "evictions_per_1k": 7.921,
+        "evictions_per_1k": 7.908,
         "chronic_absence_ems": 0.323
       },
       {
         "district": "Manhattan CD 10",
         "cd_name": "Central Harlem",
-        "housing_distress_index": 1.217,
+        "housing_distress_index": 1.218,
         "heat_hw_per_1k": 242.007,
         "class_c_per_1k": 179.987,
         "evictions_per_1k": 7.835,
@@ -133,7 +133,7 @@
         "cd_name": "East Flatbush, Rugby, Farragut",
         "housing_distress_index": 1.038,
         "heat_hw_per_1k": 133.694,
-        "class_c_per_1k": 166.351,
+        "class_c_per_1k": 166.238,
         "evictions_per_1k": 9.032,
         "chronic_absence_ems": 0.305
       }
@@ -171,7 +171,7 @@
         "chronic_absence_ems": 0.431,
         "expected_absence": 0.346,
         "absence_gap": 0.085,
-        "housing_distress_index": 0.388
+        "housing_distress_index": 0.389
       },
       {
         "district": "Brooklyn CD 16",
@@ -203,7 +203,7 @@
         "chronic_absence_ems": 0.34,
         "expected_absence": 0.275,
         "absence_gap": 0.064,
-        "housing_distress_index": -0.612
+        "housing_distress_index": -0.611
       }
     ],
     "absence_below_expected": [
@@ -213,7 +213,7 @@
         "chronic_absence_ems": 0.198,
         "expected_absence": 0.343,
         "absence_gap": -0.144,
-        "housing_distress_index": -0.31
+        "housing_distress_index": -0.309
       },
       {
         "district": "Brooklyn CD 10",
@@ -221,7 +221,7 @@
         "chronic_absence_ems": 0.155,
         "expected_absence": 0.298,
         "absence_gap": -0.143,
-        "housing_distress_index": -0.39
+        "housing_distress_index": -0.389
       },
       {
         "district": "Queens CD 7",
@@ -237,7 +237,7 @@
         "chronic_absence_ems": 0.126,
         "expected_absence": 0.228,
         "absence_gap": -0.102,
-        "housing_distress_index": -1.587
+        "housing_distress_index": -1.586
       },
       {
         "district": "Queens CD 4",
@@ -245,7 +245,7 @@
         "chronic_absence_ems": 0.248,
         "expected_absence": 0.341,
         "absence_gap": -0.094,
-        "housing_distress_index": 0.285
+        "housing_distress_index": 0.286
       }
     ]
   },
@@ -267,7 +267,7 @@
         -0.0258,
         0.0176
       ],
-      "housing_p": 0.71,
+      "housing_p": 0.7086,
       "eni_coef_per_10pts": 0.0356,
       "r2": 0.307
     },
@@ -282,8 +282,8 @@
       "sth_p": 0.0284,
       "eni_coef_per_10pts": 0.0259,
       "r2": 0.322,
-      "housing_coef_when_added": -0.0007,
-      "housing_p_when_added": 0.9481
+      "housing_coef_when_added": -0.0008,
+      "housing_p_when_added": 0.9465
     }
   },
   "boroughs": [
@@ -291,68 +291,68 @@
       "borough": "Bronx",
       "residential_units": 594265.0,
       "heat_hw_per_1k": 180.1503,
-      "class_c_per_1k": 197.9369,
-      "evictions_per_1k": 9.553,
+      "class_c_per_1k": 197.9336,
+      "evictions_per_1k": 9.5513,
       "chronic_absence_ems": 0.3445,
       "share_units_in_top_quartile_distress": 0.7461,
-      "postings": 114,
-      "positions": 618,
-      "median_salary": 72484.75,
-      "entry_level_positions": 235,
-      "positions_per_10k_units": 10.3994,
-      "postings_per_10k_units": 1.9183,
-      "share_of_city_positions": 0.1767,
+      "postings": 149,
+      "positions": 581,
+      "median_salary": 85000.0,
+      "entry_level_positions": 160,
+      "positions_per_10k_units": 9.7768,
+      "postings_per_10k_units": 2.5073,
+      "share_of_city_positions": 0.2008,
       "share_of_city_units": 0.159
     },
     {
       "borough": "Brooklyn",
       "residential_units": 1116326.0,
       "heat_hw_per_1k": 67.9694,
-      "class_c_per_1k": 74.7004,
-      "evictions_per_1k": 3.714,
+      "class_c_per_1k": 74.6726,
+      "evictions_per_1k": 3.7131,
       "chronic_absence_ems": 0.2923,
       "share_units_in_top_quartile_distress": 0.1534,
       "postings": 80,
-      "positions": 309,
-      "median_salary": 80934.5,
-      "entry_level_positions": 129,
-      "positions_per_10k_units": 2.768,
+      "positions": 368,
+      "median_salary": 81884.25,
+      "entry_level_positions": 125,
+      "positions_per_10k_units": 3.2965,
       "postings_per_10k_units": 0.7166,
-      "share_of_city_positions": 0.0884,
+      "share_of_city_positions": 0.1272,
       "share_of_city_units": 0.2986
     },
     {
       "borough": "Manhattan",
       "residential_units": 956109.0,
       "heat_hw_per_1k": 72.5315,
-      "class_c_per_1k": 53.4855,
-      "evictions_per_1k": 2.7173,
+      "class_c_per_1k": 53.474,
+      "evictions_per_1k": 2.7131,
       "chronic_absence_ems": 0.3087,
       "share_units_in_top_quartile_distress": 0.1932,
-      "postings": 617,
-      "positions": 1150,
-      "median_salary": 85000.0,
-      "entry_level_positions": 255,
-      "positions_per_10k_units": 12.0279,
-      "postings_per_10k_units": 6.4532,
-      "share_of_city_positions": 0.3289,
+      "postings": 653,
+      "positions": 1124,
+      "median_salary": 84868.0,
+      "entry_level_positions": 243,
+      "positions_per_10k_units": 11.756,
+      "postings_per_10k_units": 6.8298,
+      "share_of_city_positions": 0.3884,
       "share_of_city_units": 0.2558
     },
     {
       "borough": "Queens",
       "residential_units": 891042.0,
       "heat_hw_per_1k": 43.5973,
-      "class_c_per_1k": 38.8893,
+      "class_c_per_1k": 38.8837,
       "evictions_per_1k": 3.6149,
       "chronic_absence_ems": 0.2718,
       "share_units_in_top_quartile_distress": 0.0,
-      "postings": 430,
-      "positions": 1385,
-      "median_salary": 85295.5,
-      "entry_level_positions": 733,
-      "positions_per_10k_units": 15.5436,
-      "postings_per_10k_units": 4.8258,
-      "share_of_city_positions": 0.3961,
+      "postings": 446,
+      "positions": 774,
+      "median_salary": 86792.0,
+      "entry_level_positions": 123,
+      "positions_per_10k_units": 8.6865,
+      "postings_per_10k_units": 5.0054,
+      "share_of_city_positions": 0.2674,
       "share_of_city_units": 0.2384
     },
     {
@@ -360,34 +360,40 @@
       "residential_units": 180516.0,
       "heat_hw_per_1k": 18.3696,
       "class_c_per_1k": 24.6128,
-      "evictions_per_1k": 3.0801,
+      "evictions_per_1k": 3.069,
       "chronic_absence_ems": 0.2779,
       "share_units_in_top_quartile_distress": 0.0,
-      "postings": 21,
-      "positions": 35,
-      "median_salary": 70000.0,
-      "entry_level_positions": 17,
-      "positions_per_10k_units": 1.9389,
-      "postings_per_10k_units": 1.1633,
-      "share_of_city_positions": 0.01,
+      "postings": 19,
+      "positions": 47,
+      "median_salary": 66280.0,
+      "entry_level_positions": 16,
+      "positions_per_10k_units": 2.6036,
+      "postings_per_10k_units": 1.0525,
+      "share_of_city_positions": 0.0162,
       "share_of_city_units": 0.0483
     }
   ],
   "jobs": {
-    "snapshot_date": "2026-11-30",
-    "unique_jobs": 1365,
-    "resolved_jobs": 1262,
-    "resolved_share": 0.925,
+    "snapshot_date": "2026-12-22",
+    "unique_jobs": 1484,
+    "resolved_jobs": 1347,
+    "resolved_share": 0.908,
     "largest_postings": [
       {
-        "agency": "DEPARTMENT OF CORRECTION",
-        "business_title": "Correction Officer",
-        "number_of_positions": 600,
-        "boro_code": 4.0
+        "agency": "NYC HOUSING AUTHORITY",
+        "business_title": "MAINTENANCE WORKER",
+        "number_of_positions": 99,
+        "boro_code": 1.0
       },
       {
         "agency": "NYC HOUSING AUTHORITY",
-        "business_title": "Housing Assistant",
+        "business_title": "MAINTENANCE WORKER",
+        "number_of_positions": 99,
+        "boro_code": 2.0
+      },
+      {
+        "agency": "NYC HOUSING AUTHORITY",
+        "business_title": "MAINTENANCE WORKER",
         "number_of_positions": 99,
         "boro_code": 3.0
       },
@@ -400,12 +406,6 @@
       {
         "agency": "NYC HOUSING AUTHORITY",
         "business_title": "Housing Assistant",
-        "number_of_positions": 99,
-        "boro_code": 2.0
-      },
-      {
-        "agency": "NYC HOUSING AUTHORITY",
-        "business_title": "MAINTENANCE WORKER",
         "number_of_positions": 99,
         "boro_code": 3.0
       }

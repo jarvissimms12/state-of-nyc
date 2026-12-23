@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-03T13:22:50+00:00",
+  "built_at": "2026-12-23T02:25:17+00:00",
   "window": {
     "start": "2024-07-01T00:00:00",
     "end": "2025-06-30T23:59:59",
@@ -8,10 +8,10 @@
   "housing": {
     "heat_total": 294478,
     "heat_unassigned": 34,
-    "hpd_total": 898766,
+    "hpd_total": 898620,
     "hpd_unassigned": 124,
-    "evictions_total": 17141,
-    "evictions_unassigned": 943
+    "evictions_total": 17132,
+    "evictions_unassigned": 942
   },
   "schools": {
     "schools_in_sqr": 1680,
@@ -19,21 +19,21 @@
     "schools_with_eni": 1659
   },
   "jobs": {
-    "postings_unique_jobs": 1365,
-    "postings_resolved": 1262,
+    "postings_unique_jobs": 1484,
+    "postings_resolved": 1347,
     "postings_by_method": {
-      "address_text": 900,
-      "queens_hyphen_rule": 138,
-      "pluto_exact": 91,
-      "street_in_one_borough": 72,
-      "pluto_largest_building": 61,
-      "unparseable": 46,
-      "multiple": 23,
-      "no_pluto_match": 18,
+      "address_text": 949,
+      "pluto_exact": 126,
+      "queens_hyphen_rule": 126,
+      "street_in_one_borough": 77,
+      "unparseable": 73,
+      "pluto_largest_building": 69,
+      "no_pluto_match": 25,
+      "multiple": 24,
       "outside": 9,
-      "street_in_several_boroughs": 7
+      "street_in_several_boroughs": 6
     },
-    "postings_snapshot_date": "2026-11-30",
+    "postings_snapshot_date": "2026-12-22",
     "payroll_active_annual_headcount": 287900
   }
 }

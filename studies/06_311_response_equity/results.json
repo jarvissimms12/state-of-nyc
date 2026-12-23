@@ -53,12 +53,12 @@
       "used": 168403
     },
     "Water System": {
-      "requests": 75136,
+      "requests": 75128,
       "no_district": 97,
-      "still_open": 424,
+      "still_open": 419,
       "closed_before_created": 0,
       "closed_within_1_min": 15954,
-      "used": 58675
+      "used": 58672
     },
     "Street Condition": {
       "requests": 69398,
@@ -71,10 +71,10 @@
     "Street Light Condition": {
       "requests": 30706,
       "no_district": 2298,
-      "still_open": 1195,
+      "still_open": 1169,
       "closed_before_created": 848,
       "closed_within_1_min": 734,
-      "used": 26120
+      "used": 26143
     },
     "Dirty Condition": {
       "requests": 61513,
@@ -85,7 +85,7 @@
       "used": 60285
     }
   },
-  "requests_used": 1279614,
+  "requests_used": 1279634,
   "per_type": {
     "Water System": {
       "agency": "DEP",
@@ -114,15 +114,6 @@
       "spearman_poverty_vs_median": 0.235,
       "p": 0.0733
     },
-    "Street Light Condition": {
-      "agency": "DOT",
-      "districts": 59,
-      "city_median_hours": 163.2,
-      "fastest_district_median_h": 73.5,
-      "slowest_district_median_h": 232.7,
-      "spearman_poverty_vs_median": 0.194,
-      "p": 0.1418
-    },
     "Blocked Driveway": {
       "agency": "NYPD",
       "districts": 59,
@@ -131,6 +122,15 @@
       "slowest_district_median_h": 6.8,
       "spearman_poverty_vs_median": 0.192,
       "p": 0.1459
+    },
+    "Street Light Condition": {
+      "agency": "DOT",
+      "districts": 59,
+      "city_median_hours": 163.3,
+      "fastest_district_median_h": 74.0,
+      "slowest_district_median_h": 232.7,
+      "spearman_poverty_vs_median": 0.191,
+      "p": 0.1469
     },
     "Dirty Condition": {
       "agency": "DSNY",
@@ -181,7 +181,7 @@
       -10.8,
       3.5
     ],
-    "with_borough_controls_p": 0.2923
+    "with_borough_controls_p": 0.2921
   },
   "district_wait_index_vs_poverty": {
     "spearman": 0.203,
@@ -221,7 +221,7 @@
     {
       "district": "Brooklyn CD 6",
       "cd_name": "Park Slope, Carroll Gardens",
-      "wait_index": 0.096,
+      "wait_index": 0.095,
       "poverty_pct": 8.68
     },
     {
@@ -247,7 +247,7 @@
     {
       "district": "Manhattan CD 1",
       "cd_name": "Battery Park City, Tribeca",
-      "wait_index": -0.291,
+      "wait_index": -0.29,
       "poverty_pct": 6.09
     },
     {

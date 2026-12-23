@@ -1,432 +1,441 @@
 {
-  "snapshot_date": "2026-11-30",
-  "snapshot_saved": "data/snapshots/job_postings_2026-11-30.csv.gz",
-  "snapshots_available": 2,
-  "open_postings": 1365,
-  "open_positions": 3881,
-  "median_days_since_posted": 24.0,
-  "p99_days_since_posted": 59.0,
-  "share_reposted": 0.289,
-  "median_days_in_pipeline_min": 35.0,
-  "share_in_pipeline_90plus": 0.26,
-  "share_in_pipeline_180plus": 0.081,
+  "snapshot_date": "2026-12-22",
+  "snapshot_saved": "data/snapshots/job_postings_2026-12-22.csv.gz",
+  "snapshots_available": 3,
+  "open_postings": 1484,
+  "open_positions": 3358,
+  "median_days_since_posted": 22.0,
+  "p99_days_since_posted": 57.17000000000007,
+  "share_reposted": 0.278,
+  "median_days_in_pipeline_min": 43.0,
+  "share_in_pipeline_90plus": 0.185,
+  "share_in_pipeline_180plus": 0.065,
   "by_agency_longest": [
     {
-      "agency": "ADMIN FOR CHILDREN'S SVCS",
-      "postings": 16,
-      "positions": 56,
-      "median_days_since_posted": 12.0,
-      "median_days_in_pipeline_min": 244.0,
-      "share_reposted": 0.875,
-      "share_in_pipeline_180plus": 0.625
-    },
-    {
       "agency": "DEPARTMENT FOR THE AGING",
-      "postings": 22,
-      "positions": 22,
-      "median_days_since_posted": 15.5,
-      "median_days_in_pipeline_min": 122.0,
-      "share_reposted": 0.636,
-      "share_in_pipeline_180plus": 0.227
-    },
-    {
-      "agency": "DEPT. OF HOMELESS SERVICES",
-      "postings": 16,
-      "positions": 31,
-      "median_days_since_posted": 12.5,
-      "median_days_in_pipeline_min": 122.0,
-      "share_reposted": 0.812,
-      "share_in_pipeline_180plus": 0.188
-    },
-    {
-      "agency": "OFFICE OF THE MAYOR",
-      "postings": 66,
-      "positions": 71,
-      "median_days_since_posted": 28.0,
-      "median_days_in_pipeline_min": 61.0,
-      "share_reposted": 0.485,
+      "postings": 18,
+      "positions": 18,
+      "median_days_since_posted": 33.0,
+      "median_days_in_pipeline_min": 84.5,
+      "share_reposted": 0.556,
       "share_in_pipeline_180plus": 0.167
     },
     {
-      "agency": "DISTRICT ATTORNEY-MANHATTAN",
-      "postings": 23,
-      "positions": 31,
-      "median_days_since_posted": 33.0,
+      "agency": "ADMIN FOR CHILDREN'S SVCS",
+      "postings": 39,
+      "positions": 73,
+      "median_days_since_posted": 12.0,
+      "median_days_in_pipeline_min": 83.0,
+      "share_reposted": 0.641,
+      "share_in_pipeline_180plus": 0.282
+    },
+    {
+      "agency": "DEPT. OF HOMELESS SERVICES",
+      "postings": 18,
+      "positions": 23,
+      "median_days_since_posted": 32.5,
+      "median_days_in_pipeline_min": 83.0,
+      "share_reposted": 0.556,
+      "share_in_pipeline_180plus": 0.111
+    },
+    {
+      "agency": "OFFICE OF THE MAYOR",
+      "postings": 61,
+      "positions": 65,
+      "median_days_since_posted": 36.0,
       "median_days_in_pipeline_min": 56.0,
-      "share_reposted": 0.261,
-      "share_in_pipeline_180plus": 0.0
-    },
-    {
-      "agency": "HRA/DEPT OF SOCIAL SERVICES",
-      "postings": 74,
-      "positions": 123,
-      "median_days_since_posted": 38.0,
-      "median_days_in_pipeline_min": 55.0,
-      "share_reposted": 0.338,
-      "share_in_pipeline_180plus": 0.108
-    },
-    {
-      "agency": "DEPT OF HEALTH/MENTAL HYGIENE",
-      "postings": 251,
-      "positions": 459,
-      "median_days_since_posted": 26.0,
-      "median_days_in_pipeline_min": 48.0,
-      "share_reposted": 0.378,
-      "share_in_pipeline_180plus": 0.12
+      "share_reposted": 0.541,
+      "share_in_pipeline_180plus": 0.164
     },
     {
       "agency": "BRONX DISTRICT ATTORNEY",
-      "postings": 69,
-      "positions": 349,
-      "median_days_since_posted": 28.0,
-      "median_days_in_pipeline_min": 41.0,
-      "share_reposted": 0.362,
-      "share_in_pipeline_180plus": 0.203
+      "postings": 73,
+      "positions": 281,
+      "median_days_since_posted": 27.0,
+      "median_days_in_pipeline_min": 53.0,
+      "share_reposted": 0.411,
+      "share_in_pipeline_180plus": 0.178
     },
     {
-      "agency": "DEPT OF ENVIRONMENT PROTECTION",
-      "postings": 102,
-      "positions": 183,
-      "median_days_since_posted": 31.0,
-      "median_days_in_pipeline_min": 35.0,
-      "share_reposted": 0.225,
-      "share_in_pipeline_180plus": 0.137
+      "agency": "POLICE DEPARTMENT",
+      "postings": 19,
+      "positions": 78,
+      "median_days_since_posted": 28.0,
+      "median_days_in_pipeline_min": 52.0,
+      "share_reposted": 0.421,
+      "share_in_pipeline_180plus": 0.105
+    },
+    {
+      "agency": "DEPT OF DESIGN & CONSTRUCTION",
+      "postings": 156,
+      "positions": 174,
+      "median_days_since_posted": 39.0,
+      "median_days_in_pipeline_min": 52.0,
+      "share_reposted": 0.173,
+      "share_in_pipeline_180plus": 0.013
     },
     {
       "agency": "DEPARTMENT OF CITY PLANNING",
+      "postings": 27,
+      "positions": 45,
+      "median_days_since_posted": 34.0,
+      "median_days_in_pipeline_min": 52.0,
+      "share_reposted": 0.222,
+      "share_in_pipeline_180plus": 0.0
+    },
+    {
+      "agency": "DEPT OF HEALTH/MENTAL HYGIENE",
+      "postings": 226,
+      "positions": 438,
+      "median_days_since_posted": 36.0,
+      "median_days_in_pipeline_min": 49.0,
+      "share_reposted": 0.372,
+      "share_in_pipeline_180plus": 0.088
+    },
+    {
+      "agency": "CONSUMER AND WORKER PROTECTION",
       "postings": 26,
-      "positions": 38,
-      "median_days_since_posted": 24.5,
-      "median_days_in_pipeline_min": 34.5,
-      "share_reposted": 0.231,
+      "positions": 31,
+      "median_days_since_posted": 34.5,
+      "median_days_in_pipeline_min": 47.0,
+      "share_reposted": 0.077,
       "share_in_pipeline_180plus": 0.0
     }
   ],
   "by_agency_shortest": [
     {
-      "agency": "DEPARTMENT OF CORRECTION",
-      "postings": 22,
-      "positions": 630,
-      "median_days_since_posted": 17.0,
-      "median_days_in_pipeline_min": 21.0,
-      "share_reposted": 0.045,
-      "share_in_pipeline_180plus": 0.0
-    },
-    {
-      "agency": "POLICE DEPARTMENT",
-      "postings": 34,
-      "positions": 133,
-      "median_days_since_posted": 10.5,
-      "median_days_in_pipeline_min": 13.5,
-      "share_reposted": 0.265,
-      "share_in_pipeline_180plus": 0.088
-    },
-    {
-      "agency": "DEPT OF PARKS & RECREATION",
-      "postings": 19,
-      "positions": 65,
-      "median_days_since_posted": 10.0,
-      "median_days_in_pipeline_min": 13.0,
-      "share_reposted": 0.263,
-      "share_in_pipeline_180plus": 0.0
-    },
-    {
       "agency": "OFFICE OF MANAGEMENT & BUDGET",
-      "postings": 17,
-      "positions": 17,
-      "median_days_since_posted": 10.0,
-      "median_days_in_pipeline_min": 13.0,
+      "postings": 35,
+      "positions": 38,
+      "median_days_since_posted": 21.0,
+      "median_days_in_pipeline_min": 21.0,
       "share_reposted": 0.0,
       "share_in_pipeline_180plus": 0.0
     },
     {
-      "agency": "DEPARTMENT OF FINANCE",
-      "postings": 20,
+      "agency": "DEPT OF PARKS & RECREATION",
+      "postings": 18,
+      "positions": 111,
+      "median_days_since_posted": 11.0,
+      "median_days_in_pipeline_min": 20.0,
+      "share_reposted": 0.333,
+      "share_in_pipeline_180plus": 0.0
+    },
+    {
+      "agency": "OFFICE OF THE COMPTROLLER",
+      "postings": 18,
+      "positions": 22,
+      "median_days_since_posted": 20.0,
+      "median_days_in_pipeline_min": 20.0,
+      "share_reposted": 0.0,
+      "share_in_pipeline_180plus": 0.0
+    },
+    {
+      "agency": "DEPARTMENT OF CORRECTION",
+      "postings": 59,
+      "positions": 74,
+      "median_days_since_posted": 12.0,
+      "median_days_in_pipeline_min": 12.0,
+      "share_reposted": 0.017,
+      "share_in_pipeline_180plus": 0.0
+    },
+    {
+      "agency": "DEPARTMENT OF BUILDINGS",
+      "postings": 18,
       "positions": 48,
       "median_days_since_posted": 9.0,
-      "median_days_in_pipeline_min": 10.5,
-      "share_reposted": 0.2,
-      "share_in_pipeline_180plus": 0.05
+      "median_days_in_pipeline_min": 9.0,
+      "share_reposted": 0.0,
+      "share_in_pipeline_180plus": 0.0
     }
   ],
   "by_category": [
     {
-      "category": "Administration & Human Resources Social Services",
-      "postings": 35,
-      "positions": 58,
-      "median_days_since_posted": 35.0,
-      "median_days_in_pipeline_min": 61.0,
-      "share_reposted": 0.486,
-      "share_in_pipeline_180plus": 0.057
+      "category": "Engineering",
+      "postings": 271,
+      "positions": 323,
+      "median_days_since_posted": 33.0,
+      "median_days_in_pipeline_min": 52.0,
+      "share_reposted": 0.244,
+      "share_in_pipeline_180plus": 0.055
     },
     {
       "category": "Social Services",
-      "postings": 42,
-      "positions": 79,
-      "median_days_since_posted": 24.0,
-      "median_days_in_pipeline_min": 58.5,
-      "share_reposted": 0.476,
-      "share_in_pipeline_180plus": 0.214
-    },
-    {
-      "category": "Communications & Intergovernmental Affairs",
-      "postings": 18,
-      "positions": 18,
-      "median_days_since_posted": 32.5,
-      "median_days_in_pipeline_min": 54.0,
-      "share_reposted": 0.444,
-      "share_in_pipeline_180plus": 0.056
-    },
-    {
-      "category": "Health",
-      "postings": 98,
-      "positions": 261,
-      "median_days_since_posted": 25.0,
-      "median_days_in_pipeline_min": 52.5,
-      "share_reposted": 0.398,
-      "share_in_pipeline_180plus": 0.194
+      "postings": 54,
+      "positions": 90,
+      "median_days_since_posted": 20.5,
+      "median_days_in_pipeline_min": 52.0,
+      "share_reposted": 0.463,
+      "share_in_pipeline_180plus": 0.148
     },
     {
       "category": "Policy",
-      "postings": 56,
-      "positions": 70,
-      "median_days_since_posted": 27.0,
-      "median_days_in_pipeline_min": 52.5,
-      "share_reposted": 0.286,
-      "share_in_pipeline_180plus": 0.054
+      "postings": 67,
+      "positions": 84,
+      "median_days_since_posted": 21.0,
+      "median_days_in_pipeline_min": 52.0,
+      "share_reposted": 0.388,
+      "share_in_pipeline_180plus": 0.075
     },
     {
-      "category": "Legal Affairs Policy",
-      "postings": 24,
-      "positions": 32,
-      "median_days_since_posted": 28.0,
-      "median_days_in_pipeline_min": 46.0,
-      "share_reposted": 0.417,
-      "share_in_pipeline_180plus": 0.083
-    },
-    {
-      "category": "Public Safety",
-      "postings": 82,
-      "positions": 831,
-      "median_days_since_posted": 29.5,
-      "median_days_in_pipeline_min": 41.0,
-      "share_reposted": 0.402,
-      "share_in_pipeline_180plus": 0.061
-    },
-    {
-      "category": "Engineering",
-      "postings": 265,
-      "positions": 310,
-      "median_days_since_posted": 26.0,
-      "median_days_in_pipeline_min": 34.0,
-      "share_reposted": 0.257,
-      "share_in_pipeline_180plus": 0.064
+      "category": "Health",
+      "postings": 93,
+      "positions": 258,
+      "median_days_since_posted": 35.0,
+      "median_days_in_pipeline_min": 52.0,
+      "share_reposted": 0.387,
+      "share_in_pipeline_180plus": 0.161
     },
     {
       "category": "Health Policy",
-      "postings": 38,
-      "positions": 38,
-      "median_days_since_posted": 26.0,
-      "median_days_in_pipeline_min": 33.0,
-      "share_reposted": 0.184,
-      "share_in_pipeline_180plus": 0.026
+      "postings": 34,
+      "positions": 34,
+      "median_days_since_posted": 39.0,
+      "median_days_in_pipeline_min": 48.0,
+      "share_reposted": 0.206,
+      "share_in_pipeline_180plus": 0.0
+    },
+    {
+      "category": "Administration & Human Resources Social Services",
+      "postings": 58,
+      "positions": 149,
+      "median_days_since_posted": 16.5,
+      "median_days_in_pipeline_min": 47.5,
+      "share_reposted": 0.362,
+      "share_in_pipeline_180plus": 0.052
+    },
+    {
+      "category": "Public Safety",
+      "postings": 78,
+      "positions": 262,
+      "median_days_since_posted": 27.0,
+      "median_days_in_pipeline_min": 44.5,
+      "share_reposted": 0.269,
+      "share_in_pipeline_180plus": 0.0
     },
     {
       "category": "Administration & Human Resources",
-      "postings": 67,
-      "positions": 491,
-      "median_days_since_posted": 24.0,
-      "median_days_in_pipeline_min": 33.0,
+      "postings": 71,
+      "positions": 473,
+      "median_days_since_posted": 27.0,
+      "median_days_in_pipeline_min": 43.0,
       "share_reposted": 0.254,
-      "share_in_pipeline_180plus": 0.104
+      "share_in_pipeline_180plus": 0.085
     },
     {
       "category": "Legal Affairs",
-      "postings": 108,
-      "positions": 470,
-      "median_days_since_posted": 20.5,
-      "median_days_in_pipeline_min": 30.5,
-      "share_reposted": 0.287,
-      "share_in_pipeline_180plus": 0.065
+      "postings": 121,
+      "positions": 412,
+      "median_days_since_posted": 20.0,
+      "median_days_in_pipeline_min": 43.0,
+      "share_reposted": 0.347,
+      "share_in_pipeline_180plus": 0.074
     },
     {
       "category": "Technology",
-      "postings": 104,
-      "positions": 124,
+      "postings": 110,
+      "positions": 120,
+      "median_days_since_posted": 19.0,
+      "median_days_in_pipeline_min": 42.5,
+      "share_reposted": 0.3,
+      "share_in_pipeline_180plus": 0.082
+    },
+    {
+      "category": "Legal Affairs Policy",
+      "postings": 21,
+      "positions": 26,
       "median_days_since_posted": 22.0,
-      "median_days_in_pipeline_min": 30.5,
-      "share_reposted": 0.231,
-      "share_in_pipeline_180plus": 0.077
+      "median_days_in_pipeline_min": 32.0,
+      "share_reposted": 0.238,
+      "share_in_pipeline_180plus": 0.048
     },
     {
       "category": "Finance",
-      "postings": 112,
-      "positions": 125,
-      "median_days_since_posted": 18.0,
-      "median_days_in_pipeline_min": 30.0,
-      "share_reposted": 0.152,
-      "share_in_pipeline_180plus": 0.027
-    },
-    {
-      "category": "Building Operations & Maintenance",
-      "postings": 56,
-      "positions": 500,
-      "median_days_since_posted": 13.0,
-      "median_days_in_pipeline_min": 30.0,
-      "share_reposted": 0.268,
-      "share_in_pipeline_180plus": 0.036
+      "postings": 141,
+      "positions": 152,
+      "median_days_since_posted": 21.0,
+      "median_days_in_pipeline_min": 27.0,
+      "share_reposted": 0.113,
+      "share_in_pipeline_180plus": 0.014
     },
     {
       "category": "Constituent Services & Community Programs",
-      "postings": 71,
-      "positions": 134,
-      "median_days_since_posted": 24.0,
-      "median_days_in_pipeline_min": 30.0,
-      "share_reposted": 0.296,
-      "share_in_pipeline_180plus": 0.042
+      "postings": 85,
+      "positions": 152,
+      "median_days_since_posted": 19.0,
+      "median_days_in_pipeline_min": 25.0,
+      "share_reposted": 0.247,
+      "share_in_pipeline_180plus": 0.012
+    },
+    {
+      "category": "Green Jobs Engineering",
+      "postings": 18,
+      "positions": 28,
+      "median_days_since_posted": 19.5,
+      "median_days_in_pipeline_min": 23.5,
+      "share_reposted": 0.056,
+      "share_in_pipeline_180plus": 0.056
+    },
+    {
+      "category": "Building Operations & Maintenance",
+      "postings": 61,
+      "positions": 477,
+      "median_days_since_posted": 15.0,
+      "median_days_in_pipeline_min": 22.0,
+      "share_reposted": 0.279,
+      "share_in_pipeline_180plus": 0.049
+    },
+    {
+      "category": "Communications & Intergovernmental Affairs",
+      "postings": 25,
+      "positions": 29,
+      "median_days_since_posted": 13.0,
+      "median_days_in_pipeline_min": 20.0,
+      "share_reposted": 0.24,
+      "share_in_pipeline_180plus": 0.04
     }
   ],
   "by_career_level": [
     {
-      "career_level": "Manager",
-      "postings": 132,
-      "positions": 142,
-      "median_days_since_posted": 25.0,
-      "median_days_in_pipeline_min": 39.5,
-      "share_reposted": 0.303,
-      "share_in_pipeline_180plus": 0.038
+      "career_level": "Student",
+      "postings": 32,
+      "positions": 76,
+      "median_days_since_posted": 37.0,
+      "median_days_in_pipeline_min": 49.0,
+      "share_reposted": 0.188,
+      "share_in_pipeline_180plus": 0.031
     },
     {
       "career_level": "Experienced (non-manager)",
-      "postings": 1015,
-      "positions": 2215,
-      "median_days_since_posted": 24.0,
-      "median_days_in_pipeline_min": 38.0,
-      "share_reposted": 0.3,
-      "share_in_pipeline_180plus": 0.093
+      "postings": 1094,
+      "positions": 2312,
+      "median_days_since_posted": 25.0,
+      "median_days_in_pipeline_min": 46.0,
+      "share_reposted": 0.291,
+      "share_in_pipeline_180plus": 0.071
     },
     {
-      "career_level": "Student",
-      "postings": 38,
-      "positions": 51,
-      "median_days_since_posted": 26.0,
-      "median_days_in_pipeline_min": 32.5,
-      "share_reposted": 0.105,
-      "share_in_pipeline_180plus": 0.026
+      "career_level": "Manager",
+      "postings": 156,
+      "positions": 176,
+      "median_days_since_posted": 21.0,
+      "median_days_in_pipeline_min": 39.0,
+      "share_reposted": 0.295,
+      "share_in_pipeline_180plus": 0.038
     },
     {
       "career_level": "Executive",
-      "postings": 24,
-      "positions": 24,
-      "median_days_since_posted": 27.0,
-      "median_days_in_pipeline_min": 31.0,
-      "share_reposted": 0.167,
+      "postings": 28,
+      "positions": 28,
+      "median_days_since_posted": 18.0,
+      "median_days_in_pipeline_min": 35.0,
+      "share_reposted": 0.179,
       "share_in_pipeline_180plus": 0.0
     },
     {
       "career_level": "Entry-Level",
-      "postings": 156,
-      "positions": 1449,
-      "median_days_since_posted": 18.0,
-      "median_days_in_pipeline_min": 30.0,
-      "share_reposted": 0.269,
-      "share_in_pipeline_180plus": 0.071
+      "postings": 174,
+      "positions": 766,
+      "median_days_since_posted": 22.0,
+      "median_days_in_pipeline_min": 28.5,
+      "share_reposted": 0.213,
+      "share_in_pipeline_180plus": 0.063
     }
   ],
   "by_classification": [
     {
       "title_classification": "Exempt-4",
-      "postings": 32,
-      "positions": 324,
-      "median_days_since_posted": 30.0,
-      "median_days_in_pipeline_min": 76.0,
-      "share_reposted": 0.5,
-      "share_in_pipeline_180plus": 0.125
-    },
-    {
-      "title_classification": "Pending Classification-2",
-      "postings": 120,
-      "positions": 200,
-      "median_days_since_posted": 25.5,
-      "median_days_in_pipeline_min": 45.0,
-      "share_reposted": 0.383,
-      "share_in_pipeline_180plus": 0.092
+      "postings": 39,
+      "positions": 240,
+      "median_days_since_posted": 24.0,
+      "median_days_in_pipeline_min": 55.0,
+      "share_reposted": 0.436,
+      "share_in_pipeline_180plus": 0.154
     },
     {
       "title_classification": "Non-Competitive-5",
-      "postings": 472,
-      "positions": 794,
-      "median_days_since_posted": 25.0,
-      "median_days_in_pipeline_min": 39.0,
-      "share_reposted": 0.263,
-      "share_in_pipeline_180plus": 0.083
+      "postings": 485,
+      "positions": 813,
+      "median_days_since_posted": 21.0,
+      "median_days_in_pipeline_min": 46.0,
+      "share_reposted": 0.291,
+      "share_in_pipeline_180plus": 0.068
     },
     {
       "title_classification": "Competitive-1",
-      "postings": 725,
-      "positions": 2506,
-      "median_days_since_posted": 24.0,
-      "median_days_in_pipeline_min": 33.0,
-      "share_reposted": 0.286,
-      "share_in_pipeline_180plus": 0.079
+      "postings": 825,
+      "positions": 2076,
+      "median_days_since_posted": 27.0,
+      "median_days_in_pipeline_min": 43.0,
+      "share_reposted": 0.262,
+      "share_in_pipeline_180plus": 0.062
+    },
+    {
+      "title_classification": "Pending Classification-2",
+      "postings": 123,
+      "positions": 198,
+      "median_days_since_posted": 22.0,
+      "median_days_in_pipeline_min": 36.0,
+      "share_reposted": 0.309,
+      "share_in_pipeline_180plus": 0.049
     },
     {
       "title_classification": "Labor-3",
-      "postings": 15,
-      "positions": 56,
-      "median_days_since_posted": 12.0,
-      "median_days_in_pipeline_min": 13.0,
-      "share_reposted": 0.067,
+      "postings": 11,
+      "positions": 30,
+      "median_days_since_posted": 14.0,
+      "median_days_in_pipeline_min": 18.0,
+      "share_reposted": 0.0,
       "share_in_pipeline_180plus": 0.0
     }
   ],
   "by_salary_band": [
     {
-      "salary_band": "<$60k",
-      "postings": 271,
-      "positions": 1537,
-      "median_days_since_posted": 24.0,
-      "median_days_in_pipeline_min": 35.0,
-      "share_reposted": 0.306,
-      "share_in_pipeline_180plus": 0.085
-    },
-    {
-      "salary_band": "$60\u201380k",
-      "postings": 348,
-      "positions": 952,
-      "median_days_since_posted": 25.0,
-      "median_days_in_pipeline_min": 35.0,
-      "share_reposted": 0.279,
-      "share_in_pipeline_180plus": 0.075
-    },
-    {
       "salary_band": "$80\u2013100k",
-      "postings": 366,
-      "positions": 747,
-      "median_days_since_posted": 25.0,
-      "median_days_in_pipeline_min": 35.0,
-      "share_reposted": 0.292,
-      "share_in_pipeline_180plus": 0.09
+      "postings": 395,
+      "positions": 662,
+      "median_days_since_posted": 28.0,
+      "median_days_in_pipeline_min": 47.0,
+      "share_reposted": 0.263,
+      "share_in_pipeline_180plus": 0.081
     },
     {
       "salary_band": "$100\u2013130k",
-      "postings": 240,
-      "positions": 313,
-      "median_days_since_posted": 24.0,
-      "median_days_in_pipeline_min": 34.5,
-      "share_reposted": 0.279,
-      "share_in_pipeline_180plus": 0.071
+      "postings": 253,
+      "positions": 328,
+      "median_days_since_posted": 22.0,
+      "median_days_in_pipeline_min": 47.0,
+      "share_reposted": 0.289,
+      "share_in_pipeline_180plus": 0.043
+    },
+    {
+      "salary_band": "<$60k",
+      "postings": 263,
+      "positions": 1009,
+      "median_days_since_posted": 25.0,
+      "median_days_in_pipeline_min": 46.0,
+      "share_reposted": 0.289,
+      "share_in_pipeline_180plus": 0.057
     },
     {
       "salary_band": "$130k+",
-      "postings": 140,
-      "positions": 332,
-      "median_days_since_posted": 22.0,
-      "median_days_in_pipeline_min": 34.5,
-      "share_reposted": 0.286,
-      "share_in_pipeline_180plus": 0.086
+      "postings": 179,
+      "positions": 387,
+      "median_days_since_posted": 21.0,
+      "median_days_in_pipeline_min": 42.0,
+      "share_reposted": 0.346,
+      "share_in_pipeline_180plus": 0.078
+    },
+    {
+      "salary_band": "$60\u201380k",
+      "postings": 394,
+      "positions": 972,
+      "median_days_since_posted": 21.0,
+      "median_days_in_pipeline_min": 34.0,
+      "share_reposted": 0.246,
+      "share_in_pipeline_180plus": 0.061
     }
   ],
-  "closed_postings_from_history": 210,
-  "closed_median_days_open": 51.5
+  "closed_postings_from_history": 767,
+  "closed_median_days_open": 40.0
 }
