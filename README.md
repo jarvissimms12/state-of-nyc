@@ -3,13 +3,15 @@
 [![tests](https://github.com/jarvissimms12/state-of-nyc/actions/workflows/tests.yml/badge.svg)](https://github.com/jarvissimms12/state-of-nyc/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![SQL](https://img.shields.io/badge/SQL-SQLite-lightgrey)
-![Streamlit](https://img.shields.io/badge/dashboard-Streamlit-FF4B4B)
+[![Streamlit](https://img.shields.io/badge/dashboard-live-FF4B4B)](https://state-of-nyc-7bzfujnuyxjxzj794sulse.streamlit.app/)
 ![Data](https://img.shields.io/badge/data-NYC%20Open%20Data-green)
 
 How housing conditions, public schools and city-government hiring line up across
-NYC's 59 community districts, built entirely from public NYC Open Data. Every
-measure covers the same twelve months: **fiscal year 2025 (July 2024 – June 2025),
+NYC's 59 community districts, built from public data. Every
+district measure covers the same twelve months: **fiscal year 2025 (July 2024 – June 2025),
 which is also the 2024-25 school year.**
+
+### [Open the live dashboard](https://state-of-nyc-7bzfujnuyxjxzj794sulse.streamlit.app/)
 
 **Author:** Jarvis Simms · MS Data Science, NYIT · [LinkedIn](https://www.linkedin.com/in/jarvis-simms-846062136/) · [GitHub](https://github.com/jarvissimms12)
 
@@ -18,8 +20,8 @@ which is also the 2024-25 school year.**
 | | |
 |---|---|
 | **Question** | Do NYC's worst housing conditions line up with school chronic absence and with where the city is hiring? |
-| **Data** | FY2025 NYC Open Data for all 59 community districts: 294,478 heat/hot-water complaints, 898,766 HPD violations, 17,141 evictions, PLUTO housing units; 2024-25 School Quality Reports for 1,680 schools; <!--live:jobs_open-->1,484<!--/live--> live Jobs NYC postings; FY2025 citywide payroll; 2.2M New York State hospital discharges (SPARCS 2024) for the hospital studies |
-| **Method** | Server-side SoQL aggregation → SQLite → housing distress index (z-scored log rates) → school-level weighted regressions with district-clustered errors → Streamlit dashboard; 10 follow-up studies; 64 tests; monthly auto-refresh |
+| **Data** | FY2025 NYC Open Data for all 59 community districts: <!--live:heat_total-->294,478<!--/live--> heat/hot-water complaints, <!--live:hpd_total-->898,620<!--/live--> HPD violations, <!--live:evictions_total-->17,132<!--/live--> evictions, PLUTO housing units; 2024-25 School Quality Reports for 1,680 schools; <!--live:jobs_open-->1,484<!--/live--> live Jobs NYC postings; FY2025 citywide payroll; 2.2M New York State hospital discharges (SPARCS 2024) for the hospital studies |
+| **Method** | Server-side SoQL aggregation → SQLite → housing distress index (z-scored log rates) → school-level weighted regressions with district-clustered errors → Streamlit dashboard; 10 follow-up studies; 65 tests; monthly auto-refresh |
 | **Result** | The 10 most-distressed districts hold 14% of homes but **43%** of Class C violations. District housing distress tracks K-8 chronic absence (ρ = 0.65), but once school poverty is controlled it adds nothing (p = 0.71). A school's share of students in temporary housing does: **+3.4 pts** of chronic absence per 10 pts (p = 0.03). City job postings run **<!--live:rate_manhattan-->6.8<!--/live--> per 10k homes** in Manhattan vs **<!--live:rate_bronx-->2.5<!--/live-->** in the Bronx. |
 | **Takeaway** | The housing–school link runs through students' own housing instability, not neighborhood building conditions, and city hiring is concentrated away from the districts under the most strain. |
 
@@ -95,10 +97,14 @@ Each study picks up a question the main analysis left open. Every one has its ow
 | [6. 311 response equity](studies/06_311_response_equity/) | Do poorer neighborhoods wait longer for the same fix? | Citywide **+7.6% longer per 10 pts of poverty** (p = 0.006), but it's a **borough** gap (Manhattan fast, Bronx slow) that vanishes within boroughs. Clearest for DEP water complaints and DOT street conditions; none for HPD housing complaints. 1.28M requests. |
 | [7. Asthma and housing](studies/07_asthma_and_housing/) | Why do some neighborhoods send far more children to the ER for asthma? | Child asthma ER rates vary **21-fold** (20 → 438 per 10k). HPD **mold, roach and rodent violations** track them closely (ρ = 0.74): **+86% per SD** in a joint model, where poverty adds nothing and PM2.5 adds +25%. Asthma also tracks chronic absence. |
 | [8. Hospital charges vs costs](studies/08_hospital_charges_costs/) | How much do NYC hospitals mark up, and who spends more for the same patients? | Hospitals billed **$3.31 per $1 of cost** in 2024, from 0.6 to 5.8 by hospital. Public hospitals mark up less (**1.9 vs 3.6**) but report costs 16% above benchmark. Two extreme cost figures look like reporting differences, not inefficiency. |
-| [9. Children's seizures and environment](studies/09_child_seizures_environment/) | Where are children most exposed to lead (the main environmental cause of seizures), and how does it line up with schools? | Child lead poisoning fell **more than 90%** since 2005 (37,344 → 2,600 children) but has been flat since 2019. Highest in **Greenpoint**, SW Queens and Borough Park. It tracks lead-paint violations (ρ = 0.38) and **K-8 chronic absence (ρ = 0.55)**. Seizures were **6.5%** of NYC children's hospital stays in 2024, with no borough link to lead. |
+| [9. Children's seizures and environment](studies/09_child_seizures_environment/) | Where are children most exposed to lead (the main environmental cause of seizures), and how does it line up with schools? | Child lead poisoning fell **more than 90%** since 2005 (37,344 → 2,229 children), mostly before 2019. Highest in **Greenpoint**, Borough Park and Port Richmond (2023–25 average). It tracks lead-paint violations (ρ = 0.48) and **K-8 chronic absence (ρ = 0.52)**. Seizures were **6.5%** of NYC children's hospital stays in 2024, with no borough link to lead. |
 | [10. Transit access](studies/10_transit_and_absence/) | Does transit access change the main results or explain the high-absence districts? | **No.** Finding 3 holds with transit added: temporary housing still predicts absence (**+4.0 pts** per 10 pts, 95% CI 1.3–6.7) and neighborhood housing still doesn't. No transit measure predicts absence once poverty is controlled, even in high schools, and the Rockaways' gap stays at **+12 points**. |
 
 ## Interactive dashboard
+
+**Live:** https://state-of-nyc-7bzfujnuyxjxzj794sulse.streamlit.app/
+
+Or run it locally:
 
 ```bash
 streamlit run app.py
@@ -106,8 +112,8 @@ streamlit run app.py
 
 Choropleth map with eight selectable measures, the housing–schools models, city
 job postings filterable by borough, and a profile page for every district with
-its schools. The app reads only the committed files in `data/processed/`, so it
-deploys to Streamlit Community Cloud as-is.
+its schools. The app reads only files committed to this repo, so the
+live version updates with each monthly refresh.
 
 ## Pipeline
 
@@ -132,7 +138,7 @@ app.py             Streamlit dashboard
 pip install -r requirements.txt
 python build.py                      # ~5-10 min, all public APIs, no key needed
 python analysis/run_analysis.py      # models + figures
-pytest -q                            # 64 offline tests
+pytest -q                            # 65 offline tests
 streamlit run app.py
 ```
 

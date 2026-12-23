@@ -21,8 +21,13 @@ BLUE = "#257de0"
 st.set_page_config(page_title="State of NYC", layout="wide")
 
 
+def data_version() -> float:
+    """Newest data file's timestamp. Passed to load() so a monthly refresh clears the cache."""
+    return max(f.stat().st_mtime for f in [*P.iterdir(), ROOT / "docs" / "results.json"])
+
+
 @st.cache_data
-def load():
+def load(version: float):
     cd = pd.read_csv(P / "cd_profile.csv")
     schools = pd.read_csv(P / "schools.csv")
     jobs = pd.read_csv(P / "job_postings.csv")
@@ -33,7 +38,7 @@ def load():
     return cd, schools, jobs, boroughs, payroll, geo, results
 
 
-cd, schools, jobs, boroughs, payroll, geo, R = load()
+cd, schools, jobs, boroughs, payroll, geo, R = load(data_version())
 BORO = {1: "Manhattan", 2: "Bronx", 3: "Brooklyn", 4: "Queens", 5: "Staten Island"}
 
 METRICS = {
@@ -49,7 +54,9 @@ METRICS = {
 
 st.title("State of NYC")
 st.caption("Housing conditions, public schools and city jobs across NYC's 59 community districts. "
-           "Fiscal year 2025 (July 2024 – June 2025) and the 2024-25 school year. All data from NYC Open Data.")
+           "Fiscal year 2025 (July 2024 – June 2025) and the 2024-25 school year. "
+           "Data: NYC Open Data, the NYC Health Department and New York State hospital discharges. "
+           "[Code and methods on GitHub](https://github.com/jarvissimms12/state-of-nyc)")
 
 m = R["school_models"]
 c1, c2, c3, c4 = st.columns(4)
@@ -68,7 +75,7 @@ with tab_map:
     fig = px.choropleth(cd, geojson=geo, locations="cd", featureidkey="id", color=col,
                         color_continuous_scale=BLUES, hover_name="district",
                         hover_data={"cd_name": True, col: ":.3f", "cd": False})
-    fig.update_geos(fitbounds="locations", visible=False)
+    fig.update_geos(fitbounds="locations", visible=False, bgcolor="rgba(0,0,0,0)")      # no white box in dark mode
     fig.update_layout(height=640, margin=dict(l=0, r=0, t=10, b=0), coloraxis_colorbar_title="")
     st.plotly_chart(fig, width="stretch")
     top = cd.sort_values(col, ascending=False)[["district", "cd_name", col]].head(10)
@@ -173,7 +180,7 @@ with tab_studies:
         with st.expander(title, expanded=folder.startswith("01")):
             readme = re.sub(r"<!--.*?-->", "", (d / "README.md").read_text(encoding="utf-8"))  # live-number markers
             summary = readme.split("## Summary", 1)[-1].split("\n## ", 1)[0]
-            st.markdown(summary)
+            st.markdown(re.sub(r"!\[[^\]]*\]\([^)]*\)", "", summary))      # images are shown below instead
             for img in images:
                 if (d / img).exists():
                     st.image(str(d / img), width="stretch")

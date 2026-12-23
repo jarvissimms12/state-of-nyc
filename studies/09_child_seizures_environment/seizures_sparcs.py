@@ -101,7 +101,8 @@ def main(data: str, out: str | None = None) -> dict:
     if lead_path.exists():
         try:
             from src import ehdp
-            bl = ehdp.latest(777, "Borough")
+            bl = ehdp.measure(777, "Borough")
+            bl = bl[bl["period"].astype(str) == "2024"]          # same year as the SPARCS file
             names = ehdp.geo_lookup().query("GeoType == 'Borough'").set_index("GeoID")["Name"]
             by_boro["child_bll5_per_1k"] = bl.assign(borough=bl["geo_id"].map(names)).set_index("borough")["value"]
         except Exception:                      # offline: skip the lead column

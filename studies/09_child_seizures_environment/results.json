@@ -1,6 +1,6 @@
 {
   "periods": {
-    "blood_lead": "2025",
+    "blood_lead": "2023-2025",
     "poverty": "2019-23",
     "lead_paint_violations": "FY2025",
     "pluto": "current",
@@ -58,167 +58,167 @@
   "lead_paint_violations_mapped": 20442,
   "spearman_with_child_bll5": {
     "pre1960_share": [
-      0.329,
-      0.033
+      0.216,
+      0.169
     ],
     "pre1950_pct_acs": [
-      0.504,
-      0.001
+      0.423,
+      0.005
     ],
     "lead_viol_per_1k_old_units": [
-      0.517,
-      0.0
+      0.481,
+      0.001
     ],
     "poverty_pct": [
-      0.383,
-      0.012
+      0.436,
+      0.004
     ],
     "chronic_absence_k8": [
-      0.366,
-      0.017
+      0.515,
+      0.0
     ],
     "swd_share": [
-      -0.016,
-      0.921
+      0.063,
+      0.69
     ]
   },
   "model_bll5": {
     "n": 42,
-    "r2": 0.172,
+    "r2": 0.13,
     "pre1960_share": {
-      "per_sd": 0.84,
-      "p": 0.13,
+      "per_sd": 0.52,
+      "p": 0.4067,
       "ci95": [
-        -0.25,
-        1.92
+        -0.71,
+        1.75
       ]
     },
     "poverty": {
-      "per_sd": -0.19,
-      "p": 0.7833,
+      "per_sd": 0.38,
+      "p": 0.6519,
       "ci95": [
-        -1.55,
-        1.17
+        -1.27,
+        2.03
       ]
     },
     "lead_violations": {
-      "per_sd": 1.41,
-      "p": 0.0713,
+      "per_sd": 1.06,
+      "p": 0.2747,
       "ci95": [
-        -0.12,
-        2.94
+        -0.84,
+        2.95
       ]
     }
   },
   "highest_bll5": [
     {
-      "name": "Port Richmond",
-      "borough": "Staten Island",
-      "bll5_per_1k": 21.2,
-      "children_tested": 2100.0,
-      "pre1960_share": 0.54,
-      "lead_viol_per_1k_old_units": 3.678,
-      "poverty_pct": 17.08
+      "name": "Greenpoint",
+      "borough": "Brooklyn",
+      "bll5_per_1k": 24.133,
+      "children_tested": 3666.667,
+      "pre1960_share": 0.538,
+      "lead_viol_per_1k_old_units": 1.656,
+      "poverty_pct": 16.7
     },
     {
       "name": "Borough Park",
       "borough": "Brooklyn",
-      "bll5_per_1k": 18.1,
+      "bll5_per_1k": 18.167,
       "children_tested": 12400.0,
       "pre1960_share": 0.799,
       "lead_viol_per_1k_old_units": 10.097,
       "poverty_pct": 21.52
     },
     {
-      "name": "Greenpoint",
-      "borough": "Brooklyn",
-      "bll5_per_1k": 17.4,
-      "children_tested": 3600.0,
-      "pre1960_share": 0.538,
-      "lead_viol_per_1k_old_units": 1.656,
-      "poverty_pct": 16.7
+      "name": "Port Richmond",
+      "borough": "Staten Island",
+      "bll5_per_1k": 16.967,
+      "children_tested": 2133.333,
+      "pre1960_share": 0.54,
+      "lead_viol_per_1k_old_units": 3.678,
+      "poverty_pct": 17.08
     },
     {
       "name": "Southwest Queens",
       "borough": "Queens",
-      "bll5_per_1k": 15.4,
-      "children_tested": 8700.0,
+      "bll5_per_1k": 16.267,
+      "children_tested": 8833.333,
       "pre1960_share": 0.79,
       "lead_viol_per_1k_old_units": 3.773,
       "poverty_pct": 10.62
     },
     {
+      "name": "East New York",
+      "borough": "Brooklyn",
+      "bll5_per_1k": 15.033,
+      "children_tested": 7433.333,
+      "pre1960_share": 0.604,
+      "lead_viol_per_1k_old_units": 6.506,
+      "poverty_pct": 23.43
+    },
+    {
       "name": "West Queens",
       "borough": "Queens",
-      "bll5_per_1k": 13.6,
-      "children_tested": 14000.0,
+      "bll5_per_1k": 14.433,
+      "children_tested": 14700.0,
       "pre1960_share": 0.648,
       "lead_viol_per_1k_old_units": 7.605,
       "poverty_pct": 13.9
     },
     {
-      "name": "Fordham - Bronx Park",
-      "borough": "Bronx",
-      "bll5_per_1k": 12.9,
-      "children_tested": 8500.0,
-      "pre1960_share": 0.769,
-      "lead_viol_per_1k_old_units": 35.642,
-      "poverty_pct": 27.66
-    },
-    {
-      "name": "Pelham - Throgs Neck",
-      "borough": "Bronx",
-      "bll5_per_1k": 12.4,
-      "children_tested": 8900.0,
-      "pre1960_share": 0.625,
-      "lead_viol_per_1k_old_units": 13.419,
-      "poverty_pct": 21.45
-    },
-    {
-      "name": "East New York",
+      "name": "Bedford Stuyvesant - Crown Heights",
       "borough": "Brooklyn",
-      "bll5_per_1k": 12.4,
-      "children_tested": 7200.0,
-      "pre1960_share": 0.604,
-      "lead_viol_per_1k_old_units": 6.506,
-      "poverty_pct": 23.43
+      "bll5_per_1k": 14.2,
+      "children_tested": 8733.333,
+      "pre1960_share": 0.713,
+      "lead_viol_per_1k_old_units": 9.311,
+      "poverty_pct": 22.6
+    },
+    {
+      "name": "Williamsburg - Bushwick",
+      "borough": "Brooklyn",
+      "bll5_per_1k": 13.933,
+      "children_tested": 6266.667,
+      "pre1960_share": 0.588,
+      "lead_viol_per_1k_old_units": 3.071,
+      "poverty_pct": 26.16
     }
   ],
   "lowest_bll5": [
     {
-      "name": "Flushing - Clearview",
-      "borough": "Queens",
-      "bll5_per_1k": 3.8,
-      "pre1960_share": 0.505,
-      "poverty_pct": 14.94
+      "name": "Kingsbridge - Riverdale",
+      "borough": "Bronx",
+      "bll5_per_1k": 4.933,
+      "pre1960_share": 0.589,
+      "poverty_pct": 16.53
     },
     {
-      "name": "Gramercy Park - Murray Hill",
-      "borough": "Manhattan",
-      "bll5_per_1k": 3.2,
-      "pre1960_share": 0.459,
-      "poverty_pct": 8.87
+      "name": "Willowbrook",
+      "borough": "Staten Island",
+      "bll5_per_1k": 4.7,
+      "pre1960_share": 0.217,
+      "poverty_pct": 10.1
     },
     {
-      "name": "Bayside - Little Neck",
-      "borough": "Queens",
-      "bll5_per_1k": 2.5,
-      "pre1960_share": 0.714,
-      "poverty_pct": 7.64
-    },
-    {
-      "name": "Rockaway",
-      "borough": "Queens",
-      "bll5_per_1k": 2.5,
-      "pre1960_share": 0.416,
-      "poverty_pct": 19.66
+      "name": "South Beach - Tottenville",
+      "borough": "Staten Island",
+      "bll5_per_1k": 4.633,
+      "pre1960_share": 0.168,
+      "poverty_pct": 6.68
     },
     {
       "name": "Upper East Side",
       "borough": "Manhattan",
-      "bll5_per_1k": 1.8,
+      "bll5_per_1k": 2.367,
       "pre1960_share": 0.51,
       "poverty_pct": 7.33
+    },
+    {
+      "name": "Bayside - Little Neck",
+      "borough": "Queens",
+      "bll5_per_1k": 2.167,
+      "pre1960_share": 0.714,
+      "poverty_pct": 7.64
     }
   ]
 }

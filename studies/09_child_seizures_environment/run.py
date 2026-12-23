@@ -47,6 +47,7 @@ from src import ehdp, soda  # noqa: E402
 from src.config import FY_END, FY_START, PROCESSED, RAW  # noqa: E402
 
 LEAD_HAZARD_ORDERS = ("616", "617", "624")
+LEAD_YEARS = ("2023", "2024", "2025")
 BLUE, ORANGE, INK, INK_2, GRID = "#257de0", "#f47230", "#191919", "#666666", "#e5e5e5"
 
 
@@ -96,6 +97,17 @@ def lead_violations() -> pd.DataFrame:
     return df
 
 
+def lead_average(measure_id: int, name: str) -> pd.DataFrame:
+    """Neighborhood average over LEAD_YEARS. Single years are noisy: Greenpoint went
+    from 29.5 to 17.4 between 2024 and 2025. The years are fixed on purpose, so a new
+    release changes the write-up only when someone updates both."""
+    m = ehdp.measure(measure_id, "UHF42")
+    m = m[m["period"].astype(str).isin(LEAD_YEARS)]
+    assert m["period"].nunique() == len(LEAD_YEARS), f"measure {measure_id}: missing one of {LEAD_YEARS}"
+    return (m.groupby("geo_id", as_index=False)["value"].mean()
+            .rename(columns={"geo_id": "uhf", "value": name}).assign(period=f"{LEAD_YEARS[0]}-{LEAD_YEARS[-1]}"))
+
+
 def main() -> dict:
     polys, nb = neighborhoods()
 
@@ -120,9 +132,9 @@ def main() -> dict:
         "swd_share": np.average(g["swd_share"].fillna(g["swd_share"].mean()), weights=g["n_chronic_ems"]),
         "k8_schools": len(g)}), include_groups=False)
 
-    bll5 = ehdp.latest(777, "UHF42").rename(columns={"geo_id": "uhf", "value": "bll5_per_1k"})
-    bll35 = ehdp.latest(1409, "UHF42").rename(columns={"geo_id": "uhf", "value": "bll35_per_1k"})
-    tested = ehdp.latest(795, "UHF42").rename(columns={"geo_id": "uhf", "value": "children_tested"})
+    bll5 = lead_average(777, "bll5_per_1k")
+    bll35 = lead_average(1409, "bll35_per_1k")
+    tested = lead_average(795, "children_tested")
     pov = ehdp.latest(221, "UHF42").rename(columns={"geo_id": "uhf", "value": "poverty_pct"})
     old50 = ehdp.latest(27, "UHF42").rename(columns={"geo_id": "uhf", "value": "pre1950_pct_acs"})
 
