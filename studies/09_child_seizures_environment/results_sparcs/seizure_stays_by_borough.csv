@@ -1,0 +1,6 @@
+borough,pediatric_stays,seizure_stays,seizure_share_of_pediatric_stays,share_lo,share_hi,seizure_mean_los,seizure_medicaid_share,seizure_via_ed_share,child_bll5_per_1k
+Bronx,13231,730,0.0552,0.0513,0.0591,2.5849,0.7877,0.4274,10.0
+Brooklyn,13720,925,0.0674,0.0632,0.0716,2.2454,0.6908,0.4876,12.0
+Manhattan,6926,502,0.0725,0.0664,0.0786,2.0418,0.492,0.4143,5.9
+Queens,12311,783,0.0636,0.0593,0.0679,2.1111,0.6897,0.3857,10.0
+Staten Island,2716,228,0.0839,0.0735,0.0944,2.0746,0.4211,0.5833,9.2

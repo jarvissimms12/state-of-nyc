@@ -6,6 +6,7 @@ Reads only the committed files in data/processed/ and docs/results.json,
 so it runs anywhere (including Streamlit Community Cloud) without API calls.
 """
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -163,13 +164,14 @@ with tab_studies:
         ("06_311_response_equity", "6. Same problem, different wait: 311 response times", ["response_equity.png"]),
         ("07_asthma_and_housing", "7. Children's asthma and the homes they live in", ["asthma_vs_triggers_and_air.png"]),
         ("09_child_seizures_environment", "9. Children's seizures and their environment (lead)", ["lead_exposure.png"]),
-        ("03_hospital_length_of_stay", "3. Hospital length of stay (real-data run pending)", []),
-        ("08_hospital_charges_costs", "8. Hospital charges vs costs (real-data run pending)", []),
+        ("10_transit_and_absence", "10. Does transit access change the results?", ["transit_and_absence.png"]),
+        ("03_hospital_length_of_stay", "3. Hospital length of stay", ["results/hospital_funnel.png"]),
+        ("08_hospital_charges_costs", "8. Hospital charges vs costs", ["results/charges_vs_costs.png"]),
     ]
     for folder, title, images in STUDIES:
         d = ROOT / "studies" / folder
         with st.expander(title, expanded=folder.startswith("01")):
-            readme = (d / "README.md").read_text()
+            readme = re.sub(r"<!--.*?-->", "", (d / "README.md").read_text(encoding="utf-8"))  # live-number markers
             summary = readme.split("## Summary", 1)[-1].split("\n## ", 1)[0]
             st.markdown(summary)
             for img in images:

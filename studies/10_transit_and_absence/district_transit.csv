@@ -1,0 +1,60 @@
+cd,district,cd_name,borough,eni_2122,chronic_absence_ems,subway_access,transit_commute,gap_poverty,gap_poverty_transit
+414,Queens CD 14,"The Rockaways, Broad Channel",Queens,0.75,0.4371,39.0,31.79,0.121,0.1195
+303,Brooklyn CD 3,Bedford Stuyvesant,Brooklyn,0.7857,0.4337,67.1964,51.99,0.1057,0.1023
+412,Queens CD 12,"Jamaica, St. Albans, Hollis",Queens,0.6887,0.3832,21.8703,43.48,0.0875,0.094
+111,Manhattan CD 11,East Harlem,Manhattan,0.8384,0.4308,60.5142,60.64,0.0852,0.0854
+316,Brooklyn CD 16,"Brownsville, Ocean Hill",Brooklyn,0.8476,0.4276,61.6995,65.36,0.0789,0.08
+501,Staten Island CD 1,"Stapleton, Port Richmond",Staten Island,0.7461,0.3796,4.5204,29.72,0.0648,0.0716
+107,Manhattan CD 7,"West Side, Upper West Side",Manhattan,0.4394,0.2775,94.0,45.94,0.0647,0.0555
+104,Manhattan CD 4,"Chelsea, Clinton",Manhattan,0.6274,0.3398,80.0,39.13,0.0644,0.0554
+313,Brooklyn CD 13,"Coney Island, Brighton Beach",Brooklyn,0.7705,0.3853,43.4092,43.65,0.0623,0.0628
+413,Queens CD 13,"Queens Village, Rosedale",Queens,0.5706,0.3101,0.5551,27.37,0.0536,0.0622
+110,Manhattan CD 10,Central Harlem,Manhattan,0.8587,0.4042,88.0,59.79,0.0519,0.0446
+410,Queens CD 10,"Ozone Park, Howard Beach",Queens,0.6398,0.3287,39.0,34.71,0.0492,0.0494
+308,Brooklyn CD 8,Crown Heights North,Brooklyn,0.7335,0.3554,63.0,52.61,0.0448,0.043
+207,Bronx CD 7,"Bedford Park, Norwood, Fordham",Bronx,0.8138,0.3769,66.5375,62.78,0.0396,0.039
+409,Queens CD 9,"Woodhaven, Richmond Hill",Queens,0.6975,0.3265,39.0,46.29,0.0278,0.0307
+206,Bronx CD 6,"East Tremont, Belmont",Bronx,0.9138,0.3984,57.0711,56.15,0.0277,0.027
+315,Brooklyn CD 15,"Sheepshead Bay, Gerritsen Beach",Brooklyn,0.6548,0.3107,43.0,39.04,0.0263,0.0265
+103,Manhattan CD 3,"Lower East Side, Chinatown",Manhattan,0.6836,0.3193,62.2851,45.13,0.0253,0.022
+301,Brooklyn CD 1,"Williamsburg, Greenpoint",Brooklyn,0.7329,0.3356,62.2005,46.37,0.0251,0.0218
+212,Bronx CD 12,"Wakefield, Williamsbridge",Bronx,0.8034,0.3587,32.0064,44.44,0.0248,0.0282
+109,Manhattan CD 9,"Manhattanville, Hamilton Heights",Manhattan,0.791,0.3529,92.9617,52.12,0.0231,0.013
+318,Brooklyn CD 18,"Canarsie, Flatlands",Brooklyn,0.6309,0.2987,7.6112,42.98,0.0222,0.0328
+102,Manhattan CD 2,"Greenwich Village, Soho",Manhattan,0.4787,0.2468,86.8998,36.8,0.021,0.0108
+314,Brooklyn CD 14,"Flatbush, Midwood",Brooklyn,0.6994,0.3187,53.4847,52.29,0.0194,0.0202
+210,Bronx CD 10,"Throgs Nk., Co-op City, Pelham Bay",Bronx,0.7327,0.3287,29.9531,38.45,0.0183,0.0211
+401,Queens CD 1,"Astoria, Long Island City",Queens,0.6744,0.3088,53.4192,54.24,0.0179,0.0194
+305,Brooklyn CD 5,"East New York, Starrett City",Brooklyn,0.841,0.3624,63.4701,53.06,0.016,0.0134
+406,Queens CD 6,"Forest Hills, Rego Park",Queens,0.4739,0.2385,43.0,46.08,0.0143,0.0178
+503,Staten Island CD 3,"Tottenville, Woodrow, Great Kills",Staten Island,0.3477,0.1955,15.0,19.54,0.0133,0.0178
+302,Brooklyn CD 2,"Brooklyn Heights, Fort Greene",Brooklyn,0.5781,0.2696,64.5941,47.41,0.0107,0.0083
+502,Staten Island CD 2,"New Springville, South Beach",Staten Island,0.5455,0.2586,6.3826,23.43,0.0106,0.0168
+108,Manhattan CD 8,Upper East Side,Manhattan,0.3,0.164,74.0,41.53,-0.0023,-0.0066
+209,Bronx CD 9,"Soundview, Parkchester",Bronx,0.8683,0.3525,33.3182,52.79,-0.003,0.0018
+202,Bronx CD 2,"Hunts Point, Longwood",Bronx,0.9109,0.3667,84.0,57.66,-0.0031,-0.0102
+317,Brooklyn CD 17,"East Flatbush, Rugby, Farragut",Brooklyn,0.7353,0.3047,51.7016,60.35,-0.0065,-0.0034
+101,Manhattan CD 1,"Battery Park City, Tribeca",Manhattan,0.4649,0.2132,78.7783,42.3,-0.008,-0.0146
+211,Bronx CD 11,"Pelham Pkwy, Morris Park, Laconia",Bronx,0.7669,0.3136,35.2715,45.87,-0.0082,-0.005
+309,Brooklyn CD 9,"Crown Heights South, Wingate",Brooklyn,0.7388,0.3017,50.4438,54.84,-0.0107,-0.0087
+106,Manhattan CD 6,"Stuyvesant Town, Turtle Bay",Manhattan,0.5343,0.2299,58.187,29.3,-0.0144,-0.0198
+112,Manhattan CD 12,"Washington Heights, Inwood",Manhattan,0.8214,0.3232,96.0,58.76,-0.0167,-0.0259
+405,Queens CD 5,"Ridgewood, Glendale, Maspeth",Queens,0.6114,0.2493,42.4333,43.98,-0.0207,-0.0187
+204,Bronx CD 4,"Highbridge, Concourse Village",Bronx,0.9164,0.3494,47.4598,64.96,-0.0222,-0.0181
+306,Brooklyn CD 6,"Park Slope, Carroll Gardens",Brooklyn,0.4523,0.1945,65.0,44.64,-0.0225,-0.0248
+203,Bronx CD 3,"Morrisania, Crotona Park East",Bronx,0.9158,0.3481,51.5397,54.03,-0.0233,-0.0232
+208,Bronx CD 8,"Riverdale, Kingsbridge, Marble Hill",Bronx,0.7282,0.2855,34.0059,47.97,-0.0234,-0.019
+408,Queens CD 8,"Fresh Meadows, Briarwood",Queens,0.6531,0.2574,10.328,34.39,-0.0265,-0.0192
+205,Bronx CD 5,"University Hts., Fordham, Mt. Hope",Bronx,0.9222,0.3413,56.6208,65.86,-0.0322,-0.0302
+402,Queens CD 2,"Sunnyside, Woodside",Queens,0.6783,0.2434,47.5431,54.91,-0.0489,-0.0457
+105,Manhattan CD 5,Midtown Business District,Manhattan,0.4821,0.1767,64.5745,35.84,-0.0503,-0.0551
+201,Bronx CD 1,"Melrose, Mott Haven, Port Morris",Bronx,0.912,0.3196,75.914,61.62,-0.0505,-0.0545
+304,Brooklyn CD 4,Bushwick,Brooklyn,0.8427,0.2743,70.3791,56.93,-0.0727,-0.0761
+307,Brooklyn CD 7,"Sunset Park, Windsor Terrace",Brooklyn,0.6615,0.2067,61.5818,49.21,-0.08,-0.0818
+403,Queens CD 3,"Jackson Heights, North Corona",Queens,0.7443,0.227,41.0,54.85,-0.0873,-0.0829
+311,Brooklyn CD 11,"Bensonhurst, Bath Beach",Brooklyn,0.7178,0.2148,49.5569,47.16,-0.0906,-0.0903
+404,Queens CD 4,"Elmhurst, South Corona",Queens,0.8258,0.2479,41.0,62.07,-0.0935,-0.0878
+411,Queens CD 11,"Bayside, Douglaston, Little Neck",Queens,0.4855,0.1263,0.5074,22.58,-0.1018,-0.0938
+407,Queens CD 7,"Flushing, Bay Terrace",Queens,0.6563,0.1742,3.8362,30.9,-0.1108,-0.1028
+310,Brooklyn CD 10,"Bay Ridge, Dyker Heights",Brooklyn,0.6964,0.1554,50.8368,41.84,-0.1429,-0.1443
+312,Brooklyn CD 12,"Borough Park, Ocean Parkway",Brooklyn,0.8293,0.1982,61.7839,34.21,-0.1443,-0.1516

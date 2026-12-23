@@ -5,8 +5,7 @@
 > information. So this study works in two parts. **Part A (real data, done)** maps
 > children's environmental exposure to lead (the best-documented environmental cause
 > of seizures) alongside building age, lead-paint hazards and school outcomes for all
-> 42 NYC health neighborhoods. **Part B (pipeline built and verified, real run
-> pending)** measures pediatric seizure hospitalizations by borough from the state's
+> 42 NYC health neighborhoods. **Part B (real data, done)** measures pediatric seizure hospitalizations by borough from the state's
 > SPARCS discharge file. Both parts describe neighborhood patterns, **not causes for
 > any individual child**.
 >
@@ -21,9 +20,10 @@
 | | |
 |---|---|
 | **Question** | Where are NYC children most exposed to lead (old paint, old buildings, lead hazards), how does that line up with their schools, and where are pediatric seizure hospitalizations highest? |
-| **Data** | Part A: elevated blood lead in children under 6, 2005–2024 (NYC Health Department); **3.7 million homes** in PLUTO tax lots by year built; **20,442 HPD lead-paint hazard violations** in FY2025 (peeling or deteriorated lead paint); poverty (ACS 2019-23); K-8 chronic absence 2024-25 and students-with-disabilities share. Everything is placed in the 42 Health Department neighborhoods by coordinates. Part B: SPARCS inpatient stays, ages 0–17 |
+| **Data** | Part A: elevated blood lead in children under 6, 2005–2024 (NYC Health Department); **3.7 million homes** in PLUTO tax lots by year built; **20,442 HPD lead-paint hazard violations** in FY2025 (peeling or deteriorated lead paint); poverty (ACS 2019-23); K-8 chronic absence 2024-25 and students-with-disabilities share. Everything is placed in the 42 Health Department neighborhoods by coordinates. Part B: 48,904 hospital stays by NYC children ages 0–17 in 2024 (SPARCS) |
 | **Method** | Neighborhood correlations and a joint model of child lead rates on old housing, lead-paint violations and poverty. Part B: seizure-related stays (diagnosis group mentioning seizure, epilepsy or convulsion) by borough of residence, with length of stay, severity, payer and race/ethnicity |
 | **Result (Part A)** | Childhood lead poisoning fell **more than 90%**: from 120 per 1,000 children tested in 2005 (**37,344 children**) to 11.4 in 2024 (**2,600 children**). It has been flat since 2019. Rates are highest in **Greenpoint (29.5 per 1,000)**, Southwest Queens (17.8), Borough Park (16.8), East New York (16.3) and Central Harlem (16.2), and lowest in Bayside–Little Neck (0.6). Neighborhoods with more lead-paint violations per older home (ρ = 0.38, p = 0.01), more pre-1950 housing (ρ = 0.36) and more poverty (ρ = 0.42) have higher rates, and **they also have more chronically absent K-8 students (ρ = 0.55, p < 0.001)**. Building age alone predicts little: Bayside is 71% pre-1960 homes and has the city's lowest rate. |
+| **Result (Part B)** | NYC children had **3,168 hospital stays for epilepsy or convulsions** in 2024, **6.5%** of all their stays. The share is highest on Staten Island (8.4%) and lowest in the Bronx (5.5%), and it **doesn't follow lead exposure** at the borough level. Fewer than half (**44%**) came through the emergency department, vs 74% of other pediatric stays, and 41% were elective admissions. |
 | **Takeaway** | Old buildings matter where their paint is **failing**, which is what HPD's lead-hazard violations capture. Because 63% of NYC homes are in pre-1960 buildings, building age by itself isn't a useful screen. The highest-lead neighborhoods are also where schools struggle most with attendance, which fits lead's known effects on learning but can't separate lead from poverty at this scale. |
 
 ![Childhood lead trend and lead vs old housing](lead_exposure.png)
@@ -58,7 +58,29 @@ positive for lead or is presumed lead (pre-1960 buildings, under NYC Local Law 1
 peeling or on a deteriorated surface. Paperwork violations (618, 619, 622, 623) are
 excluded.
 
-## Part B — pediatric seizure hospitalizations (run it)
+## Part B — pediatric seizure hospitalizations
+
+| Borough | Seizure stays | Share of children's stays (95% CI) | Average days | Lead rate (per 1,000 tested) |
+|---|---|---|---|---|
+| Staten Island | 228 | **8.4%** (7.4–9.4) | 2.1 | 9.2 |
+| Manhattan | 502 | 7.2% (6.6–7.9) | 2.0 | 5.9 |
+| Brooklyn | 925 | 6.7% (6.3–7.2) | 2.2 | 12.0 |
+| Queens | 783 | 6.4% (5.9–6.8) | 2.1 | 10.0 |
+| Bronx | 730 | **5.5%** (5.1–5.9) | 2.6 | 10.0 |
+
+**Read the share carefully.** It's a share of hospital stays, not of children. A borough where
+children are hospitalized more often for other reasons, such as asthma (Study 7), will show a
+lower seizure share even with the same number of seizures. So the Bronx's low figure doesn't
+mean fewer children there have seizures.
+
+**No sign of a lead link, and none expected here.** Brooklyn has the highest lead rate and a middling
+seizure share; Manhattan has the lowest lead rate and the second-highest share. Five boroughs
+can't test the question, and lead at today's levels isn't a common cause of seizures.
+
+**Many stays look planned.** 41% were elective admissions. That would fit scheduled monitoring
+of children already known to have epilepsy, but the file doesn't give the reason for a stay.
+
+### Run it
 
 `seizures_sparcs.py` uses the same SPARCS file as Studies 3 and 8:
 
@@ -76,6 +98,9 @@ go to `results_sparcs/`.
 **Verified on synthetic data** where Bronx children were given twice the seizure share:
 the module reports 8.0% in the Bronx vs about 4% elsewhere, and correctly excludes
 ZIP prefix 110 (mostly Nassau County). `tests/test_studies.py` reruns this check.
+
+The 2024 file renamed the ZIP column and changed the age labels (`0-17`, not `0 to 17`);
+both formats are now handled and tested. Groups with under 11 seizure stays aren't reported.
 
 **Limits of the public file.** No patient ID, so repeat admissions of one child
 can't be linked; location is only the 3-digit ZIP (about a borough); and the diagnosis

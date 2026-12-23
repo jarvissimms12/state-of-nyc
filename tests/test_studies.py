@@ -127,3 +127,67 @@ def test_job_id_existence_bound():
     bound = mod.created_by_bound(df)
     # job 150 is re-dated Nov 20, but job 200 was posted in March, so 150 existed by end of March
     assert bound.iloc[2] <= pd.Timestamp("2026-03-31")
+
+
+# ---- Study 10: transit access parsing
+transit = importlib.import_module("studies.10_transit_and_absence.run")
+
+
+@pytest.mark.parametrize("text,lines", [
+    ("F to East Broadway; J, M, Z to Delancey St-Essex St", {"F", "J", "M", "Z"}),
+    ("A/C/E to 14th St; 1 train to 18th St", {"A", "C", "E", "1"}),
+    ("SIR to Annadale", {"SIR"}),
+    ("7 to 74 St; E to Roosevelt Ave", {"7", "E"}),       # station numbers are not lines
+    ("R, W, 1, 4, 5", {"R", "W", "1", "4", "5"}),
+    ("N/A", set()), (None, set()),
+])
+def test_parse_subway_lines(text, lines):
+    assert transit.parse_subway(text) == lines
+
+
+def test_parse_bus_routes_merges_select_bus_service():
+    assert transit.parse_bus("M15, M15-SBS, M60 SBS, BxM1, N/A") == {"M15", "M60", "BXM1"}
+
+
+def test_transit_study_reproduces_main_models_before_adding_transit():
+    main = json.loads((STUDIES.parent / "docs" / "results.json").read_text())["school_models"]
+    study = json.loads((STUDIES / "10_transit_and_absence" / "results.json").read_text())["main_models"]
+    assert study["housing_given_poverty"]["without_transit"]["coef"] == pytest.approx(
+        main["housing_plus_eni"]["housing_coef_per_sd"], abs=0.002)
+    assert study["temporary_housing_given_poverty"]["without_transit"]["coef"] == pytest.approx(
+        main["temporary_housing"]["sth_coef_per_10pts"], abs=0.002)
+
+
+# ---- Real SPARCS files: things the synthetic data didn't have
+def test_seizure_module_reads_2024_file_format(synthetic_sparcs, tmp_path):
+    """The 2024 release renamed the ZIP column and writes ages as 0-17, not 0 to 17."""
+    df = pd.read_csv(synthetic_sparcs, dtype=str).rename(columns={"Zip Code - 3 digits": "Zip Code"})
+    df["Age Group"] = df["Age Group"].str.replace(" to ", "-")
+    df.to_csv(tmp_path / "new.csv", index=False)
+    mod = load(STUDIES / "09_child_seizures_environment" / "seizures_sparcs.py")
+    old = mod.main(str(synthetic_sparcs), str(tmp_path / "a"))
+    new = mod.main(str(tmp_path / "new.csv"), str(tmp_path / "b"))
+    assert new["nyc_pediatric_seizure_stays"] == old["nyc_pediatric_seizure_stays"] > 0
+
+
+def test_length_of_stay_encoder_handles_more_than_255_codes():
+    los = load(STUDIES / "03_hospital_length_of_stay" / "run.py")
+    n = 4000
+    train = pd.DataFrame({c: "x" for c in los.FEATURES}, index=range(n))
+    train["drg"] = [str(i % 400) for i in range(n)]
+    train["los"] = 3
+    X = los.encode(train, los.fit_encoder(train))
+    assert X["drg"].notna().all() and X.shape == (n, len(los.FEATURES))
+
+
+def test_funnel_limits_widen_with_real_hospital_variation():
+    import numpy as np
+    from src.benchmark import between_sd, flag
+    from scipy.stats import norm
+    ordinary = norm.ppf((np.arange(40) + 0.5) / 40, 1, 0.15)          # 40 hospitals that vary normally
+    t = pd.DataFrame({"ratio": np.r_[ordinary, 2.2], "se": 0.01})
+    tau = between_sd(t["ratio"], t["se"])
+    out = flag(t, tau)
+    assert 0.10 < tau < 0.20
+    assert out["beyond_chance"].mean() > 0.7                 # chance-only limits flag nearly everyone
+    assert out["flag"].tolist()[-1] == "above" and (out["flag"] != "within").sum() == 1

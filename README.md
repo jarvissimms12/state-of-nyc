@@ -18,9 +18,9 @@ which is also the 2024-25 school year.**
 | | |
 |---|---|
 | **Question** | Do NYC's worst housing conditions line up with school chronic absence and with where the city is hiring? |
-| **Data** | FY2025 NYC Open Data for all 59 community districts: 294,478 heat/hot-water complaints, 898,766 HPD violations, 17,141 evictions, PLUTO housing units; 2024-25 School Quality Reports for 1,680 schools; 1,382 live Jobs NYC postings; FY2025 citywide payroll |
-| **Method** | Server-side SoQL aggregation → SQLite → housing distress index (z-scored log rates) → school-level weighted regressions with district-clustered errors → Streamlit dashboard; 9 follow-up studies; 48 tests; monthly auto-refresh |
-| **Result** | The 10 most-distressed districts hold 14% of homes but **43%** of Class C violations. District housing distress tracks K-8 chronic absence (ρ = 0.65), but once school poverty is controlled it adds nothing (p = 0.71). A school's share of students in temporary housing does: **+3.4 pts** of chronic absence per 10 pts (p = 0.03). City job postings run **6.4 per 10k homes** in Manhattan vs **1.9** in the Bronx. |
+| **Data** | FY2025 NYC Open Data for all 59 community districts: 294,478 heat/hot-water complaints, 898,766 HPD violations, 17,141 evictions, PLUTO housing units; 2024-25 School Quality Reports for 1,680 schools; <!--live:jobs_open-->1,365<!--/live--> live Jobs NYC postings; FY2025 citywide payroll; 2.2M New York State hospital discharges (SPARCS 2024) for the hospital studies |
+| **Method** | Server-side SoQL aggregation → SQLite → housing distress index (z-scored log rates) → school-level weighted regressions with district-clustered errors → Streamlit dashboard; 10 follow-up studies; 64 tests; monthly auto-refresh |
+| **Result** | The 10 most-distressed districts hold 14% of homes but **43%** of Class C violations. District housing distress tracks K-8 chronic absence (ρ = 0.65), but once school poverty is controlled it adds nothing (p = 0.71). A school's share of students in temporary housing does: **+3.4 pts** of chronic absence per 10 pts (p = 0.03). City job postings run **<!--live:rate_manhattan-->6.5<!--/live--> per 10k homes** in Manhattan vs **<!--live:rate_bronx-->1.9<!--/live-->** in the Bronx. |
 | **Takeaway** | The housing–school link runs through students' own housing instability, not neighborhood building conditions, and city hiring is concentrated away from the districts under the most strain. |
 
 | | |
@@ -63,14 +63,16 @@ neighborhood code enforcement.
 their schools' economic need predicts, K-8 chronic absence runs **+12 points** high
 in the Rockaways (Queens CD 14), **+11** in Bedford-Stuyvesant (Brooklyn CD 3),
 **+9** in Jamaica/St. Albans (Queens CD 12) and **+8** in East Harlem and Brownsville.
-These are the places where something beyond poverty, such as transit, shelter
-placements or school-level factors, deserves a closer look.
+Something beyond poverty is at work there. Follow-up studies tested three candidates, and
+none explains the pattern: [school buses](studies/01_bus_delays_absence/),
+[shelter placements](studies/04_shelter_and_schools/) and
+[transit access](studies/10_transit_and_absence/).
 
-**5. City hiring isn't where the housing strain is.** Of 1,382 open Jobs NYC
-postings (snapshot Nov 24, 2026; **92.5%** resolved to a work borough), Manhattan
-has **6.4 postings per 10,000 homes** and Queens 5.0, against **1.9 in the Bronx**
-and 0.7 in Brooklyn. Bronx postings also pay less: a median posted salary of
-**$72,945** vs. **$86,583** in Manhattan.
+**5. City hiring isn't where the housing strain is.** Of <!--live:jobs_open-->1,365<!--/live--> open Jobs NYC
+postings (snapshot <!--live:jobs_date-->Nov 30, 2026<!--/live-->; **<!--live:jobs_resolved-->92.5%<!--/live-->** resolved to a work borough), Manhattan
+has **<!--live:rate_manhattan-->6.5<!--/live--> postings per 10,000 homes** and Queens <!--live:rate_queens-->4.8<!--/live-->, against **<!--live:rate_bronx-->1.9<!--/live--> in the Bronx**
+and <!--live:rate_brooklyn-->0.7<!--/live--> in Brooklyn. The median posted salary is **<!--live:salary_bronx-->$72,485<!--/live-->** in the Bronx
+and **<!--live:salary_manhattan-->$85,000<!--/live-->** in Manhattan.
 
 ![Boroughs: housing distress and city job postings](docs/boroughs_housing_jobs.png)
 
@@ -87,13 +89,14 @@ Each study picks up a question the main analysis left open. Every one has its ow
 |---|---|---|
 | [1. School bus disruptions](studies/01_bus_delays_absence/) | Do bus breakdowns and delays explain the Rockaways' unexplained absence? | Bus disruption is linked to absence citywide (25th→75th percentile ≈ **+4 pts**, p < 0.001), and the Rockaways get **75% more** morning incidents per student with **66-minute** average delays (vs 44). But buses explain only **0.3 of the Rockaways' 10.7-point** gap. |
 | [2. Absence early warning](studies/02_absence_early_warning/) | Can we flag schools whose chronic absence will rise next year? | Levels are very persistent (model error 3.83 pts vs 3.93 for "same as last year"), but the top 10% riskiest schools rose 5+ pts at **17.2%, 2.2× the base rate** on a held-out year. K-8 chronic absence: 18.5% (2015-16) → **35.2%** peak (2021-22) → 30.0% (2024-25). |
-| [3. Hospital length of stay](studies/03_hospital_length_of_stay/) | Which NYC hospitals run long or short for their case mix, and do stays differ by race or payer? | Pipeline built and verified on synthetic data with planted effects. It finds exactly the planted hospitals, and testing caught two methodology bugs. **Real SPARCS run pending** (state portal not reachable from the build environment). |
-| [4. Shelter and schools](studies/04_shelter_and_schools/) | How has the shelter population changed, and do districts hosting families show more unexplained absence? | DHS census **~58k (2019) → 89,558 peak (Dec 2023) → 83,426 now**; families-with-children shelter population **+57%** since FY2019. Jamaica and Brownsville host the most families **and** have absence well above prediction, but across all districts the link is weak (ρ = 0.15). |
-| [5. City job postings](studies/05_city_job_postings/) | How long do city government jobs stay open? | Posting dates say a median of **25 days**, but **31% of postings are re-posts**. Using job-ID order, the median job has been open **41+ days** and 20% **90+ days**; Administration for Children's Services **238+**. Monthly snapshots now build real time-to-fill. |
+| [3. Hospital length of stay](studies/03_hospital_length_of_stay/) | Which NYC hospitals run long or short for their case mix, and do stays differ by race or payer? | **899k NYC stays, 2024.** For the same case mix, stays run from **24% shorter** (NYU Langone) to **32% longer** (Kings County) than expected; public hospitals **+15%** as a group. Black patients' stays run 6.2% longer, but 2.8% within the same hospital, so over half the gap is about where they're treated. |
+| [4. Shelter and schools](studies/04_shelter_and_schools/) | How has the shelter population changed, and do districts hosting families show more unexplained absence? | DHS census **~58k (2019) → 89,558 peak (Dec 2023) → <!--live:shelter_now-->83,065<!--/live--> now**; families-with-children shelter population **+57%** since FY2019. Jamaica and Brownsville host the most families **and** have absence well above prediction, but across all districts the link is weak (ρ = 0.15). |
+| [5. City job postings](studies/05_city_job_postings/) | How long do city government jobs stay open? | Posting dates say a median of **<!--live:s5_posted-->24<!--/live--> days**, but **<!--live:s5_reposted-->29%<!--/live--> of postings are re-posts**. Using job-ID order, the median job has been open **<!--live:s5_pipeline-->35<!--/live-->+ days** and <!--live:s5_90plus-->26%<!--/live--> **90+ days**; <!--live:s5_top_agency-->Admin. for Children's Services<!--/live--> **<!--live:s5_top_days-->244<!--/live-->+**. Monthly snapshots now build real time-to-fill. |
 | [6. 311 response equity](studies/06_311_response_equity/) | Do poorer neighborhoods wait longer for the same fix? | Citywide **+7.6% longer per 10 pts of poverty** (p = 0.006), but it's a **borough** gap (Manhattan fast, Bronx slow) that vanishes within boroughs. Clearest for DEP water complaints and DOT street conditions; none for HPD housing complaints. 1.28M requests. |
 | [7. Asthma and housing](studies/07_asthma_and_housing/) | Why do some neighborhoods send far more children to the ER for asthma? | Child asthma ER rates vary **21-fold** (20 → 438 per 10k). HPD **mold, roach and rodent violations** track them closely (ρ = 0.74): **+86% per SD** in a joint model, where poverty adds nothing and PM2.5 adds +25%. Asthma also tracks chronic absence. |
-| [8. Hospital charges vs costs](studies/08_hospital_charges_costs/) | How much do NYC hospitals mark up, and who spends more for the same patients? | Pipeline built and verified on synthetic data (found the planted 2× markup and +40% cost hospitals; a two-pass benchmark fixed false flags). **Real SPARCS run pending.** |
-| [9. Children's seizures and environment](studies/09_child_seizures_environment/) | Where are children most exposed to lead (the main environmental cause of seizures), and how does it line up with schools? | Child lead poisoning fell **more than 90%** since 2005 (37,344 → 2,600 children) but has been flat since 2019. Highest in **Greenpoint**, SW Queens and Borough Park. It tracks lead-paint violations (ρ = 0.38) and **K-8 chronic absence (ρ = 0.55)**. Pediatric seizure-stay module verified; **SPARCS run pending**. |
+| [8. Hospital charges vs costs](studies/08_hospital_charges_costs/) | How much do NYC hospitals mark up, and who spends more for the same patients? | Hospitals billed **$3.31 per $1 of cost** in 2024, from 0.6 to 5.8 by hospital. Public hospitals mark up less (**1.9 vs 3.6**) but report costs 16% above benchmark. Two extreme cost figures look like reporting differences, not inefficiency. |
+| [9. Children's seizures and environment](studies/09_child_seizures_environment/) | Where are children most exposed to lead (the main environmental cause of seizures), and how does it line up with schools? | Child lead poisoning fell **more than 90%** since 2005 (37,344 → 2,600 children) but has been flat since 2019. Highest in **Greenpoint**, SW Queens and Borough Park. It tracks lead-paint violations (ρ = 0.38) and **K-8 chronic absence (ρ = 0.55)**. Seizures were **6.5%** of NYC children's hospital stays in 2024, with no borough link to lead. |
+| [10. Transit access](studies/10_transit_and_absence/) | Does transit access change the main results or explain the high-absence districts? | **No.** Finding 3 holds with transit added: temporary housing still predicts absence (**+4.0 pts** per 10 pts, 95% CI 1.3–6.7) and neighborhood housing still doesn't. No transit measure predicts absence once poverty is controlled, even in high schools, and the Rockaways' gap stays at **+12 points**. |
 
 ## Interactive dashboard
 
@@ -129,12 +132,16 @@ app.py             Streamlit dashboard
 pip install -r requirements.txt
 python build.py                      # ~5-10 min, all public APIs, no key needed
 python analysis/run_analysis.py      # models + figures
-pytest -q                            # 48 offline tests
+pytest -q                            # 64 offline tests
 streamlit run app.py
 ```
 
+Studies 3, 8 and 9B need the SPARCS file, a one-time manual download
+([how to get it](studies/03_hospital_length_of_stay/README.md#run-it)), so the monthly refresh doesn't rerun them.
+
 A GitHub Actions workflow (`refresh.yml`) re-pulls every source on the 2nd of each
-month, reruns the analysis and tests, and commits any changes. An optional
+month, reruns the analysis and tests, updates the live numbers in these READMEs
+(`tools/sync_readmes.py`), and commits any changes. An optional
 `SODA_APP_TOKEN` repository secret raises API rate limits.
 
 ## Decisions that change the answer
@@ -153,7 +160,7 @@ month, reruns the analysis and tests, and commits any changes. An optional
   then an exact PLUTO tax-lot match (ties broken by building size), then a street name
   that exists in only one borough, then the Queens hyphenated-address rule.
   "100 Gold Street" exists in Brooklyn (8,000 sq ft) and Manhattan (656,000 sq ft,
-  the city-owned office building HPD works from), so the Manhattan lot wins. The 103 postings these rules can't place are reported, not guessed.
+  the city-owned office building HPD works from), so the Manhattan lot wins. The <!--live:jobs_unplaced-->103<!--/live--> postings these rules can't place are reported, not guessed.
 
 Full sources, definitions and limitations: [docs/METHODS.md](docs/METHODS.md).
 All counts dropped or unmatched at each step: [`data/processed/data_quality.json`](data/processed/data_quality.json).
@@ -187,10 +194,11 @@ state-of-nyc/
 ├── src/                      # config, SODA client, geography helpers
 ├── etl/                      # housing, schools, jobs, geography
 ├── analysis/run_analysis.py  # index, models, figures
-├── studies/                  # follow-up studies 1-9, each with README, run.py, results
+├── studies/                  # follow-up studies 1-10, each with README, run.py, results
 ├── data/processed/           # committed outputs (CSV, GeoJSON, JSON)
 ├── docs/                     # figures, results.json, METHODS.md
-├── tests/test_pipeline.py    # offline tests
+├── tools/sync_readmes.py     # fills live numbers in the READMEs from results
+├── tests/                    # offline tests
 ├── legacy/                   # first version of this repo (borough-level 311 pull)
 └── .github/workflows/        # tests on push; monthly data refresh
 ```

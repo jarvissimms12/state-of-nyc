@@ -45,6 +45,9 @@ from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostin
 from sklearn.metrics import average_precision_score, mean_absolute_error, roc_auc_score  # noqa: E402
 from sklearn.model_selection import train_test_split  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from src.benchmark import PUBLIC, benchmark_two_pass, short_name  # noqa: E402
+
 SEED = 42
 BLUE, RED, INK, INK_2, GRID = "#257de0", "#ec4647", "#191919", "#666666", "#e5e5e5"
 
@@ -126,11 +129,28 @@ def benchmark(train: pd.DataFrame, min_n: int = 20) -> dict:
                         "p75": float(train["los"].quantile(0.75))}}
 
 
-def encode(df: pd.DataFrame, cats: dict[str, list]) -> pd.DataFrame:
+HIGH_CARDINALITY = ["drg", "dx_group"]       # 300+ codes each; the model takes at most 255 categories
+
+
+def fit_encoder(train: pd.DataFrame, smooth: float = 50) -> dict:
+    """Category lists for ordinary features. High-cardinality codes become the average
+    log stay for that code in the training data, pulled toward the overall mean when rare."""
+    y = np.log1p(train["los"])
+    enc = {"cats": {c: sorted(train[c].unique()) for c in FEATURES if c not in HIGH_CARDINALITY},
+           "means": {}, "overall": float(y.mean())}
+    for c in HIGH_CARDINALITY:
+        g = y.groupby(train[c])
+        enc["means"][c] = (g.sum() + smooth * enc["overall"]) / (g.size() + smooth)
+    return enc
+
+
+def encode(df: pd.DataFrame, enc: dict) -> pd.DataFrame:
     out = pd.DataFrame(index=df.index)
     for c in FEATURES:
-        out[c] = pd.Categorical(df[c], categories=cats[c]).codes.astype(float)
-        out.loc[out[c] < 0, c] = np.nan
+        if c in HIGH_CARDINALITY:
+            out[c] = df[c].map(enc["means"][c]).fillna(enc["overall"]).astype(float)
+        else:
+            out[c] = df[c].map({v: k for k, v in enumerate(enc["cats"][c])}).astype(float)   # unseen -> NaN
     return out
 
 
@@ -169,9 +189,9 @@ def main(data: str, out: str | None = None) -> dict:
         part["long_cut"] = part["cell"].map(bm["p75"]).fillna(bm["overall"]["p75"])
         part["extended"] = (part["los"] > part["long_cut"]).astype(int)
 
-    cats = {c: sorted(train[c].unique()) for c in FEATURES}
-    Xtr, Xte = encode(train, cats), encode(test, cats)
-    cat_mask = [True] * len(FEATURES)
+    enc = fit_encoder(train)
+    Xtr, Xte = encode(train, enc), encode(test, enc)
+    cat_mask = [c not in HIGH_CARDINALITY for c in FEATURES]
     # log target: LOS is heavily right-skewed
     reg = HistGradientBoostingRegressor(max_iter=400, learning_rate=0.08, max_leaf_nodes=63,
                                         categorical_features=cat_mask, random_state=SEED,
@@ -201,20 +221,40 @@ def main(data: str, out: str | None = None) -> dict:
 
     # Benchmarking & equity use all NYC stays against the training benchmark
     full = pd.concat([train, test])
-    hosp = oe_table(full, "facility_id", z=3.09)
     names = full.groupby("facility_id")["facility"].agg(lambda s: s.mode().iat[0])
-    if len(hosp):
-        hosp["facility"] = hosp["facility_id"].map(names)
-        hosp = hosp.sort_values("oe_ratio", ascending=False)
-        hosp.round(4).to_csv(out_dir / "hospital_oe.csv", index=False)
-    results["hospitals"] = {"scored": int(len(hosp)),
-                            "longer_than_expected": int((hosp["flag"] == "longer than expected").sum()) if len(hosp) else 0,
-                            "shorter_than_expected": int((hosp["flag"] == "shorter than expected").sum()) if len(hosp) else 0}
+    exp_h, hosp, info = benchmark_two_pass(full, "los")
+    hosp["facility"] = names
+    hosp["observed_mean"], hosp["expected_mean"] = hosp["observed"] / hosp["stays"], hosp["expected"] / hosp["stays"]
+    hosp["flag"] = hosp["flag"].map({"above": "longer than expected", "below": "shorter than expected",
+                                     "within": "as expected"})
+    hosp = (hosp.rename(columns={"ratio": "oe_ratio"}).sort_values("oe_ratio", ascending=False).reset_index()
+            [["facility_id", "facility", "specialty", "stays", "observed_mean", "expected_mean", "oe_ratio",
+              "ci_low", "ci_high", "beyond_chance", "flag"]])
+    hosp.round(4).to_csv(out_dir / "hospital_oe.csv", index=False)
+    gen = hosp[~hosp["specialty"]]
+    pick = lambda d: d[["facility", "stays", "observed_mean", "expected_mean", "oe_ratio", "flag"]].round(3).to_dict(orient="records")
+    results["hospitals"] = {"scored": int(len(hosp)), **info,
+                            "general_beyond_chance_alone": int(gen["beyond_chance"].sum()),
+                            "general_longer_than_expected": int((gen["flag"] == "longer than expected").sum()),
+                            "general_shorter_than_expected": int((gen["flag"] == "shorter than expected").sum()),
+                            "general_oe_quartiles": gen["oe_ratio"].quantile([0.25, 0.5, 0.75]).round(3).tolist(),
+                            "longest_general": pick(gen.head(6)), "shortest_general": pick(gen.tail(5)),
+                            "specialty": pick(hosp[hosp["specialty"]])}
+    pooled = lambda g: float((g["observed_mean"] * g["stays"]).sum() / (g["expected_mean"] * g["stays"]).sum())
+    pub = gen["facility_id"].isin(PUBLIC)
+    results["public_vs_other"] = {"public_hospitals": int(pub.sum()), "public_oe": round(pooled(gen[pub]), 3),
+                                  "other_general_oe": round(pooled(gen[~pub]), 3)} if pub.any() else {}
+    # Expected stay given the hospital as well: separates "treated at a slower hospital"
+    # from "stays longer than other patients at the same hospital"
+    by_h = full.groupby("facility_id")
+    full["expected_within"] = full["expected"] * full["facility_id"].map(by_h["los"].sum() / by_h["expected"].sum())
 
     test = test.assign(pred=pred, abs_err=np.abs(y - pred))
     equity = {}
     for col in ("race", "ethnicity", "payer"):
         t = oe_table(full, col, min_n=500)
+        within = oe_table(full.assign(expected=full["expected_within"]), col, min_n=500).set_index(col)["oe_ratio"]
+        t["oe_within_hospital"] = t[col].map(within)
         err = test.groupby(col).agg(stays=("los", "size"), model_mae=("abs_err", "mean"),
                                     mean_pred=("pred", "mean"), mean_obs=("los", "mean"))
         err = err[err["stays"] >= 200]
@@ -225,9 +265,9 @@ def main(data: str, out: str | None = None) -> dict:
 
     # Figure: hospital funnel plot (O/E vs volume with 95% limits)
     if len(hosp):
+        hosp = gen
         fig, ax = plt.subplots(figsize=(8.5, 5))
-        color = hosp["flag"].map({"longer than expected": RED, "shorter than expected": BLUE,
-                                  "as expected": "#9c9c9c"})
+        color = np.where(hosp["facility_id"].isin(PUBLIC), BLUE, "#9c9c9c")
         ax.scatter(hosp["stays"], hosp["oe_ratio"], c=color, s=40, edgecolor="white", linewidth=1.2, zorder=3)
         ax.axhline(1, color=INK_2, linewidth=1)
         wide = hosp["stays"].max() / hosp["stays"].min() >= 10
@@ -235,15 +275,20 @@ def main(data: str, out: str | None = None) -> dict:
             ax.set_xscale("log")
         ax.set_xlabel("Inpatient stays" + (" (log scale)" if wide else ""))
         ax.set_ylabel("Observed / expected length of stay")
-        ax.set_title("NYC hospitals: length of stay vs. the DRG × severity benchmark",
+        ax.set_title("NYC general hospitals: length of stay vs. the case-mix benchmark",
                      loc="left", fontweight="bold")
-        for lbl, c in (("Longer than expected (99.8% limit above 1)", RED),
-                       ("Shorter than expected (99.8% limit below 1)", BLUE), ("Within expected range", "#9c9c9c")):
+        for lbl, c in (("Public (NYC Health + Hospitals)", BLUE), ("Other general hospitals", "#9c9c9c")):
             ax.scatter([], [], color=c, label=lbl, s=40)
         ax.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(1.01, 1))
         ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:,.0f}"))
         if wide:
             ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+        half = 3.09 * info["typical_between_hospital_sd"]
+        ax.axhspan(1 - half, 1 + half, color="#f4f4f4", zorder=0, label="Normal hospital-to-hospital variation")
+        for _, h in pd.concat([hosp.head(5), hosp.tail(3)]).iterrows():
+            up = h["facility_id"] not in ("001320", "001294", "001626", "001304")      # avoid overlapping labels
+            ax.annotate(PUBLIC.get(h["facility_id"], short_name(str(h["facility"])))[:32], (h["stays"], h["oe_ratio"]),
+                        xytext=(0, 7 if up else -14), textcoords="offset points", fontsize=7.5, color=INK, ha="center")
         for s in ("top", "right"):
             ax.spines[s].set_visible(False)
         ax.grid(color=GRID); ax.set_axisbelow(True)
